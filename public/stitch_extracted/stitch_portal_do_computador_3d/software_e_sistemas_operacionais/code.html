@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-secondary-fixed":"#2f1500","surface-base":"#0A0C10","surface":"#111318","surface-container-lowest":"#0c0e12","status-error":"#EF4444","on-secondary-container":"#613100","on-background":"#e2e2e8","on-tertiary-container":"#00373b","text-primary":"#F4F6FB","tertiary":"#00dbe9","status-success":"#10B981","tertiary-fixed":"#7df4ff","border-glow":"#FF6B00","outline-variant":"#5a4136","surface-bright":"#37393e","secondary-container":"#ff8a00","tertiary-container":"#00a9b4","outline":"#a98a7d","surface-variant":"#333539","on-error-container":"#ffdad6","secondary-fixed":"#ffdcc4","error-container":"#93000a","surface-dim":"#111318","on-surface":"#e2e2e8","tertiary-fixed-dim":"#00dbe9","surface-container":"#1e2024","primary-fixed-dim":"#ffb693","on-tertiary":"#00363a","on-primary":"#561f00","on-secondary-fixed-variant":"#6f3900","on-tertiary-fixed-variant":"#004f54","on-surface-variant":"#e2bfb0","on-tertiary-fixed":"#002022","surface-tint":"#ffb693","error":"#ffb4ab","text-muted":"#8A94A6","primary-container":"#ff6b00","surface-container-low":"#1a1c20","primary":"#ffb693","surface-container-highest":"#333539","primary-fixed":"#ffdbcc","cyber-cyan":"#00F0FF","on-error":"#690005","surface-panel":"#12151D","secondary":"#ffb77f","surface-container-high":"#282a2e","inverse-surface":"#e2e2e8","status-warning":"#F59E0B","inverse-primary":"#a04100","on-primary-container":"#572000","on-secondary":"#4e2600","on-primary-fixed-variant":"#7a3000","secondary-fixed-dim":"#ffb77f","background":"#111318","surface-glass":"rgba(18, 21, 29, 0.72)","on-primary-fixed":"#351000","inverse-on-surface":"#2f3035","border-glass":"rgba(255, 107, 0, 0.18)"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"gutter-mobile":"1rem","space-xs":"0.25rem","space-lg":"1.5rem","space-md":"1rem","gutter":"1.5rem","space-xl":"2.5rem","margin-mobile":"1.25rem","margin":"3rem","space-sm":"0.5rem"},fontFamily:{"headline-lg":["Space Grotesk"],"headline-xl-mobile":["Space Grotesk"],"code-inline":["Space Grotesk"],"body-lg":["Inter"],"body-md":["Inter"],"headline-xl":["Space Grotesk"],"headline-sm":["Space Grotesk"],"headline-md":["Space Grotesk"],"label-sm":["Space Grotesk"],"headline-lg-mobile":["Space Grotesk"],"body-sm":["Inter"],"label-lg":["Space Grotesk"],"label-md":["Space Grotesk"]},fontSize:{"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-xl-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"code-inline":["13px",{"lineHeight":"18px","letterSpacing":"0.02em","fontWeight":"500"}],"body-lg":["18px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"400"}],"body-md":["15px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}],"headline-xl":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"700"}],"headline-sm":["22px",{"lineHeight":"30px","letterSpacing":"0em","fontWeight":"600"}],"headline-md":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.12em","fontWeight":"700"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-sm":["13px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.06em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.08em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface-base font-body-md text-on-surface min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-glass backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="max-w-7xl mx-auto px-gutter h-20 flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><a class="flex items-center gap-space-sm group" data-path="historia" href="#"><img alt="SynthCore Tech Academy Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1WnYpWjs7QD6GlEi0dw9PPpkiae_hlOzmEAKXtq9ifZlOGsPjm1BUaZBYUQgxZ_p6kC4EgDa6iMTx9Im4BLkvfwdWO9BJeZDGHD5SGgkReWr2GVs3yUBiHjqXmpXuOSaq78HC1VUOxDINUUBIKD-Z24o1RF6wYwr4LYw0PrWZ6Ww35OhrtLTtCA0qa3yJLqq7wUbEmsFABHBagHBLR2UbXCw680PORKivSHZky_5-Q_"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-text-primary group-hover:text-primary transition-colors">SynthCore</span><span class="font-label-sm text-label-sm uppercase tracking-widest text-text-muted">Academy Terminal</span></div></a><div class="hidden xl:flex items-center bg-surface-container-low rounded-lg px-space-sm py-space-xs"><span class="font-label-sm text-label-sm text-text-muted mr-space-xs">ARCH</span><span class="font-label-sm text-label-sm text-tertiary font-bold tracking-wider">WEB / DESKTOP / MOBILE</span></div></div><nav class="hidden lg:flex items-center gap-space-xs bg-surface-container-lowest/80 p-1.5 rounded-xl" data-active-classes="bg-primary-container text-on-primary-container font-headline-sm rounded-lg"><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-path="historia" href="#">História</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-path="hardware" href="#">Hardware</a><a aria-current="page" class="px-space-md py-space-xs transition-all bg-primary-container text-on-primary-container font-headline-sm rounded-lg" data-path="software" href="#">Software</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-path="sobre" href="#">Sobre</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-path="perfil" href="#">Perfil</a></nav><div class="flex items-center gap-space-md"><div class="relative hidden sm:flex items-center"><span class="material-symbols-outlined absolute left-space-sm text-text-muted text-lg pointer-events-none">search</span><input class="w-48 xl:w-64 bg-surface-container-low text-text-primary placeholder:text-text-muted font-body-sm text-body-sm rounded-lg pl-9 pr-space-sm py-1.5 focus:outline-none focus:bg-surface-container transition-all" placeholder="Buscar módulos, specs, SO..." type="text"/></div><a class="flex items-center gap-space-sm pl-space-xs hover:opacity-90 transition-opacity" data-path="perfil" href="#"><div class="relative"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary-container/60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQmXbVQocZodnFpmv7pCThi9siVRVjMHS03LLwPFTksnOJVEbhwgbeKd4QTIjeXTVO7bJ82KN97JP-zOyqtJEzy2Cz8MmngEOpi0gvicZG_Knmxz7wCA0S0y2IWKVft6Lh0t3c3TAaV316_zAs98Hkg2oc_CJemcWyafX48m37__vIblvnryyOlPFKNBAKSsTURej268voQo0mYK4oQlsRVUVA0WJ6ph6EpR8Cosc"/><span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-status-success rounded-full ring-2 ring-surface-base"></span></div><div class="hidden md:flex flex-col text-left"><span class="font-label-md text-label-md text-text-primary leading-none">Operador</span><span class="font-label-sm text-label-sm text-primary leading-none mt-1">Nível 04</span></div></a></div></div></header><main class="w-full pt-20 bg-surface-base min-h-screen"><div class="flex flex-col w-full">
+<section class="relative w-full overflow-hidden pb-space-xl">
+<div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[720px] h-[360px] bg-primary-container/10 blur-[130px] pointer-events-none rounded-full"></div>
+<div class="max-w-7xl mx-auto px-gutter relative z-10">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md pt-space-lg pb-space-lg">
+<div class="flex flex-col max-w-2xl">
+<div class="flex items-center gap-space-xs mb-space-xs">
+<span class="inline-block w-2 h-2 bg-primary-container rounded-full animate-ping"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">MÓDULO DE COMPUTABILIDADE // CAMADA 02</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-text-primary tracking-tight">
+            Arquitetura de <span class="text-primary">Software</span> &amp; Ecossistemas
+          </h1>
+<p class="font-body-lg text-body-lg text-text-muted mt-space-xs">
+            Da lógica booleana e transistores ao compilador e espaço de usuário. Entenda a pilha de abstração e analise o confronto arquitetural entre os três pilares computacionais modernos.
+          </p>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container-low p-space-sm rounded-xl">
+<div class="flex flex-col text-right">
+<span class="font-label-sm text-label-sm text-text-muted">STATUS DO KERNEL</span>
+<span class="font-headline-sm text-headline-sm text-tertiary">RING-0 UNLOCKED</span>
+</div>
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-2xl">memory</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md mt-space-md">
+<div class="lg:col-span-5 bg-surface-panel/90 backdrop-blur-xl rounded-xl p-space-lg flex flex-col justify-between shadow-xl relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-bl-full pointer-events-none"></div>
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-md text-label-md text-primary uppercase tracking-wider">[FUNDAMENTOS]</span>
+<span class="font-label-sm text-label-sm text-text-muted">ISO/IEC 2382</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-text-primary mb-space-xs">
+              O Que é Software?
+            </h2>
+<p class="font-body-md text-body-md text-text-muted leading-relaxed mb-space-md">
+              Software é o conjunto orquestrado de sequências lógicas e representações simbólicas codificadas que instruem semicondutores a chavear estados de voltagem elétrica. Ele traduz pensamento humano algorítmico em operações físicas de transistores através de sucessivas camadas de isolamento e abstração.
+            </p>
+<div class="grid grid-cols-2 gap-space-sm mb-space-md">
+<div class="p-space-sm bg-surface-container-lowest rounded-lg">
+<span class="font-label-sm text-label-sm text-tertiary block mb-1">BINÁRIO &amp; ASSEMBLY</span>
+<p class="font-body-sm text-body-sm text-text-muted">Opcode puro (0s e 1s) decodificado pelo ciclo Fetch-Decode-Execute do processador.</p>
+</div>
+<div class="p-space-sm bg-surface-container-lowest rounded-lg">
+<span class="font-label-sm text-label-sm text-primary block mb-1">USERSPACE &amp; APIS</span>
+<p class="font-body-sm text-body-sm text-text-muted">Interfaces seguras de alto nível operadas pelo usuário final e serviços em nuvem.</p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-sm bg-surface-container-low/60 p-space-sm rounded-lg">
+<div class="flex items-center gap-space-xs text-text-primary font-code-inline text-code-inline">
+<span class="material-symbols-outlined text-primary text-sm">terminal</span>
+<span>SYSCALL::ENTER_EXECUTION</span>
+</div>
+<span class="font-label-sm text-label-sm text-status-success uppercase font-bold">Abstração Ativa</span>
+</div>
+</div>
+<div class="lg:col-span-7 bg-surface-panel/90 backdrop-blur-xl rounded-xl p-space-lg shadow-xl flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-sm">
+<div>
+<span class="font-label-md text-label-md text-tertiary uppercase tracking-wider">[HIERARQUIA]</span>
+<h3 class="font-headline-sm text-headline-sm text-text-primary">Pilha de Abstração Computacional</h3>
+</div>
+<span class="font-label-sm text-label-sm text-text-muted font-code-inline">RING-3 → RING-0</span>
+</div>
+<div class="flex flex-col gap-2 relative my-space-xs">
+<div class="p-space-sm rounded-lg bg-surface-container-high flex items-center justify-between transition-all hover:bg-surface-bright group cursor-pointer">
+<div class="flex items-center gap-space-sm">
+<span class="w-6 h-6 rounded bg-primary-container text-on-primary-container flex items-center justify-center font-label-sm text-label-sm font-bold">06</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-text-primary group-hover:text-primary transition-colors">Aplicações do Usuário (Userspace / Ring 3)</h4>
+<p class="font-body-sm text-body-sm text-text-muted">Browsers, IDEs, Jogos 3D, Softwares Criativos</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-text-muted font-code-inline">UI / GUI / CLI</span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container flex items-center justify-between transition-all hover:bg-surface-bright group cursor-pointer">
+<div class="flex items-center gap-space-sm">
+<span class="w-6 h-6 rounded bg-primary/20 text-primary flex items-center justify-center font-label-sm text-label-sm font-bold">05</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-text-primary group-hover:text-primary transition-colors">APIs, Frameworks &amp; Bibliotecas Gráficas</h4>
+<p class="font-body-sm text-body-sm text-text-muted">DirectX 12, Vulkan, Metal, POSIX, Cocoa, Win32</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-text-muted font-code-inline">LIB RUNTIMES</span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container flex items-center justify-between transition-all hover:bg-surface-bright group cursor-pointer">
+<div class="flex items-center gap-space-sm">
+<span class="w-6 h-6 rounded bg-tertiary/20 text-tertiary flex items-center justify-center font-label-sm text-label-sm font-bold">04</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-text-primary group-hover:text-tertiary transition-colors">Drivers de Dispositivos (Device Drivers)</h4>
+<p class="font-body-sm text-body-sm text-text-muted">Controladores proprietários GPU NVIDIA, NVMe, Wi-Fi 7</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-text-muted font-code-inline">HARDWARE BRIDGE</span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between transition-all hover:bg-surface-bright group cursor-pointer">
+<div class="flex items-center gap-space-sm">
+<span class="w-6 h-6 rounded bg-surface-variant text-text-primary flex items-center justify-center font-label-sm text-label-sm font-bold">03</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-text-primary group-hover:text-primary transition-colors">Sistema Operacional &amp; Daemons de Sistema</h4>
+<p class="font-body-sm text-body-sm text-text-muted">Gerenciador de memória virtual, escalonador de threads, init/systemd</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-text-muted font-code-inline">SCHEDULER / VFS</span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-lowest flex items-center justify-between transition-all hover:bg-surface-bright group cursor-pointer">
+<div class="flex items-center gap-space-sm">
+<span class="w-6 h-6 rounded bg-primary-container/30 text-primary flex items-center justify-center font-label-sm text-label-sm font-bold">02</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-text-primary group-hover:text-primary transition-colors">Kernel do Sistema (Núcleo / Ring 0)</h4>
+<p class="font-body-sm text-body-sm text-text-muted">Windows NT Kernel, Linux Kernel Monolítico, Darwin / XNU Mach</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-code-inline">PRIVILEGIADO</span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-base flex items-center justify-between group cursor-pointer">
+<div class="flex items-center gap-space-sm">
+<span class="w-6 h-6 rounded bg-surface-variant text-text-muted flex items-center justify-center font-label-sm text-label-sm font-bold">01</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-text-primary">Hardware Físico</h4>
+<p class="font-body-sm text-body-sm text-text-muted">CPU (x86_64 / ARM), Memória RAM, Registradores e Barramentos PCIe</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary font-code-inline">SILÍCIO</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-text-muted font-body-sm text-body-sm pt-2">
+<span>Fluxo de Execução descendente via Interrupções de Software (Syscalls)</span>
+<span class="text-primary font-code-inline text-code-inline">INT 0x80 / SYSENTER</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="w-full bg-surface-container-lowest/80 py-space-xl relative">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-lg">
+<div>
+<div class="flex items-center gap-space-xs mb-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">[SISTEMAS OPERACIONAIS]</span>
+<span class="text-text-muted font-label-sm text-label-sm">// ANÁLISE COMPARATIVA MULTI-PLATAFORMA</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-text-primary tracking-tight">
+            Matriz dos Três Pilares
+          </h2>
+<p class="font-body-md text-body-md text-text-muted">
+            Selecione uma plataforma para inspecionar arquitetura do kernel, benchmarks conceituais, terminal e ecossistema.
+          </p>
+</div>
+<div class="flex items-center bg-surface-container-low p-1.5 rounded-xl shadow-inner gap-1">
+<button class="os-tab-btn flex items-center gap-2 px-space-md py-space-xs rounded-lg font-label-md text-label-md transition-all bg-primary-container text-on-primary-container shadow-md" id="tab-btn-windows" onclick="switchOs('windows')">
+<span class="material-symbols-outlined text-base">desktop_windows</span>
+<span>Windows</span>
+</button>
+<button class="os-tab-btn flex items-center gap-2 px-space-md py-space-xs rounded-lg font-label-md text-label-md transition-all text-text-muted hover:text-text-primary" id="tab-btn-linux" onclick="switchOs('linux')">
+<span class="material-symbols-outlined text-base">terminal</span>
+<span>Linux</span>
+</button>
+<button class="os-tab-btn flex items-center gap-2 px-space-md py-space-xs rounded-lg font-label-md text-label-md transition-all text-text-muted hover:text-text-primary" id="tab-btn-macos" onclick="switchOs('macos')">
+<span class="material-symbols-outlined text-base">laptop_mac</span>
+<span>macOS</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md mb-space-xl">
+<div class="cursor-pointer bg-surface-panel p-space-lg rounded-xl transition-all duration-300 relative overflow-hidden group shadow-lg" id="card-trigger-windows" onclick="switchOs('windows')">
+<div class="absolute -right-8 -bottom-8 w-32 h-32 bg-primary-container/10 rounded-full blur-2xl group-hover:bg-primary-container/25 transition-all"></div>
+<div class="flex items-start justify-between mb-space-md">
+<div class="w-14 h-14 rounded-xl bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-4xl">window</span>
+</div>
+<span class="px-space-xs py-1 rounded bg-surface-container font-label-sm text-label-sm text-primary uppercase">MERCADO ~72%</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-text-primary mb-1">Microsoft Windows</h3>
+<p class="font-body-sm text-body-sm text-text-muted mb-space-md">
+            O padrão global para jogos AAA, compatibilidade massiva corporativa e aceleração gráfica com DirectX 12 Ultimate.
+          </p>
+<div class="flex items-center justify-between pt-space-sm bg-surface-container-lowest/60 p-space-xs rounded-lg font-label-sm text-label-sm">
+<span class="text-text-muted">KERNEL</span>
+<span class="text-text-primary font-code-inline">Windows NT 10.0</span>
+</div>
+</div>
+<div class="cursor-pointer bg-surface-panel/60 p-space-lg rounded-xl transition-all duration-300 relative overflow-hidden group shadow-lg hover:bg-surface-panel" id="card-trigger-linux" onclick="switchOs('linux')">
+<div class="absolute -right-8 -bottom-8 w-32 h-32 bg-tertiary/10 rounded-full blur-2xl group-hover:bg-tertiary/25 transition-all"></div>
+<div class="flex items-start justify-between mb-space-md">
+<div class="w-14 h-14 rounded-xl bg-surface-container-high flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-4xl">terminal</span>
+</div>
+<span class="px-space-xs py-1 rounded bg-surface-container font-label-sm text-label-sm text-tertiary uppercase">SERVIDORES 96%+</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-text-primary mb-1">GNU / Linux</h3>
+<p class="font-body-sm text-body-sm text-text-muted mb-space-md">
+            A espinha dorsal da nuvem e internet. Código aberto soberano, controle absoluto via terminal e customização irrestrita.
+          </p>
+<div class="flex items-center justify-between pt-space-sm bg-surface-container-lowest/60 p-space-xs rounded-lg font-label-sm text-label-sm">
+<span class="text-text-muted">KERNEL</span>
+<span class="text-text-primary font-code-inline">Linux Monolítico 6.x</span>
+</div>
+</div>
+<div class="cursor-pointer bg-surface-panel/60 p-space-lg rounded-xl transition-all duration-300 relative overflow-hidden group shadow-lg hover:bg-surface-panel" id="card-trigger-macos" onclick="switchOs('macos')">
+<div class="absolute -right-8 -bottom-8 w-32 h-32 bg-secondary/10 rounded-full blur-2xl group-hover:bg-secondary/25 transition-all"></div>
+<div class="flex items-start justify-between mb-space-md">
+<div class="w-14 h-14 rounded-xl bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-4xl">laptop_mac</span>
+</div>
+<span class="px-space-xs py-1 rounded bg-surface-container font-label-sm text-label-sm text-secondary uppercase">UNIX 03 CERT</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-text-primary mb-1">Apple macOS</h3>
+<p class="font-body-sm text-body-sm text-text-muted mb-space-md">
+            Engenharia de precisão com silício ARM Apple Silicon. Excelência em design, workflow criativo audiovisual e dev iOS nativo.
+          </p>
+<div class="flex items-center justify-between pt-space-sm bg-surface-container-lowest/60 p-space-xs rounded-lg font-label-sm text-label-sm">
+<span class="text-text-muted">KERNEL</span>
+<span class="text-text-primary font-code-inline">Darwin / XNU Híbrido</span>
+</div>
+</div>
+</div>
+<div class="relative w-full">
+<div class="os-view flex flex-col gap-space-lg" id="view-windows">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<div class="lg:col-span-7 bg-surface-panel p-space-lg rounded-xl flex flex-col justify-between shadow-xl">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-xl">verified</span>
+<span class="font-label-md text-label-md text-primary uppercase tracking-wider">ECOSSISTEMA MICROSOFT WINDOWS</span>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container-lowest px-space-xs py-1 rounded text-text-muted">DESDE 1985 (WIN 1.0)</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-text-primary mb-space-sm">
+                  A Força da Compatibilidade Universal
+                </h3>
+<p class="font-body-md text-body-md text-text-muted leading-relaxed mb-space-md">
+                  Construído sobre o robusto kernel NT (New Technology), o Windows equilibra décadas de retrocompatibilidade de software Win32 legado com a moderna plataforma Universal Windows Platform (UWP) e subsistemas avançados como o WSL2 (Windows Subsystem for Linux), tornando-se a plataforma primária para o mercado consumidor e gamer.
+                </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm mb-space-md">
+<div class="p-space-sm bg-surface-container-lowest rounded-lg">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary text-lg">sports_esports</span>
+<h4 class="font-label-lg text-label-lg text-text-primary">DirectX 12 Ultimate</h4>
+</div>
+<p class="font-body-sm text-body-sm text-text-muted">Ray Tracing DXR, DirectStorage para SSDs NVMe ultrarrápidos e Sampler Feedback.</p>
+</div>
+<div class="p-space-sm bg-surface-container-lowest rounded-lg">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-tertiary text-lg">domain</span>
+<h4 class="font-label-lg text-label-lg text-text-primary">Active Directory &amp; Azure</h4>
+</div>
+<p class="font-body-sm text-body-sm text-text-muted">Padrão indiscutível de infraestrutura de domínio corporativo, Group Policy e enterprise.</p>
+</div>
+</div>
+<div class="p-space-sm bg-surface-container-low rounded-lg mb-space-md">
+<span class="font-label-sm text-label-sm text-text-muted block mb-space-xs uppercase">Evolução Histórica Chave</span>
+<div class="flex items-center justify-between text-body-sm font-body-sm text-text-muted">
+<span class="text-text-primary font-bold">Win 95 (GUI Moderna)</span>
+<span>→</span>
+<span class="text-text-primary font-bold">Win XP (NT Unificado)</span>
+<span>→</span>
+<span class="text-text-primary font-bold">Win 7 (Estabilidade)</span>
+<span>→</span>
+<span class="text-primary font-bold">Win 11 (Fluent &amp; AI)</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-md pt-space-sm">
+<div class="p-space-sm bg-surface-container-lowest/80 rounded-lg">
+<span class="font-label-sm text-label-sm text-status-success uppercase flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-sm">check_circle</span> Vantagens
+                  </span>
+<ul class="font-body-sm text-body-sm text-text-muted space-y-1">
+<li>• Maior acervo de games e drivers do planeta</li>
+<li>• Suporte universal a qualquer componente de PC</li>
+<li>• Flexibilidade de hardware e overclock</li>
+</ul>
+</div>
+<div class="p-space-sm bg-surface-container-lowest/80 rounded-lg">
+<span class="font-label-sm text-label-sm text-status-error uppercase flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-sm">cancel</span> Desvantagens
+                  </span>
+<ul class="font-body-sm text-body-sm text-text-muted space-y-1">
+<li>• Consumo expressivo de telemetria e RAM</li>
+<li>• Atualizações de reinicialização frequentes</li>
+<li>• Maior superfície de ataques de malware</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<div class="bg-surface-panel p-space-lg rounded-xl shadow-xl">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">sports_esports</span>
+<span class="font-label-md text-label-md text-text-primary">PÚBLICO-ALVO IDEAL</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase font-bold">Gamers &amp; Enterprise</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-muted mb-space-sm">
+                  Entusiastas de hardware customizado, jogadores competitivos (compatibilidade com anticheats de kernel Vanguard/EasyAntiCheat), engenheiros CAD e usuários corporativos integrados ao Microsoft 365.
+                </p>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-space-xs py-1 rounded bg-surface-container-high font-code-inline text-code-inline text-primary">DirectX 12</span>
+<span class="px-space-xs py-1 rounded bg-surface-container-high font-code-inline text-code-inline text-text-muted">Steam / Game Pass</span>
+<span class="px-space-xs py-1 rounded bg-surface-container-high font-code-inline text-code-inline text-text-muted">Win32 API</span>
+<span class="px-space-xs py-1 rounded bg-surface-container-high font-code-inline text-code-inline text-text-muted">PowerShell 7</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-xl flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-xs mb-space-xs bg-surface-container-low px-space-sm py-1.5 rounded-lg">
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-status-error"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-status-warning"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-status-success"></div>
+<span class="font-label-sm text-label-sm text-text-muted ml-2 font-code-inline">Windows PowerShell Core v7.4</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-code-inline">ADMIN</span>
+</div>
+<div class="font-code-inline text-code-inline text-text-muted space-y-2 py-2">
+<p class="text-text-primary"><span class="text-tertiary">PS C:\Users\SynthOp&gt;</span> Get-CimInstance Win32_OperatingSystem | Select-Object Caption, OSArchitecture</p>
+<p class="text-primary">Caption : Microsoft Windows 11 Pro Enterprise<br/>OSArchitecture : 64-bit (x86_64)</p>
+<p class="text-text-primary"><span class="text-tertiary">PS C:\Users\SynthOp&gt;</span> winget install Microsoft.DirectX.Runtime</p>
+<p class="text-text-muted">&gt; Verificando hash SHA256... Encontrado.<br/>&gt; Instalando runtime Direct3D 12.2 com sucesso [100%]</p>
+</div>
+</div>
+<div class="p-space-xs bg-surface-container-low rounded flex items-center justify-between text-label-sm font-label-sm text-text-muted">
+<span>DISCO C: NTFS BITLOCKER ON</span>
+<span class="text-status-success">DIRECTSTORAGE OK</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="os-view hidden flex flex-col gap-space-lg" id="view-linux">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<div class="lg:col-span-7 bg-surface-panel p-space-lg rounded-xl flex flex-col justify-between shadow-xl">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary text-xl">terminal</span>
+<span class="font-label-md text-label-md text-tertiary uppercase tracking-wider">ECOSSISTEMA GNU / LINUX &amp; KERNEL</span>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container-lowest px-space-xs py-1 rounded text-text-muted">LINUS TORVALDS (1991)</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-text-primary mb-space-sm">
+                  Liberdade Absoluta e Soberania Digital
+                </h3>
+<p class="font-body-md text-body-md text-text-muted leading-relaxed mb-space-md">
+                  O Linux é um núcleo monolítico de código aberto sob licença GPLv2. Mais do que um sistema operacional convencional, é o motor de 100% dos 500 supercomputadores mais rápidos do mundo, dos clusters de nuvem da AWS/GCP, da base Android e do ecossistema de microsserviços modernos com containers Docker e Kubernetes.
+                </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm mb-space-md">
+<div class="p-space-sm bg-surface-container-lowest rounded-lg">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-tertiary text-lg">folder_data</span>
+<h4 class="font-label-lg text-label-lg text-text-primary">Distribuições (Distros)</h4>
+</div>
+<p class="font-body-sm text-body-sm text-text-muted">De sistemas amigáveis como Ubuntu e Fedora ao controle cirúrgico do Arch e estabilidade do Debian.</p>
+</div>
+<div class="p-space-sm bg-surface-container-lowest rounded-lg">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary text-lg">security</span>
+<h4 class="font-label-lg text-label-lg text-text-primary">Segurança &amp; CLI Soberana</h4>
+</div>
+<p class="font-body-sm text-body-sm text-text-muted">Sem telemetria forçada, permissões POSIX rígidas (rwx), SELinux e controle total via terminal Bash/Zsh.</p>
+</div>
+</div>
+<div class="p-space-sm bg-surface-container-low rounded-lg mb-space-md">
+<span class="font-label-sm text-label-sm text-text-muted block mb-space-xs uppercase">Campos Dominados pelo Linux</span>
+<div class="flex items-center justify-between text-body-sm font-body-sm text-text-muted">
+<span class="text-tertiary font-bold">100% Supercomputadores</span>
+<span>•</span>
+<span class="text-tertiary font-bold">96% Top 1 Milhão Servidores</span>
+<span>•</span>
+<span class="text-tertiary font-bold">Dispositivos IoT &amp; Android</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-md pt-space-sm">
+<div class="p-space-sm bg-surface-container-lowest/80 rounded-lg">
+<span class="font-label-sm text-label-sm text-status-success uppercase flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-sm">check_circle</span> Vantagens
+                  </span>
+<ul class="font-body-sm text-body-sm text-text-muted space-y-1">
+<li>• Gratuito, auditável e sem rastreamento</li>
+<li>• Altíssimo desempenho e uso mínimo de recursos</li>
+<li>• Ambiente nativo e padrão de DevOps e Cloud</li>
+</ul>
+</div>
+<div class="p-space-sm bg-surface-container-lowest/80 rounded-lg">
+<span class="font-label-sm text-label-sm text-status-error uppercase flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-sm">cancel</span> Desvantagens
+                  </span>
+<ul class="font-body-sm text-body-sm text-text-muted space-y-1">
+<li>• Curva de aprendizado íngreme para leigos</li>
+<li>• Ausência do pacote Adobe Creative Cloud nativo</li>
+<li>• Fragmentação de pacotes (Flatpak, Snap, APT, RPM)</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<div class="bg-surface-panel p-space-lg rounded-xl shadow-xl">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-xl">code</span>
+<span class="font-label-md text-label-md text-text-primary">PÚBLICO-ALVO IDEAL</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-tertiary/20 text-tertiary font-label-sm text-label-sm uppercase font-bold">Devs &amp; DevOps &amp; Hackers</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-muted mb-space-sm">
+                  Desenvolvedores backend, engenheiros de inteligência artificial, administradores de rede, especialistas em cibersegurança e defensores da privacidade de dados e software livre.
+                </p>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-space-xs py-1 rounded bg-surface-container-high font-code-inline text-code-inline text-tertiary">Bash / ZSH</span>
+<span class="px-space-xs py-1 rounded bg-surface-container-high font-code-inline text-code-inline text-text-muted">Docker / K8s</span>
+<span class="px-space-xs py-1 rounded bg-surface-container-high font-code-inline text-code-inline text-text-muted">Proton / SteamDeck</span>
+<span class="px-space-xs py-1 rounded bg-surface-container-high font-code-inline text-code-inline text-text-muted">Rust Kernel Modules</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-xl flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-xs mb-space-xs bg-surface-container-low px-space-sm py-1.5 rounded-lg">
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-status-error"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-status-warning"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-status-success"></div>
+<span class="font-label-sm text-label-sm text-text-muted ml-2 font-code-inline">synth-node@archlinux:~</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary font-code-inline">ROOT#</span>
+</div>
+<div class="font-code-inline text-code-inline text-text-muted space-y-2 py-2">
+<p class="text-text-primary"><span class="text-primary">synth@core:~$</span> uname -srmo &amp;&amp; uptime -p</p>
+<p class="text-tertiary">Linux 6.8.9-arch1-1 x86_64 GNU/Linux<br/>up 142 days, 4 hours, 28 minutes</p>
+<p class="text-text-primary"><span class="text-primary">synth@core:~$</span> sudo systemctl status synthcore-telemetry.service</p>
+<p class="text-status-success">● synthcore-telemetry.service - High-Frequency Core Node<br/>   Active: active (running) [Memory: 42.4M | CPU: 0.12%]</p>
+</div>
+</div>
+<div class="p-space-xs bg-surface-container-low rounded flex items-center justify-between text-label-sm font-label-sm text-text-muted">
+<span>FILESYSTEM: BTRFS COW</span>
+<span class="text-tertiary">IPTABLES HARDENED</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="os-view hidden flex flex-col gap-space-lg" id="view-macos">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<div class="lg:col-span-7 bg-surface-panel p-space-lg rounded-xl flex flex-col justify-between shadow-xl">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-xl">palette</span>
+<span class="font-label-md text-label-md text-secondary uppercase tracking-wider">ECOSSISTEMA APPLE MACOS &amp; DARWIN</span>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container-lowest px-space-xs py-1 rounded text-text-muted">BASE UNIX BSD / NEXTSTEP</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-text-primary mb-space-sm">
+                  Simbiose de Hardware e Software
+                </h3>
+<p class="font-body-md text-body-md text-text-muted leading-relaxed mb-space-md">
+                  O macOS repousa sobre o Darwin (XNU kernel, união do microkernel Mach com primitivas BSD) e possui certificação oficial UNIX 03. A transição para os processadores Apple Silicon (M1, M2, M3, M4) transformou a plataforma num monstro de eficiência energética, memória unificada ultrarrápida e aceleração por Neural Engine.
+                </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm mb-space-md">
+<div class="p-space-sm bg-surface-container-lowest rounded-lg">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-secondary text-lg">format_h4</span>
+<h4 class="font-label-lg text-label-lg text-text-primary">Apple Silicon M-Series</h4>
+</div>
+<p class="font-body-sm text-body-sm text-text-muted">Memória Unificada (UMA) de até 800 GB/s de largura de banda e autonomia extrema de bateria.</p>
+</div>
+<div class="p-space-sm bg-surface-container-lowest rounded-lg">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary text-lg">devices</span>
+<h4 class="font-label-lg text-label-lg text-text-primary">Continuidade de Ecossistema</h4>
+</div>
+<p class="font-body-sm text-body-sm text-text-muted">AirDrop, Sidecar, Universal Clipboard e sincronização instantânea com iPhone, iPad e Apple Watch.</p>
+</div>
+</div>
+<div class="p-space-sm bg-surface-container-low rounded-lg mb-space-md">
+<span class="font-label-sm text-label-sm text-text-muted block mb-space-xs uppercase">Pilar de Engenharia de Áudio e Imagem</span>
+<div class="flex items-center justify-between text-body-sm font-body-sm text-text-muted">
+<span class="text-secondary font-bold">CoreAudio (Latência Zero)</span>
+<span>•</span>
+<span class="text-secondary font-bold">Metal 3 API</span>
+<span>•</span>
+<span class="text-secondary font-bold">Gerenciamento ColorSync DCI-P3</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-md pt-space-sm">
+<div class="p-space-sm bg-surface-container-lowest/80 rounded-lg">
+<span class="font-label-sm text-label-sm text-status-success uppercase flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-sm">check_circle</span> Vantagens
+                  </span>
+<ul class="font-body-sm text-body-sm text-text-muted space-y-1">
+<li>• Desempenho por watt incomparável na indústria</li>
+<li>• Plataforma obrigatória para compilar apps iOS/macOS</li>
+<li>• Estabilidade de sistema UNIX com refinamento estético</li>
+</ul>
+</div>
+<div class="p-space-sm bg-surface-container-lowest/80 rounded-lg">
+<span class="font-label-sm text-label-sm text-status-error uppercase flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-sm">cancel</span> Desvantagens
+                  </span>
+<ul class="font-body-sm text-body-sm text-text-muted space-y-1">
+<li>• Custo de aquisição elevado de hardware e upgrades</li>
+<li>• Sem possibilidade de upgrade físico de RAM ou SSD</li>
+<li>• Catálogo limitado de jogos AAA comparado ao Windows</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<div class="bg-surface-panel p-space-lg rounded-xl shadow-xl">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-xl">draw</span>
+<span class="font-label-md text-label-md text-text-primary">PÚBLICO-ALVO IDEAL</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-secondary/20 text-secondary font-label-sm text-label-sm uppercase font-bold">Designers &amp; Áudio &amp; iOS Devs</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-muted mb-space-sm">
+                  Criadores de conteúdo visual (Final Cut Pro, DaVinci Resolve), engenheiros de mixagem em Logic Pro, arquitetos de UI/UX em Figma e engenheiros mobile do ecossistema Apple (Xcode, Swift).
+                </p>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-space-xs py-1 rounded bg-surface-container-high font-code-inline text-code-inline text-secondary">Xcode / Swift</span>
+<span class="px-space-xs py-1 rounded bg-surface-container-high font-code-inline text-code-inline text-text-muted">CoreAudio Driver</span>
+<span class="px-space-xs py-1 rounded bg-surface-container-high font-code-inline text-code-inline text-text-muted">Homebrew POSIX</span>
+<span class="px-space-xs py-1 rounded bg-surface-container-high font-code-inline text-code-inline text-text-muted">Metal Shading</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-xl flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-xs mb-space-xs bg-surface-container-low px-space-sm py-1.5 rounded-lg">
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-status-error"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-status-warning"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-status-success"></div>
+<span class="font-label-sm text-label-sm text-text-muted ml-2 font-code-inline">synth-macbook-pro ~ zsh</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-code-inline">DARWIN</span>
+</div>
+<div class="font-code-inline text-code-inline text-text-muted space-y-2 py-2">
+<p class="text-text-primary"><span class="text-secondary">studio@synth-mac:~$</span> sysctl -n machdep.cpu.brand_string</p>
+<p class="text-secondary">Apple M3 Max (16 Cores: 12 Performance + 4 Efficiency)<br/>Unified Memory: 128 GB LPDDR5-6400 (400 GB/s)</p>
+<p class="text-text-primary"><span class="text-secondary">studio@synth-mac:~$</span> xcodebuild -version &amp;&amp; brew doctor</p>
+<p class="text-text-muted">Xcode 15.4 [Build version 15F31d]<br/>Your system is ready to brew UNIX tools.</p>
+</div>
+</div>
+<div class="p-space-xs bg-surface-container-low rounded flex items-center justify-between text-label-sm font-label-sm text-text-muted">
+<span>SISTEMA: APFS ENCRYPTED</span>
+<span class="text-secondary">SECURE ENCLAVE ACTIVE</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="w-full py-space-xl relative overflow-hidden">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-lg">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">[MATRIZ TÉCNICA]</span>
+<h2 class="font-headline-md text-headline-md text-text-primary mt-1">
+            Comparativo Arquitetural Direto
+          </h2>
+<p class="font-body-sm text-body-sm text-text-muted">
+            Avaliação comparativa de vetores operacionais entre Windows, Linux e macOS.
+          </p>
+</div>
+<div class="flex items-center gap-space-sm text-label-sm font-label-sm text-text-muted">
+<span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-primary-container"></span> Windows</span>
+<span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-tertiary"></span> Linux</span>
+<span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-secondary"></span> macOS</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-space-md">
+<div class="bg-surface-panel p-space-md rounded-xl shadow-lg flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-sm text-label-sm text-text-muted">VETOR 01</span>
+<span class="material-symbols-outlined text-primary text-base">sports_esports</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary mb-1">Jogos &amp; 3D</h3>
+<p class="font-body-sm text-body-sm text-text-muted mb-space-md">Suporte de fábrica, drivers Game Ready e compatibilidade com motores gráficos.</p>
+</div>
+<div class="space-y-2">
+<div>
+<div class="flex justify-between font-label-sm text-label-sm mb-1"><span>Windows</span><span class="text-primary font-bold">100%</span></div>
+<div class="w-full bg-surface-container-low h-1.5 rounded-full overflow-hidden"><div class="bg-primary-container h-full w-full"></div></div>
+</div>
+<div>
+<div class="flex justify-between font-label-sm text-label-sm mb-1"><span>Linux (Proton)</span><span class="text-tertiary font-bold">78%</span></div>
+<div class="w-full bg-surface-container-low h-1.5 rounded-full overflow-hidden"><div class="bg-tertiary h-full w-[78%]"></div></div>
+</div>
+<div>
+<div class="flex justify-between font-label-sm text-label-sm mb-1"><span>macOS</span><span class="text-secondary font-bold">35%</span></div>
+<div class="w-full bg-surface-container-low h-1.5 rounded-full overflow-hidden"><div class="bg-secondary h-full w-[35%]"></div></div>
+</div>
+</div>
+</div>
+<div class="bg-surface-panel p-space-md rounded-xl shadow-lg flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-sm text-label-sm text-text-muted">VETOR 02</span>
+<span class="material-symbols-outlined text-tertiary text-base">cloud</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary mb-1">Servidores &amp; Nuvem</h3>
+<p class="font-body-sm text-body-sm text-text-muted mb-space-md">Microsserviços, orquestração de containers e eficiência operacional contínua.</p>
+</div>
+<div class="space-y-2">
+<div>
+<div class="flex justify-between font-label-sm text-label-sm mb-1"><span>Linux</span><span class="text-tertiary font-bold">99%</span></div>
+<div class="w-full bg-surface-container-low h-1.5 rounded-full overflow-hidden"><div class="bg-tertiary h-full w-[99%]"></div></div>
+</div>
+<div>
+<div class="flex justify-between font-label-sm text-label-sm mb-1"><span>Windows Server</span><span class="text-primary font-bold">52%</span></div>
+<div class="w-full bg-surface-container-low h-1.5 rounded-full overflow-hidden"><div class="bg-primary-container h-full w-[52%]"></div></div>
+</div>
+<div>
+<div class="flex justify-between font-label-sm text-label-sm mb-1"><span>macOS Server</span><span class="text-secondary font-bold">05%</span></div>
+<div class="w-full bg-surface-container-low h-1.5 rounded-full overflow-hidden"><div class="bg-secondary h-full w-[5%]"></div></div>
+</div>
+</div>
+</div>
+<div class="bg-surface-panel p-space-md rounded-xl shadow-lg flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-sm text-label-sm text-text-muted">VETOR 03</span>
+<span class="material-symbols-outlined text-secondary text-base">brush</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary mb-1">Audiovisual &amp; Design</h3>
+<p class="font-body-sm text-body-sm text-text-muted mb-space-md">Fidelidade de cores, edição de vídeo 8K ProRes e drivers de áudio profissional.</p>
+</div>
+<div class="space-y-2">
+<div>
+<div class="flex justify-between font-label-sm text-label-sm mb-1"><span>macOS</span><span class="text-secondary font-bold">98%</span></div>
+<div class="w-full bg-surface-container-low h-1.5 rounded-full overflow-hidden"><div class="bg-secondary h-full w-[98%]"></div></div>
+</div>
+<div>
+<div class="flex justify-between font-label-sm text-label-sm mb-1"><span>Windows</span><span class="text-primary font-bold">85%</span></div>
+<div class="w-full bg-surface-container-low h-1.5 rounded-full overflow-hidden"><div class="bg-primary-container h-full w-[85%]"></div></div>
+</div>
+<div>
+<div class="flex justify-between font-label-sm text-label-sm mb-1"><span>Linux</span><span class="text-tertiary font-bold">45%</span></div>
+<div class="w-full bg-surface-container-low h-1.5 rounded-full overflow-hidden"><div class="bg-tertiary h-full w-[45%]"></div></div>
+</div>
+</div>
+</div>
+<div class="bg-surface-panel p-space-md rounded-xl shadow-lg flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-sm text-label-sm text-text-muted">VETOR 04</span>
+<span class="material-symbols-outlined text-primary text-base">shield</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary mb-1">Privacidade &amp; Código</h3>
+<p class="font-body-sm text-body-sm text-text-muted mb-space-md">Controle de telemetria, código aberto auditável e soberania de dados.</p>
+</div>
+<div class="space-y-2">
+<div>
+<div class="flex justify-between font-label-sm text-label-sm mb-1"><span>Linux</span><span class="text-tertiary font-bold">100%</span></div>
+<div class="w-full bg-surface-container-low h-1.5 rounded-full overflow-hidden"><div class="bg-tertiary h-full w-full"></div></div>
+</div>
+<div>
+<div class="flex justify-between font-label-sm text-label-sm mb-1"><span>macOS</span><span class="text-secondary font-bold">70%</span></div>
+<div class="w-full bg-surface-container-low h-1.5 rounded-full overflow-hidden"><div class="bg-secondary h-full w-[70%]"></div></div>
+</div>
+<div>
+<div class="flex justify-between font-label-sm text-label-sm mb-1"><span>Windows</span><span class="text-primary font-bold">40%</span></div>
+<div class="w-full bg-surface-container-low h-1.5 rounded-full overflow-hidden"><div class="bg-primary-container h-full w-[40%]"></div></div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-space-lg p-space-lg bg-surface-container-low rounded-xl flex flex-col sm:flex-row items-center justify-between gap-space-md shadow-inner">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-primary-container/20 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">school</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-text-primary">Pronto para o Desafio de Kernel?</h4>
+<p class="font-body-sm text-body-sm text-text-muted">Complete o quiz interativo do módulo de software para desbloquear seu selo de Arquiteto de Sistemas Nível 05.</p>
+</div>
+</div>
+<button class="px-space-lg py-space-sm bg-primary-container text-on-primary-container rounded-lg font-headline-sm text-headline-sm hover:opacity-90 transition-all flex items-center gap-2 whitespace-nowrap shadow-md">
+<span>INICIAR DESAFIO</span>
+<span class="material-symbols-outlined text-xl">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<script>
+    function switchOs(osKey) {
+      const views = document.querySelectorAll('.os-view');
+      views.forEach(v => v.classList.add('hidden'));
+
+      const activeView = document.getElementById('view-' + osKey);
+      if (activeView) {
+        activeView.classList.remove('hidden');
+      }
+
+      const tabs = document.querySelectorAll('.os-tab-btn');
+      tabs.forEach(tab => {
+        tab.className = 'os-tab-btn flex items-center gap-2 px-space-md py-space-xs rounded-lg font-label-md text-label-md transition-all text-text-muted hover:text-text-primary';
+      });
+
+      const activeTab = document.getElementById('tab-btn-' + osKey);
+      if (activeTab) {
+        if (osKey === 'windows') {
+          activeTab.className = 'os-tab-btn flex items-center gap-2 px-space-md py-space-xs rounded-lg font-label-md text-label-md transition-all bg-primary-container text-on-primary-container shadow-md';
+        } else if (osKey === 'linux') {
+          activeTab.className = 'os-tab-btn flex items-center gap-2 px-space-md py-space-xs rounded-lg font-label-md text-label-md transition-all bg-tertiary text-on-tertiary-container shadow-md font-bold';
+        } else if (osKey === 'macos') {
+          activeTab.className = 'os-tab-btn flex items-center gap-2 px-space-md py-space-xs rounded-lg font-label-md text-label-md transition-all bg-secondary text-on-secondary-container shadow-md font-bold';
+        }
+      }
+
+      const cards = ['windows', 'linux', 'macos'];
+      cards.forEach(c => {
+        const cardElem = document.getElementById('card-trigger-' + c);
+        if (cardElem) {
+          if (c === osKey) {
+            cardElem.classList.remove('bg-surface-panel/60');
+            cardElem.classList.add('bg-surface-panel');
+          } else {
+            cardElem.classList.remove('bg-surface-panel');
+            cardElem.classList.add('bg-surface-panel/60');
+          }
+        }
+      });
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest pt-space-xl pb-space-lg"><div class="max-w-7xl mx-auto px-gutter"><div class="grid grid-cols-1 md:grid-cols-4 gap-space-xl mb-space-xl"><div class="flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm"><img alt="SynthCore Tech Academy Logo" class="h-6 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1WnYpWjs7QD6GlEi0dw9PPpkiae_hlOzmEAKXtq9ifZlOGsPjm1BUaZBYUQgxZ_p6kC4EgDa6iMTx9Im4BLkvfwdWO9BJeZDGHD5SGgkReWr2GVs3yUBiHjqXmpXuOSaq78HC1VUOxDINUUBIKD-Z24o1RF6wYwr4LYw0PrWZ6Ww35OhrtLTtCA0qa3yJLqq7wUbEmsFABHBagHBLR2UbXCw680PORKivSHZky_5-Q_"/><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-text-primary">SynthCore</span></div><p class="font-body-sm text-body-sm text-text-muted">Hub educacional cibernético dedicado à história, arquitetura de hardware e engenharia de software computacional interativo.</p><div class="flex items-center gap-space-sm mt-space-xs"><span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded bg-surface-container font-label-sm text-label-sm text-status-success"><span class="w-2 h-2 rounded-full bg-status-success animate-pulse"></span> CORE CLOUD ACTIVE</span></div></div><div class="flex flex-col gap-space-xs"><h4 class="font-label-lg text-label-lg uppercase tracking-wider text-text-primary mb-space-xs">Exploração</h4><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="historia" href="#">Linha do Tempo Tecnológica</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="hardware" href="#">Simulador de Montagem PC</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="hardware" href="#">Laboratório de Circuitos</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="software" href="#">Emulador Windows / Linux / macOS</a></div><div class="flex flex-col gap-space-xs"><h4 class="font-label-lg text-label-lg uppercase tracking-wider text-text-primary mb-space-xs">Academia</h4><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="sobre" href="#">Missão Educacional</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="sobre" href="#">Comunidade de Desenvolvedores</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="perfil" href="#">Mascote Interativo (Preguiça Synth)</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="perfil" href="#">Certificações e Badges</a></div><div class="flex flex-col gap-space-sm"><h4 class="font-label-lg text-label-lg uppercase tracking-wider text-text-primary mb-space-xs">Telemetria de Sistema</h4><div class="p-space-sm bg-surface-container rounded-lg flex flex-col gap-space-xs"><div class="flex justify-between items-center text-label-sm font-label-sm"><span class="text-text-muted">LATÊNCIA TERMINAL</span><span class="text-tertiary">12ms (SP-01)</span></div><div class="flex justify-between items-center text-label-sm font-label-sm"><span class="text-text-muted">VERSÃO DA PLATAFORMA</span><span class="text-primary">v4.18.2-CYBER</span></div><div class="flex justify-between items-center text-label-sm font-label-sm"><span class="text-text-muted">ESTADO DOS NODES</span><span class="text-status-success">99.98% OPERACIONAL</span></div></div></div></div><div class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md text-text-muted font-body-sm text-body-sm"><p>© 2025 SynthCore Academy. Plataforma de Ensino Computacional Avançado. Todos os direitos reservados.</p><div class="flex items-center gap-space-lg"><span class="font-label-sm text-label-sm text-text-muted">TELEMETRIA EM TEMPO REAL</span><span class="font-label-sm text-label-sm text-tertiary font-bold">SYNTH-PROTOCOL V3</span></div></div></div></footer></body></html>

@@ -1,0 +1,8 @@
+{
+  "name": "Remix Projeto Tech",
+  "description": "An immersive, dark-themed educational platform exploring computer history, hardware assembly, and software ecosystems with modern 3D animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

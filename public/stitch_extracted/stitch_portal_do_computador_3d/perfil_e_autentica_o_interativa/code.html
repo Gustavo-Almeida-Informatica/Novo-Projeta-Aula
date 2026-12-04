@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-secondary-fixed":"#2f1500","surface-base":"#0A0C10","surface":"#111318","surface-container-lowest":"#0c0e12","status-error":"#EF4444","on-secondary-container":"#613100","on-background":"#e2e2e8","on-tertiary-container":"#00373b","text-primary":"#F4F6FB","tertiary":"#00dbe9","status-success":"#10B981","tertiary-fixed":"#7df4ff","border-glow":"#FF6B00","outline-variant":"#5a4136","surface-bright":"#37393e","secondary-container":"#ff8a00","tertiary-container":"#00a9b4","outline":"#a98a7d","surface-variant":"#333539","on-error-container":"#ffdad6","secondary-fixed":"#ffdcc4","error-container":"#93000a","surface-dim":"#111318","on-surface":"#e2e2e8","tertiary-fixed-dim":"#00dbe9","surface-container":"#1e2024","primary-fixed-dim":"#ffb693","on-tertiary":"#00363a","on-primary":"#561f00","on-secondary-fixed-variant":"#6f3900","on-tertiary-fixed-variant":"#004f54","on-surface-variant":"#e2bfb0","on-tertiary-fixed":"#002022","surface-tint":"#ffb693","error":"#ffb4ab","text-muted":"#8A94A6","primary-container":"#ff6b00","surface-container-low":"#1a1c20","primary":"#ffb693","surface-container-highest":"#333539","primary-fixed":"#ffdbcc","cyber-cyan":"#00F0FF","on-error":"#690005","surface-panel":"#12151D","secondary":"#ffb77f","surface-container-high":"#282a2e","inverse-surface":"#e2e2e8","status-warning":"#F59E0B","inverse-primary":"#a04100","on-primary-container":"#572000","on-secondary":"#4e2600","on-primary-fixed-variant":"#7a3000","secondary-fixed-dim":"#ffb77f","background":"#111318","surface-glass":"rgba(18, 21, 29, 0.72)","on-primary-fixed":"#351000","inverse-on-surface":"#2f3035","border-glass":"rgba(255, 107, 0, 0.18)"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"gutter-mobile":"1rem","space-xs":"0.25rem","space-lg":"1.5rem","space-md":"1rem","gutter":"1.5rem","space-xl":"2.5rem","margin-mobile":"1.25rem","margin":"3rem","space-sm":"0.5rem"},fontFamily:{"headline-lg":["Space Grotesk"],"headline-xl-mobile":["Space Grotesk"],"code-inline":["Space Grotesk"],"body-lg":["Inter"],"body-md":["Inter"],"headline-xl":["Space Grotesk"],"headline-sm":["Space Grotesk"],"headline-md":["Space Grotesk"],"label-sm":["Space Grotesk"],"headline-lg-mobile":["Space Grotesk"],"body-sm":["Inter"],"label-lg":["Space Grotesk"],"label-md":["Space Grotesk"]},fontSize:{"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-xl-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"code-inline":["13px",{"lineHeight":"18px","letterSpacing":"0.02em","fontWeight":"500"}],"body-lg":["18px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"400"}],"body-md":["15px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}],"headline-xl":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"700"}],"headline-sm":["22px",{"lineHeight":"30px","letterSpacing":"0em","fontWeight":"600"}],"headline-md":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.12em","fontWeight":"700"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-sm":["13px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.06em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.08em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface-base font-body-md text-on-surface min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-glass backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="max-w-7xl mx-auto px-gutter h-20 flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><a class="flex items-center gap-space-sm group" data-path="historia" href="#"><img alt="SynthCore Tech Academy Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1WnYpWjs7QD6GlEi0dw9PPpkiae_hlOzmEAKXtq9ifZlOGsPjm1BUaZBYUQgxZ_p6kC4EgDa6iMTx9Im4BLkvfwdWO9BJeZDGHD5SGgkReWr2GVs3yUBiHjqXmpXuOSaq78HC1VUOxDINUUBIKD-Z24o1RF6wYwr4LYw0PrWZ6Ww35OhrtLTtCA0qa3yJLqq7wUbEmsFABHBagHBLR2UbXCw680PORKivSHZky_5-Q_"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-text-primary group-hover:text-primary transition-colors">SynthCore</span><span class="font-label-sm text-label-sm uppercase tracking-widest text-text-muted">Academy Terminal</span></div></a><div class="hidden xl:flex items-center bg-surface-container-low rounded-lg px-space-sm py-space-xs"><span class="font-label-sm text-label-sm text-text-muted mr-space-xs">ARCH</span><span class="font-label-sm text-label-sm text-tertiary font-bold tracking-wider">WEB / DESKTOP / MOBILE</span></div></div><nav class="hidden lg:flex items-center gap-space-xs bg-surface-container-lowest/80 p-1.5 rounded-xl" data-active-classes="bg-primary-container text-on-primary-container font-headline-sm rounded-lg"><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-path="historia" href="#">História</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-path="hardware" href="#">Hardware</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-path="software" href="#">Software</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-path="sobre" href="#">Sobre</a><a aria-current="page" class="px-space-md py-space-xs transition-all bg-primary-container text-on-primary-container font-headline-sm rounded-lg" data-path="perfil" href="#">Perfil</a></nav><div class="flex items-center gap-space-md"><div class="relative hidden sm:flex items-center"><span class="material-symbols-outlined absolute left-space-sm text-text-muted text-lg pointer-events-none">search</span><input class="w-48 xl:w-64 bg-surface-container-low text-text-primary placeholder:text-text-muted font-body-sm text-body-sm rounded-lg pl-9 pr-space-sm py-1.5 focus:outline-none focus:bg-surface-container transition-all" placeholder="Buscar módulos, specs, SO..." type="text"/></div><a class="flex items-center gap-space-sm pl-space-xs hover:opacity-90 transition-opacity" data-path="perfil" href="#"><div class="relative"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary-container/60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQmXbVQocZodnFpmv7pCThi9siVRVjMHS03LLwPFTksnOJVEbhwgbeKd4QTIjeXTVO7bJ82KN97JP-zOyqtJEzy2Cz8MmngEOpi0gvicZG_Knmxz7wCA0S0y2IWKVft6Lh0t3c3TAaV316_zAs98Hkg2oc_CJemcWyafX48m37__vIblvnryyOlPFKNBAKSsTURej268voQo0mYK4oQlsRVUVA0WJ6ph6EpR8Cosc"/><span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-status-success rounded-full ring-2 ring-surface-base"></span></div><div class="hidden md:flex flex-col text-left"><span class="font-label-md text-label-md text-text-primary leading-none">Operador</span><span class="font-label-sm text-label-sm text-primary leading-none mt-1">Nível 04</span></div></a></div></div></header><main class="w-full pt-20 bg-surface-base min-h-screen"><div class="flex flex-col w-full">
+<div class="w-full max-w-7xl mx-auto px-gutter py-space-xl flex flex-col gap-space-xl">
+<div class="relative w-full rounded-xl bg-surface-panel p-space-lg md:p-space-xl overflow-hidden shadow-2xl">
+<div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-primary-container/10 blur-3xl pointer-events-none"></div>
+<div class="absolute left-1/3 -bottom-20 w-80 h-80 rounded-full bg-tertiary/5 blur-3xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-lg">
+<div class="flex flex-col sm:flex-row items-center sm:items-start gap-space-lg w-full lg:w-auto">
+<div class="relative group">
+<div class="w-28 h-28 sm:w-32 sm:h-32 rounded-xl overflow-hidden shadow-[0_0_30px_rgba(255,107,0,0.3)] bg-surface-container-low flex items-center justify-center">
+<img alt="Tech Operator Profile Avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQmXbVQocZodnFpmv7pCThi9siVRVjMHS03LLwPFTksnOJVEbhwgbeKd4QTIjeXTVO7bJ82KN97JP-zOyqtJEzy2Cz8MmngEOpi0gvicZG_Knmxz7wCA0S0y2IWKVft6Lh0t3c3TAaV316_zAs98Hkg2oc_CJemcWyafX48m37__vIblvnryyOlPFKNBAKSsTURej268voQo0mYK4oQlsRVUVA0WJ6ph6EpR8Cosc"/>
+</div>
+<div class="absolute -bottom-2 -right-2 px-space-xs py-0.5 rounded bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase font-bold tracking-wider shadow-lg flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-surface-base"></span>
+              LVL 07
+            </div>
+</div>
+<div class="flex flex-col items-center sm:items-start text-center sm:text-left gap-space-xs">
+<div class="flex flex-wrap items-center justify-center sm:justify-start gap-space-xs">
+<span class="px-space-sm py-0.5 rounded bg-surface-container font-code-inline text-code-inline text-tertiary font-bold tracking-wider">UID: #SYNTH-9842</span>
+<span class="px-space-sm py-0.5 rounded bg-primary-container/20 text-primary-fixed-dim font-label-sm text-label-sm uppercase font-bold">Terminal Ativo</span>
+</div>
+<h1 class="font-headline-md text-headline-md text-text-primary tracking-tight">Kaelen Vance</h1>
+<p class="font-body-md text-body-md text-primary font-medium tracking-wide">Nível 7 • Cyber Architect</p>
+<p class="font-body-sm text-body-sm text-text-muted max-w-md">Especialista em Kernel Monolítico, microarquiteturas RISC-V e overclocking de barramentos.</p>
+</div>
+</div>
+<div class="w-full lg:w-80 flex flex-col gap-space-sm bg-surface-container-lowest/80 p-space-md rounded-xl backdrop-blur-md">
+<div class="flex justify-between items-center font-label-md text-label-md">
+<span class="text-text-muted flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-primary">bolt</span>
+              EXPERIÊNCIA (XP)
+            </span>
+<span class="text-text-primary font-bold"><span class="text-primary">8.450</span> / 10.000 XP</span>
+</div>
+<div class="w-full h-3 rounded-full bg-surface-container overflow-hidden p-0.5 flex items-center">
+<div class="h-full rounded-full bg-gradient-to-r from-primary via-primary-container to-secondary-container shadow-[0_0_12px_rgba(255,107,0,0.8)] transition-all duration-700 ease-out" id="user-xp-bar" style="width: 84.5%;"></div>
+</div>
+<div class="flex justify-between items-center text-label-sm font-label-sm text-text-muted pt-1">
+<span>Próximo nível: <span class="text-text-primary">Kernel Overlord</span></span>
+<span class="text-primary font-bold">+1.550 XP</span>
+</div>
+</div>
+</div>
+<div class="w-full flex flex-col gap-space-xs mt-space-md pt-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-text-muted">Badges &amp; Conquistas de Hardware</span>
+<span class="font-code-inline text-code-inline text-tertiary">3 / 8 DESBLOQUEADOS</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md">
+<div class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface-container-low shadow-sm">
+<div class="w-10 h-10 rounded-lg bg-primary-container/20 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">memory</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-text-primary truncate">Mestre do Hardware</span>
+<span class="font-body-sm text-body-sm text-text-muted truncate">Benchmark &amp; Clock Estável</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface-container-low shadow-sm">
+<div class="w-10 h-10 rounded-lg bg-tertiary/20 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">terminal</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-text-primary truncate">Compilador Linux</span>
+<span class="font-body-sm text-body-sm text-text-muted truncate">Compilou Gentoo em 42min</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface-container-low shadow-sm">
+<div class="w-10 h-10 rounded-lg bg-status-warning/20 flex items-center justify-center text-status-warning">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">developer_board</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-text-primary truncate">Montador de PCs</span>
+<span class="font-body-sm text-body-sm text-text-muted truncate">Gestão de Cabos Impecável</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<div class="rounded-xl bg-surface-panel p-space-lg md:p-space-xl shadow-xl flex flex-col gap-space-lg relative overflow-hidden">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-bold">TERMINAL DE ACESSO</span>
+<h2 class="font-headline-sm text-headline-sm text-text-primary">Autenticação de Operador</h2>
+</div>
+<div class="flex bg-surface-container-lowest p-1 rounded-lg">
+<button class="px-space-md py-1.5 rounded-lg font-label-md text-label-md transition-all duration-300 bg-primary-container text-on-primary-container font-bold shadow-md" id="tab-login" onclick="switchAuthTab('login')">
+                Fazer Login
+              </button>
+<button class="px-space-md py-1.5 rounded-lg font-label-md text-label-md transition-all duration-300 text-text-muted hover:text-text-primary" id="tab-register" onclick="switchAuthTab('register')">
+                Criar Conta
+              </button>
+</div>
+</div>
+<form class="flex flex-col gap-space-md" id="auth-form" onsubmit="event.preventDefault();">
+<div class="hidden flex-col gap-1.5" id="field-nickname">
+<label class="font-label-sm text-label-sm text-text-muted uppercase tracking-wider flex items-center justify-between">
+<span>Nickname Gamer / Identificador</span>
+<span class="text-tertiary">OP_SYNTH</span>
+</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-space-md text-text-muted text-lg pointer-events-none">tag</span>
+<input class="w-full bg-surface-container-lowest text-text-primary placeholder:text-text-muted/60 font-code-inline text-code-inline rounded-lg pl-11 pr-space-md py-3 focus:outline-none focus:bg-surface-container shadow-inner" id="input-nickname" placeholder="ex: CyberSamurai_99" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-sm text-label-sm text-text-muted uppercase tracking-wider flex items-center justify-between">
+<span>E-mail Corporativo ou Cyber</span>
+<span class="text-text-muted/60">NODE-TLS SECURE</span>
+</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-space-md text-text-muted text-lg pointer-events-none">alternate_email</span>
+<input class="w-full bg-surface-container-lowest text-text-primary placeholder:text-text-muted/60 font-code-inline text-code-inline rounded-lg pl-11 pr-space-md py-3 focus:outline-none focus:bg-surface-container shadow-inner" id="input-email" placeholder="seu-email@synthcore.tech" type="email" value="operador@synthcore.tech"/>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<label class="font-label-sm text-label-sm text-text-muted uppercase tracking-wider">Chave Criptográfica (Senha)</label>
+<button class="text-xs text-primary hover:underline font-label-sm" onclick="togglePasswordVisibility()" type="button">Alternar Visão</button>
+</div>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-space-md text-text-muted text-lg pointer-events-none">lock</span>
+<input class="w-full bg-surface-container-lowest text-text-primary placeholder:text-text-muted/60 font-code-inline text-code-inline rounded-lg pl-11 pr-space-md py-3 focus:outline-none focus:bg-surface-container shadow-inner" id="input-password" oninput="updatePasswordStrength(this.value)" placeholder="Mínimo 8 caracteres e hashes seguros" type="password" value="synth_pass_2025"/>
+</div>
+<div class="flex flex-col gap-1 mt-1">
+<div class="flex justify-between items-center text-label-sm font-label-sm text-text-muted">
+<span>Força da Cifra:</span>
+<span class="text-status-success font-bold uppercase tracking-wider" id="strength-label">Alta (Quântica)</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container-lowest overflow-hidden flex gap-1">
+<div class="h-full flex-1 rounded bg-status-success" id="bar-1"></div>
+<div class="h-full flex-1 rounded bg-status-success" id="bar-2"></div>
+<div class="h-full flex-1 rounded bg-status-success" id="bar-3"></div>
+<div class="h-full flex-1 rounded bg-status-success" id="bar-4"></div>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-center justify-between gap-space-sm pt-space-xs">
+<label class="flex items-center gap-space-sm cursor-pointer select-none text-body-sm font-body-sm text-text-muted">
+<input checked="" class="w-4 h-4 rounded bg-surface-container-lowest accent-primary-container cursor-pointer" type="checkbox"/>
+<span>Manter autenticação ativa no Node</span>
+</label>
+<a class="font-body-sm text-body-sm text-primary hover:underline" href="#">Recuperar chave mestra?</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md pt-space-sm">
+<button class="w-full py-3.5 px-space-md rounded-lg bg-primary-container text-on-primary-container font-headline-sm text-label-lg uppercase tracking-wider font-bold shadow-[0_0_20px_rgba(255,107,0,0.4)] hover:brightness-110 active:scale-[0.98] transition-all flex items-center justify-center gap-space-xs" id="btn-submit" onclick="triggerSuccessAuth()" type="button">
+<span class="material-symbols-outlined text-lg">login</span>
+<span>Entrar com Sucesso</span>
+</button>
+<button class="w-full py-3.5 px-space-md rounded-lg bg-surface-container-high text-primary font-headline-sm text-label-lg uppercase tracking-wider font-bold hover:bg-surface-container-highest active:scale-[0.98] transition-all flex items-center justify-center gap-space-xs shadow-md" onclick="triggerSlothError('validation')" type="button">
+<span class="material-symbols-outlined text-lg text-status-warning">bug_report</span>
+<span>Simular Erro de Validação</span>
+</button>
+</div>
+</form>
+<div class="relative flex items-center justify-center">
+<span class="bg-surface-panel px-space-md font-label-sm text-label-sm text-text-muted uppercase tracking-widest relative z-10">OU ACESSE VIA REDE DISTRIBUÍDA</span>
+<div class="absolute inset-0 flex items-center">
+<div class="w-full h-px bg-surface-container"></div>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-space-sm">
+<button class="py-2.5 px-space-sm rounded-lg bg-surface-container-lowest hover:bg-surface-container text-text-primary font-label-sm text-label-sm uppercase flex items-center justify-center gap-1.5 transition-colors shadow-sm" onclick="triggerSlothError('github')">
+<span class="material-symbols-outlined text-base">terminal</span> GitHub
+            </button>
+<button class="py-2.5 px-space-sm rounded-lg bg-surface-container-lowest hover:bg-surface-container text-text-primary font-label-sm text-label-sm uppercase flex items-center justify-center gap-1.5 transition-colors shadow-sm" onclick="triggerSlothError('discord')">
+<span class="material-symbols-outlined text-base">forum</span> Discord
+            </button>
+<button class="py-2.5 px-space-sm rounded-lg bg-surface-container-lowest hover:bg-surface-container text-text-primary font-label-sm text-label-sm uppercase flex items-center justify-center gap-1.5 transition-colors shadow-sm" onclick="triggerSuccessAuth()">
+<span class="material-symbols-outlined text-base">key</span> Passkey
+            </button>
+</div>
+</div>
+<div class="hidden rounded-xl bg-surface-panel p-space-lg shadow-[0_0_35px_rgba(255,107,0,0.25)] relative overflow-hidden transition-all duration-500" id="success-banner">
+<div class="absolute -right-12 -bottom-12 w-48 h-48 bg-primary-container/20 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex items-start gap-space-md relative z-10">
+<div class="w-12 h-12 rounded-xl bg-status-success/20 text-status-success flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-widest">AUTENTICAÇÃO CONCLUÍDA</span>
+<h3 class="font-headline-sm text-headline-sm text-text-primary">Acesso Concedido! Bem-vindo de volta à SynthCore Academy</h3>
+<p class="font-body-sm text-body-sm text-text-muted">Seu terminal foi sincronizado com sucesso aos nós de computação central. As bibliotecas de circuitos e compiladores estão prontos para execução.</p>
+<div class="flex items-center gap-space-md mt-space-sm">
+<span class="font-code-inline text-code-inline text-tertiary">TOKEN: JWT_SYNTH_OK_200</span>
+<button class="text-primary hover:underline font-label-sm text-label-sm uppercase font-bold" onclick="dismissSuccess()">Dispensar Aviso</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<div class="rounded-xl bg-surface-panel p-space-lg shadow-xl relative overflow-hidden flex flex-col gap-space-md" id="sloth-error-card">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-status-warning animate-pulse"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-text-muted">MASCOTE &amp; DIAGNÓSTICO</span>
+</div>
+<span class="px-space-sm py-0.5 rounded bg-surface-container text-text-muted font-code-inline text-code-inline" id="sloth-badge-status">MODO SONO: ATIVO</span>
+</div>
+<div class="relative w-full h-56 bg-surface-container-lowest rounded-xl flex items-center justify-center overflow-hidden shadow-inner p-space-sm">
+<div class="absolute inset-0 bg-gradient-to-b from-primary/5 to-transparent pointer-events-none"></div>
+<svg class="w-full h-full max-h-52 drop-shadow-lg transition-transform duration-500 ease-in-out" id="sloth-svg" viewbox="0 0 280 200">
+<rect fill="#1e2024" height="12" rx="6" width="280" x="0" y="24"></rect>
+<rect fill="#00dbe9" height="4" opacity="0.3" width="280" x="0" y="28"></rect>
+<g class="transition-transform duration-700" id="sloth-body-group">
+<ellipse cx="140" cy="100" fill="#5a4136" rx="46" ry="38"></ellipse>
+<ellipse cx="140" cy="104" fill="#37393e" rx="34" ry="26"></ellipse>
+<ellipse cx="140" cy="80" fill="#a98a7d" rx="30" ry="24"></ellipse>
+<ellipse cx="128" cy="82" fill="#1e2024" rx="10" ry="6" transform="rotate(-15 128 82)"></ellipse>
+<ellipse cx="152" cy="82" fill="#1e2024" rx="10" ry="6" transform="rotate(15 152 82)"></ellipse>
+<g id="sloth-eyes-sleeping">
+<path d="M 124 82 Q 128 86 132 82" fill="none" stroke="#ffb693" stroke-linecap="round" stroke-width="2.5"></path>
+<path d="M 148 82 Q 152 86 156 82" fill="none" stroke="#ffb693" stroke-linecap="round" stroke-width="2.5"></path>
+</g>
+<g class="hidden" id="sloth-eyes-awake">
+<circle cx="128" cy="82" fill="#00F0FF" r="3.5"></circle>
+<circle cx="152" cy="82" fill="#00F0FF" r="3.5"></circle>
+<circle cx="129" cy="81" fill="#ffffff" r="1.2"></circle>
+<circle cx="153" cy="81" fill="#ffffff" r="1.2"></circle>
+</g>
+<ellipse cx="140" cy="90" fill="#0A0C10" rx="6" ry="4"></ellipse>
+<path d="M 137 94 Q 140 97 143 94" fill="none" stroke="#0A0C10" stroke-linecap="round" stroke-width="1.5"></path>
+<path d="M 108 30 C 108 55, 114 85, 122 96" fill="none" stroke="#5a4136" stroke-linecap="round" stroke-width="14"></path>
+<path d="M 172 30 C 172 55, 166 85, 158 96" fill="none" stroke="#5a4136" stroke-linecap="round" stroke-width="14"></path>
+<path d="M 105 24 Q 108 14 114 24" fill="none" stroke="#ff8a00" stroke-linecap="round" stroke-width="3"></path>
+<path d="M 166 24 Q 172 14 175 24" fill="none" stroke="#ff8a00" stroke-linecap="round" stroke-width="3"></path>
+<rect fill="#12151D" height="48" rx="6" stroke="#ff8a00" stroke-width="1" width="140" x="70" y="130"></rect>
+<text fill="#FF6B00" font-family="'Space Grotesk', monospace" font-size="9" font-weight="700" id="sloth-led-text" letter-spacing="1" text-anchor="middle" x="140" y="152">ERR // PREGUIÇA: SLEEP</text>
+<text fill="#8A94A6" font-family="'Inter', sans-serif" font-size="8" text-anchor="middle" x="140" y="167">SYNTH-CORE RETRY NODE</text>
+</g>
+<g id="sloth-zzz">
+<text fill="#ffb77f" font-family="'Space Grotesk'" font-size="12" font-weight="bold" opacity="0.8" x="175" y="65">Z</text>
+<text fill="#ffb77f" font-family="'Space Grotesk'" font-size="16" font-weight="bold" opacity="0.6" x="188" y="52">Z</text>
+<text fill="#ff6b00" font-family="'Space Grotesk'" font-size="20" font-weight="bold" opacity="0.4" x="202" y="38">Z</text>
+</g>
+</svg>
+</div>
+<div class="flex flex-col gap-1.5 bg-surface-container-lowest/80 p-space-md rounded-lg">
+<div class="flex items-center gap-1.5 text-status-warning">
+<span class="material-symbols-outlined text-base">warning</span>
+<span class="font-label-md text-label-md uppercase font-bold text-status-warning" id="sloth-title">Erro 404: O bicho-preguiça dormiu no teclado!</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-muted" id="sloth-desc">Credenciais incorretas ou conexão lenta demais para quem tem preguiça!</p>
+<div class="mt-1 pt-1 border-t border-surface-container flex items-start gap-1.5 text-primary text-body-sm font-body-sm">
+<span class="material-symbols-outlined text-sm shrink-0 mt-0.5">tips_and_updates</span>
+<span class="italic" id="sloth-tip">Dica da Preguiça: Verifique se sua senha tem ao menos 8 caracteres e tente novamente sem pressa.</span>
+</div>
+</div>
+<div class="flex items-center justify-between gap-space-sm">
+<button class="flex-1 py-2.5 px-space-md rounded-lg bg-surface-container hover:bg-surface-container-high text-text-primary font-label-md text-label-md uppercase font-bold transition-all flex items-center justify-center gap-2 shadow-sm" id="btn-wake-sloth" onclick="wakeSloth()" type="button">
+<span class="material-symbols-outlined text-base text-primary">alarm</span>
+<span>Acordar Mascote e Revalidar</span>
+</button>
+<button class="p-2.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-text-muted hover:text-text-primary transition-all" onclick="cycleSlothMessage()" title="Outro erro do Mascote" type="button">
+<span class="material-symbols-outlined text-base">refresh</span>
+</button>
+</div>
+</div>
+<div class="rounded-xl bg-surface-panel p-space-lg shadow-xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-text-primary">Configurações da Conta Multiplataforma</h3>
+<span class="material-symbols-outlined text-text-muted">settings</span>
+</div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-tertiary">cloud_sync</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-text-primary">Sincronização na Nuvem</span>
+<span class="font-body-sm text-body-sm text-text-muted">Progresso espelhado Desktop &amp; Web</span>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-base after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-text-primary after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary">contrast</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-text-primary">Modo Dark / Neon Glow</span>
+<span class="font-body-sm text-body-sm text-text-muted">Painel cibernético com alta luminescência</span>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-base after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-text-primary after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-status-warning">notifications_active</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-text-primary">Notificações de Novos Cursos</span>
+<span class="font-body-sm text-body-sm text-text-muted">Avisos imediatos sobre módulos de HW &amp; SO</span>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-base after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-text-primary after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs text-text-muted font-code-inline text-code-inline">
+<span>SESSÃO: ID-90812-SP</span>
+<span class="text-status-success flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-status-success"></span>
+              CRIPTOGRAFIA RSA-4096
+            </span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="pointer-events-none fixed inset-0 z-50 overflow-hidden hidden" id="confetti-container"></div>
+</div>
+<script>
+  let isLogin = true;
+  let slothAwake = false;
+
+  const slothMessages = [
+    {
+      title: "Erro 404: O bicho-preguiça dormiu no teclado!",
+      desc: "Credenciais incorretas ou conexão lenta demais para quem tem preguiça!",
+      tip: "Dica da Preguiça: Verifique se sua senha tem ao menos 8 caracteres e tente novamente sem pressa.",
+      led: "ERR // PREGUIÇA: SLEEP"
+    },
+    {
+      title: "Erro 503: Pacotes em marcha lenta!",
+      desc: "O gateway de autenticação demorou mais que a digestão de uma folha de embaúba.",
+      tip: "Dica da Preguiça: Respire fundo, tome um gole d'água e clique em revalidar.",
+      led: "ERR // TIME_OUT_SLOW"
+    },
+    {
+      title: "Erro 401: Assinatura de Chave Inválida!",
+      desc: "O hash inserido não coincide com nenhum nó mestre da SynthCore.",
+      tip: "Dica da Preguiça: Confira se a tecla Caps Lock está ativada por engano.",
+      led: "ERR // INVALID_TOKEN"
+    }
+  ];
+  let currentMsgIndex = 0;
+
+  function switchAuthTab(mode) {
+    const tabLogin = document.getElementById('tab-login');
+    const tabRegister = document.getElementById('tab-register');
+    const fieldNick = document.getElementById('field-nickname');
+    const btnSubmit = document.getElementById('btn-submit');
+
+    if (mode === 'login') {
+      isLogin = true;
+      tabLogin.className = "px-space-md py-1.5 rounded-lg font-label-md text-label-md transition-all duration-300 bg-primary-container text-on-primary-container font-bold shadow-md";
+      tabRegister.className = "px-space-md py-1.5 rounded-lg font-label-md text-label-md transition-all duration-300 text-text-muted hover:text-text-primary";
+      fieldNick.classList.add('hidden');
+      fieldNick.classList.remove('flex');
+      btnSubmit.querySelector('span:last-child').innerText = 'Entrar com Sucesso';
+    } else {
+      isLogin = false;
+      tabRegister.className = "px-space-md py-1.5 rounded-lg font-label-md text-label-md transition-all duration-300 bg-primary-container text-on-primary-container font-bold shadow-md";
+      tabLogin.className = "px-space-md py-1.5 rounded-lg font-label-md text-label-md transition-all duration-300 text-text-muted hover:text-text-primary";
+      fieldNick.classList.remove('hidden');
+      fieldNick.classList.add('flex');
+      btnSubmit.querySelector('span:last-child').innerText = 'Criar e Ativar Conta';
+    }
+  }
+
+  function togglePasswordVisibility() {
+    const passInput = document.getElementById('input-password');
+    passInput.type = passInput.type === 'password' ? 'text' : 'password';
+  }
+
+  function updatePasswordStrength(val) {
+    const bar1 = document.getElementById('bar-1');
+    const bar2 = document.getElementById('bar-2');
+    const bar3 = document.getElementById('bar-3');
+    const bar4 = document.getElementById('bar-4');
+    const label = document.getElementById('strength-label');
+
+    const len = val.length;
+    if (len === 0) {
+      label.innerText = 'Vazia';
+      label.className = 'text-text-muted font-bold uppercase tracking-wider';
+      [bar1, bar2, bar3, bar4].forEach(b => b.className = 'h-full flex-1 rounded bg-surface-container');
+    } else if (len < 6) {
+      label.innerText = 'Muito Fraca';
+      label.className = 'text-status-error font-bold uppercase tracking-wider';
+      bar1.className = 'h-full flex-1 rounded bg-status-error';
+      [bar2, bar3, bar4].forEach(b => b.className = 'h-full flex-1 rounded bg-surface-container');
+    } else if (len < 10) {
+      label.innerText = 'Média';
+      label.className = 'text-status-warning font-bold uppercase tracking-wider';
+      bar1.className = 'h-full flex-1 rounded bg-status-warning';
+      bar2.className = 'h-full flex-1 rounded bg-status-warning';
+      [bar3, bar4].forEach(b => b.className = 'h-full flex-1 rounded bg-surface-container');
+    } else {
+      label.innerText = 'Alta (Quântica)';
+      label.className = 'text-status-success font-bold uppercase tracking-wider';
+      [bar1, bar2, bar3, bar4].forEach(b => b.className = 'h-full flex-1 rounded bg-status-success');
+    }
+  }
+
+  function triggerSuccessAuth() {
+    const banner = document.getElementById('success-banner');
+    banner.classList.remove('hidden');
+    banner.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+    launchConfetti();
+
+    const xpBar = document.getElementById('user-xp-bar');
+    if (xpBar) {
+      xpBar.style.width = '92%';
+      setTimeout(() => {
+        xpBar.style.width = '84.5%';
+      }, 2500);
+    }
+  }
+
+  function dismissSuccess() {
+    const banner = document.getElementById('success-banner');
+    banner.classList.add('hidden');
+  }
+
+  function triggerSlothError(type) {
+    const card = document.getElementById('sloth-error-card');
+    card.classList.add('ring-2', 'ring-status-warning');
+    setTimeout(() => card.classList.remove('ring-2', 'ring-status-warning'), 1200);
+
+    if (type === 'validation') {
+      currentMsgIndex = 0;
+    } else if (type === 'github' || type === 'discord') {
+      currentMsgIndex = 1;
+    }
+    applySlothMessage();
+    sleepSlothVisuals();
+  }
+
+  function cycleSlothMessage() {
+    currentMsgIndex = (currentMsgIndex + 1) % slothMessages.length;
+    applySlothMessage();
+  }
+
+  function applySlothMessage() {
+    const m = slothMessages[currentMsgIndex];
+    document.getElementById('sloth-title').innerText = m.title;
+    document.getElementById('sloth-desc').innerText = m.desc;
+    document.getElementById('sloth-tip').innerText = m.tip;
+    document.getElementById('sloth-led-text').textContent = m.led;
+  }
+
+  function wakeSloth() {
+    const sleepingEyes = document.getElementById('sloth-eyes-sleeping');
+    const awakeEyes = document.getElementById('sloth-eyes-awake');
+    const zzz = document.getElementById('sloth-zzz');
+    const badge = document.getElementById('sloth-badge-status');
+    const ledText = document.getElementById('sloth-led-text');
+    const bodyGroup = document.getElementById('sloth-body-group');
+
+    sleepingEyes.classList.add('hidden');
+    awakeEyes.classList.remove('hidden');
+    zzz.classList.add('hidden');
+    badge.innerText = 'STATUS: ACORDADO & ATENTO';
+    badge.className = 'px-space-sm py-0.5 rounded bg-status-success/20 text-status-success font-code-inline text-code-inline font-bold';
+    ledText.textContent = 'SYNTH // REVALIDADO!';
+    ledText.setAttribute('fill', '#00F0FF');
+
+    bodyGroup.style.transform = 'translateY(-6px) scale(1.02)';
+
+    setTimeout(() => {
+      sleepSlothVisuals();
+    }, 4000);
+  }
+
+  function sleepSlothVisuals() {
+    const sleepingEyes = document.getElementById('sloth-eyes-sleeping');
+    const awakeEyes = document.getElementById('sloth-eyes-awake');
+    const zzz = document.getElementById('sloth-zzz');
+    const badge = document.getElementById('sloth-badge-status');
+    const ledText = document.getElementById('sloth-led-text');
+    const bodyGroup = document.getElementById('sloth-body-group');
+
+    sleepingEyes.classList.remove('hidden');
+    awakeEyes.classList.add('hidden');
+    zzz.classList.remove('hidden');
+    badge.innerText = 'MODO SONO: ATIVO';
+    badge.className = 'px-space-sm py-0.5 rounded bg-surface-container text-text-muted font-code-inline text-code-inline';
+    ledText.textContent = slothMessages[currentMsgIndex].led;
+    ledText.setAttribute('fill', '#FF6B00');
+
+    bodyGroup.style.transform = 'none';
+  }
+
+  function launchConfetti() {
+    const container = document.getElementById('confetti-container');
+    container.innerHTML = '';
+    container.classList.remove('hidden');
+
+    const colors = ['#FF6B00', '#00dbe9', '#ffb77f', '#ffffff', '#10B981'];
+    for (let i = 0; i < 45; i++) {
+      const piece = document.createElement('div');
+      const size = Math.floor(Math.random() * 8) + 6;
+      const left = Math.floor(Math.random() * 100);
+      const bg = colors[Math.floor(Math.random() * colors.length)];
+      const delay = Math.random() * 0.4;
+      const duration = 1.8 + Math.random() * 1.5;
+
+      piece.style.cssText = `
+        position: absolute;
+        width: ${size}px;
+        height: ${size * 1.4}px;
+        background-color: ${bg};
+        left: ${left}%;
+        top: -20px;
+        opacity: 0.9;
+        border-radius: 2px;
+        transform: rotate(${Math.random() * 360}deg);
+        animation: confetti-fall ${duration}s cubic-bezier(0.25, 0.46, 0.45, 0.94) ${delay}s forwards;
+      `;
+      container.appendChild(piece);
+    }
+
+    setTimeout(() => {
+      container.classList.add('hidden');
+      container.innerHTML = '';
+    }, 3500);
+  }
+</script>
+<style>
+  @keyframes confetti-fall {
+    0% {
+      transform: translateY(0) rotate(0deg);
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(105vh) rotate(720deg);
+      opacity: 0;
+    }
+  }
+</style></main><footer class="w-full bg-surface-container-lowest pt-space-xl pb-space-lg"><div class="max-w-7xl mx-auto px-gutter"><div class="grid grid-cols-1 md:grid-cols-4 gap-space-xl mb-space-xl"><div class="flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm"><img alt="SynthCore Tech Academy Logo" class="h-6 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1WnYpWjs7QD6GlEi0dw9PPpkiae_hlOzmEAKXtq9ifZlOGsPjm1BUaZBYUQgxZ_p6kC4EgDa6iMTx9Im4BLkvfwdWO9BJeZDGHD5SGgkReWr2GVs3yUBiHjqXmpXuOSaq78HC1VUOxDINUUBIKD-Z24o1RF6wYwr4LYw0PrWZ6Ww35OhrtLTtCA0qa3yJLqq7wUbEmsFABHBagHBLR2UbXCw680PORKivSHZky_5-Q_"/><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-text-primary">SynthCore</span></div><p class="font-body-sm text-body-sm text-text-muted">Hub educacional cibernético dedicado à história, arquitetura de hardware e engenharia de software computacional interativo.</p><div class="flex items-center gap-space-sm mt-space-xs"><span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded bg-surface-container font-label-sm text-label-sm text-status-success"><span class="w-2 h-2 rounded-full bg-status-success animate-pulse"></span> CORE CLOUD ACTIVE</span></div></div><div class="flex flex-col gap-space-xs"><h4 class="font-label-lg text-label-lg uppercase tracking-wider text-text-primary mb-space-xs">Exploração</h4><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="historia" href="#">Linha do Tempo Tecnológica</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="hardware" href="#">Simulador de Montagem PC</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="hardware" href="#">Laboratório de Circuitos</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="software" href="#">Emulador Windows / Linux / macOS</a></div><div class="flex flex-col gap-space-xs"><h4 class="font-label-lg text-label-lg uppercase tracking-wider text-text-primary mb-space-xs">Academia</h4><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="sobre" href="#">Missão Educacional</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="sobre" href="#">Comunidade de Desenvolvedores</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="perfil" href="#">Mascote Interativo (Preguiça Synth)</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="perfil" href="#">Certificações e Badges</a></div><div class="flex flex-col gap-space-sm"><h4 class="font-label-lg text-label-lg uppercase tracking-wider text-text-primary mb-space-xs">Telemetria de Sistema</h4><div class="p-space-sm bg-surface-container rounded-lg flex flex-col gap-space-xs"><div class="flex justify-between items-center text-label-sm font-label-sm"><span class="text-text-muted">LATÊNCIA TERMINAL</span><span class="text-tertiary">12ms (SP-01)</span></div><div class="flex justify-between items-center text-label-sm font-label-sm"><span class="text-text-muted">VERSÃO DA PLATAFORMA</span><span class="text-primary">v4.18.2-CYBER</span></div><div class="flex justify-between items-center text-label-sm font-label-sm"><span class="text-text-muted">ESTADO DOS NODES</span><span class="text-status-success">99.98% OPERACIONAL</span></div></div></div></div><div class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md text-text-muted font-body-sm text-body-sm"><p>© 2025 SynthCore Academy. Plataforma de Ensino Computacional Avançado. Todos os direitos reservados.</p><div class="flex items-center gap-space-lg"><span class="font-label-sm text-label-sm text-text-muted">TELEMETRIA EM TEMPO REAL</span><span class="font-label-sm text-label-sm text-tertiary font-bold">SYNTH-PROTOCOL V3</span></div></div></div></footer></body></html>

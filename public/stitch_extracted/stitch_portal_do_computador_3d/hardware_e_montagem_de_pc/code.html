@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-secondary-fixed":"#2f1500","surface-base":"#0A0C10","surface":"#111318","surface-container-lowest":"#0c0e12","status-error":"#EF4444","on-secondary-container":"#613100","on-background":"#e2e2e8","on-tertiary-container":"#00373b","text-primary":"#F4F6FB","tertiary":"#00dbe9","status-success":"#10B981","tertiary-fixed":"#7df4ff","border-glow":"#FF6B00","outline-variant":"#5a4136","surface-bright":"#37393e","secondary-container":"#ff8a00","tertiary-container":"#00a9b4","outline":"#a98a7d","surface-variant":"#333539","on-error-container":"#ffdad6","secondary-fixed":"#ffdcc4","error-container":"#93000a","surface-dim":"#111318","on-surface":"#e2e2e8","tertiary-fixed-dim":"#00dbe9","surface-container":"#1e2024","primary-fixed-dim":"#ffb693","on-tertiary":"#00363a","on-primary":"#561f00","on-secondary-fixed-variant":"#6f3900","on-tertiary-fixed-variant":"#004f54","on-surface-variant":"#e2bfb0","on-tertiary-fixed":"#002022","surface-tint":"#ffb693","error":"#ffb4ab","text-muted":"#8A94A6","primary-container":"#ff6b00","surface-container-low":"#1a1c20","primary":"#ffb693","surface-container-highest":"#333539","primary-fixed":"#ffdbcc","cyber-cyan":"#00F0FF","on-error":"#690005","surface-panel":"#12151D","secondary":"#ffb77f","surface-container-high":"#282a2e","inverse-surface":"#e2e2e8","status-warning":"#F59E0B","inverse-primary":"#a04100","on-primary-container":"#572000","on-secondary":"#4e2600","on-primary-fixed-variant":"#7a3000","secondary-fixed-dim":"#ffb77f","background":"#111318","surface-glass":"rgba(18, 21, 29, 0.72)","on-primary-fixed":"#351000","inverse-on-surface":"#2f3035","border-glass":"rgba(255, 107, 0, 0.18)"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"gutter-mobile":"1rem","space-xs":"0.25rem","space-lg":"1.5rem","space-md":"1rem","gutter":"1.5rem","space-xl":"2.5rem","margin-mobile":"1.25rem","margin":"3rem","space-sm":"0.5rem"},fontFamily:{"headline-lg":["Space Grotesk"],"headline-xl-mobile":["Space Grotesk"],"code-inline":["Space Grotesk"],"body-lg":["Inter"],"body-md":["Inter"],"headline-xl":["Space Grotesk"],"headline-sm":["Space Grotesk"],"headline-md":["Space Grotesk"],"label-sm":["Space Grotesk"],"headline-lg-mobile":["Space Grotesk"],"body-sm":["Inter"],"label-lg":["Space Grotesk"],"label-md":["Space Grotesk"]},fontSize:{"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-xl-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"code-inline":["13px",{"lineHeight":"18px","letterSpacing":"0.02em","fontWeight":"500"}],"body-lg":["18px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"400"}],"body-md":["15px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}],"headline-xl":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"700"}],"headline-sm":["22px",{"lineHeight":"30px","letterSpacing":"0em","fontWeight":"600"}],"headline-md":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.12em","fontWeight":"700"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-sm":["13px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.06em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.08em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface-base font-body-md text-on-surface min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-glass backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="max-w-7xl mx-auto px-gutter h-20 flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><a class="flex items-center gap-space-sm group" data-path="historia" href="#"><img alt="SynthCore Tech Academy Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1WnYpWjs7QD6GlEi0dw9PPpkiae_hlOzmEAKXtq9ifZlOGsPjm1BUaZBYUQgxZ_p6kC4EgDa6iMTx9Im4BLkvfwdWO9BJeZDGHD5SGgkReWr2GVs3yUBiHjqXmpXuOSaq78HC1VUOxDINUUBIKD-Z24o1RF6wYwr4LYw0PrWZ6Ww35OhrtLTtCA0qa3yJLqq7wUbEmsFABHBagHBLR2UbXCw680PORKivSHZky_5-Q_"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-text-primary group-hover:text-primary transition-colors">SynthCore</span><span class="font-label-sm text-label-sm uppercase tracking-widest text-text-muted">Academy Terminal</span></div></a><div class="hidden xl:flex items-center bg-surface-container-low rounded-lg px-space-sm py-space-xs"><span class="font-label-sm text-label-sm text-text-muted mr-space-xs">ARCH</span><span class="font-label-sm text-label-sm text-tertiary font-bold tracking-wider">WEB / DESKTOP / MOBILE</span></div></div><nav class="hidden lg:flex items-center gap-space-xs bg-surface-container-lowest/80 p-1.5 rounded-xl" data-active-classes="bg-primary-container text-on-primary-container font-headline-sm rounded-lg"><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-path="historia" href="#">História</a><a aria-current="page" class="px-space-md py-space-xs transition-all bg-primary-container text-on-primary-container font-headline-sm rounded-lg" data-path="hardware" href="#">Hardware</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-path="software" href="#">Software</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-path="sobre" href="#">Sobre</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-path="perfil" href="#">Perfil</a></nav><div class="flex items-center gap-space-md"><div class="relative hidden sm:flex items-center"><span class="material-symbols-outlined absolute left-space-sm text-text-muted text-lg pointer-events-none">search</span><input class="w-48 xl:w-64 bg-surface-container-low text-text-primary placeholder:text-text-muted font-body-sm text-body-sm rounded-lg pl-9 pr-space-sm py-1.5 focus:outline-none focus:bg-surface-container transition-all" placeholder="Buscar módulos, specs, SO..." type="text"/></div><a class="flex items-center gap-space-sm pl-space-xs hover:opacity-90 transition-opacity" data-path="perfil" href="#"><div class="relative"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary-container/60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQmXbVQocZodnFpmv7pCThi9siVRVjMHS03LLwPFTksnOJVEbhwgbeKd4QTIjeXTVO7bJ82KN97JP-zOyqtJEzy2Cz8MmngEOpi0gvicZG_Knmxz7wCA0S0y2IWKVft6Lh0t3c3TAaV316_zAs98Hkg2oc_CJemcWyafX48m37__vIblvnryyOlPFKNBAKSsTURej268voQo0mYK4oQlsRVUVA0WJ6ph6EpR8Cosc"/><span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-status-success rounded-full ring-2 ring-surface-base"></span></div><div class="hidden md:flex flex-col text-left"><span class="font-label-md text-label-md text-text-primary leading-none">Operador</span><span class="font-label-sm text-label-sm text-primary leading-none mt-1">Nível 04</span></div></a></div></div></header><main class="w-full pt-20 bg-surface-base min-h-screen"><div class="flex flex-col w-full">
+<div class="relative w-full overflow-hidden bg-surface-container-lowest">
+<div class="absolute -top-32 left-1/4 w-96 h-96 bg-primary-container/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute top-1/2 -right-20 w-80 h-80 bg-tertiary/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-gutter py-space-xl relative z-10">
+<div class="flex flex-wrap items-center justify-between gap-space-md mb-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center gap-1.5 px-space-sm py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-primary">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-ping"></span>
+            SYS_HARDWARE // MOD-02
+          </span>
+<span class="font-code-inline text-code-inline text-text-muted">|</span>
+<span class="font-label-sm text-label-sm text-tertiary">ARQUITETURA DE SILÍCIO &amp; MONTAGEM FÍSICA</span>
+</div>
+<div class="flex items-center gap-space-xs font-code-inline text-code-inline text-text-muted bg-surface-container-low px-space-sm py-1 rounded">
+<span class="text-status-success">TELEMETRIA ATIVA</span>
+<span>•</span>
+<span>6 MÓDULOS DE ENSINO</span>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-end">
+<div class="lg:col-span-8 flex flex-col gap-space-sm">
+<p class="font-headline-xl text-headline-xl text-text-primary tracking-tight">
+            Anatomia do <span class="text-primary-container">Silício</span> &amp; Engenharia de Montagem
+          </p>
+<p class="font-body-lg text-body-lg text-text-muted max-w-3xl">
+            Dos tubos de vácuo termoiônicos de 1946 aos chips monolíticos empilhados em litografia de 3 nanômetros. Compare o salto civilizatório da computação e domine a montagem física de alta fidelidade sem erros.
+          </p>
+</div>
+<div class="lg:col-span-4 flex flex-col gap-space-xs bg-surface-panel p-space-md rounded-xl shadow-xl">
+<div class="flex items-center justify-between font-label-sm text-label-sm text-text-muted">
+<span>PROGRESSO DA BANCADA</span>
+<span class="text-primary-container font-bold" id="overallProgressText">0 / 6 CONCLUÍDOS</span>
+</div>
+<div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary to-primary-container transition-all duration-500" id="overallProgressBar" style="width: 0%;"></div>
+</div>
+<div class="flex justify-between items-center text-label-sm font-label-sm pt-space-xs text-text-muted">
+<span>SEGURANÇA ESD: <strong class="text-status-success">CHECK ATIVO</strong></span>
+<span>PADRÃO: <strong class="text-text-primary">ATX 3.1 READY</strong></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<section class="w-full py-space-xl bg-surface-base">
+<div class="max-w-7xl mx-auto px-gutter flex flex-col gap-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div>
+<div class="flex items-center gap-space-xs mb-1">
+<span class="material-symbols-outlined text-primary text-xl">compare_arrows</span>
+<span class="font-label-sm text-label-sm text-primary tracking-widest uppercase">Comparativo Temporal</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-text-primary">
+            Evolução: Peças Vintage <span class="text-text-muted">vs</span> Peças Modernas
+          </h2>
+</div>
+<div class="inline-flex p-1 bg-surface-container-lowest rounded-xl shadow-inner self-start md:self-auto">
+<button class="px-space-md py-1.5 rounded-lg font-label-md text-label-md transition-all bg-primary-container text-on-primary-container font-bold" id="viewToggleBoth" onclick="setComparisonMode('both')">
+            Visão Comparativa
+          </button>
+<button class="px-space-md py-1.5 rounded-lg font-label-md text-label-md transition-all text-text-muted hover:text-text-primary" id="viewToggleVintage" onclick="setComparisonMode('vintage')">
+            Apenas Vintage
+          </button>
+<button class="px-space-md py-1.5 rounded-lg font-label-md text-label-md transition-all text-text-muted hover:text-text-primary" id="viewToggleModern" onclick="setComparisonMode('modern')">
+            Apenas Moderno
+          </button>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-space-lg">
+<div class="bg-surface-panel rounded-xl p-space-lg shadow-xl relative overflow-hidden transition-all duration-300">
+<div class="flex flex-wrap items-center justify-between gap-space-sm mb-space-md pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-2xl">memory</span>
+</span>
+<div>
+<span class="font-label-sm text-label-sm text-text-muted">[SUB-SYS: 01] UNIDADE CENTRAL</span>
+<h3 class="font-headline-md text-headline-md text-text-primary">Processador (CPU)</h3>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-space-sm py-1 bg-surface-container-low rounded font-code-inline text-code-inline text-primary">SALTO: 1.000.000.000x FLOPS</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<div class="comp-col-vintage bg-surface-container-lowest rounded-xl p-space-md flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="px-space-sm py-0.5 rounded bg-surface-variant font-label-sm text-label-sm text-on-surface-variant font-bold">ERA PRIMORDIAL (1940-1971)</span>
+<span class="font-code-inline text-code-inline text-text-muted">740 kHz • 2.300 Transistores</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">Válvulas Eletrônicas &amp; Intel 4004</h4>
+<p class="font-body-md text-body-md text-text-muted mb-space-md">
+                  Válvulas a vácuo termoiônicas aquecidas a 800°C com alto índice de falhas térmicas, evoluindo para o Intel 4004 em cerâmica branca: barramento de 4-bits com 10 micrômetros de litografia manual.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-space-xs bg-surface-base p-space-sm rounded-lg font-code-inline text-code-inline">
+<div><span class="text-text-muted block">EFICIÊNCIA:</span> <span class="text-status-warning">0.00001 MIPS/W</span></div>
+<div><span class="text-text-muted block">ÁREA FÍSICA:</span> <span class="text-text-primary">Salas inteiras (ENIAC)</span></div>
+<div><span class="text-text-muted block">VOLTAGEM:</span> <span class="text-text-primary">150V - 300V</span></div>
+<div><span class="text-text-muted block">INTERCONEXÃO:</span> <span class="text-text-primary">Fiação manual e soquetes</span></div>
+</div>
+</div>
+<div class="comp-col-modern bg-surface-container rounded-xl p-space-md flex flex-col justify-between relative overflow-hidden">
+<div class="absolute -right-8 -bottom-8 w-40 h-40 bg-primary-container/10 rounded-full blur-2xl pointer-events-none"></div>
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="px-space-sm py-0.5 rounded bg-primary-container font-label-sm text-label-sm text-on-primary-container font-bold">ERA HIPERESCALAR (MODERNO)</span>
+<span class="font-code-inline text-code-inline text-primary">5.8 GHz • 80+ Bilhões de Transistores</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">AMD Ryzen 9 / Intel Core i9 (Arquitetura Híbrida 3nm)</h4>
+<p class="font-body-md text-body-md text-text-muted mb-space-md">
+                  Litografia EUV FinFET de 3nm com empilhamento 3D V-Cache, núcleos híbridos de performance (P-Cores) e eficiência (E-Cores), além de aceleradores neurais dedicados para inferência de Inteligência Artificial local.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-space-xs bg-surface-base p-space-sm rounded-lg font-code-inline text-code-inline">
+<div><span class="text-text-muted block">INSTRUÇÕES:</span> <span class="text-tertiary">AVX-512, AMX, x86-64</span></div>
+<div><span class="text-text-muted block">LITOGRAFIA:</span> <span class="text-primary font-bold">3nm EUV Monolítico</span></div>
+<div><span class="text-text-muted block">TDP DINÂMICO:</span> <span class="text-text-primary">65W - 253W Boost</span></div>
+<div><span class="text-text-muted block">L3 CACHE:</span> <span class="text-text-primary">Até 128 MB 3D V-Cache</span></div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-panel rounded-xl p-space-lg shadow-xl relative overflow-hidden transition-all duration-300">
+<div class="flex flex-wrap items-center justify-between gap-space-sm mb-space-md pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-2xl">developer_board</span>
+</span>
+<div>
+<span class="font-label-sm text-label-sm text-text-muted">[SUB-SYS: 02] MEMÓRIA DE TRABALHO</span>
+<h3 class="font-headline-md text-headline-md text-text-primary">Memória RAM</h3>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-space-sm py-1 bg-surface-container-low rounded font-code-inline text-code-inline text-tertiary">LARGURA DE BANDA: 80+ GB/s</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<div class="comp-col-vintage bg-surface-container-lowest rounded-xl p-space-md flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="px-space-sm py-0.5 rounded bg-surface-variant font-label-sm text-label-sm text-on-surface-variant font-bold">ORIGENS MAGNÉTICAS</span>
+<span class="font-code-inline text-code-inline text-text-muted">4 Kilobytes • ~100 kHz</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">Linha de Mercúrio &amp; Núcleos de Ferrite</h4>
+<p class="font-body-md text-body-md text-text-muted mb-space-md">
+                  Pulsos acústicos refletidos em tanques de mercúrio líquido tóxico, sucedidos por anéis magnéticos de ferrite transpassados por malhas de fios de cobre tecidos manualmente por artesãs especializadas.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-space-xs bg-surface-base p-space-sm rounded-lg font-code-inline text-code-inline">
+<div><span class="text-text-muted block">LATÊNCIA:</span> <span class="text-status-warning">~2.000 ns</span></div>
+<div><span class="text-text-muted block">DENSIDADE:</span> <span class="text-text-primary">1 bit por anel de ferrite</span></div>
+<div><span class="text-text-muted block">LEITURA:</span> <span class="text-text-primary">Destrutiva (Reescreve)</span></div>
+<div><span class="text-text-muted block">CUSTO/BYTE:</span> <span class="text-text-primary">~US$ 1,00 por bit</span></div>
+</div>
+</div>
+<div class="comp-col-modern bg-surface-container rounded-xl p-space-md flex flex-col justify-between relative overflow-hidden">
+<div class="absolute -right-8 -bottom-8 w-40 h-40 bg-tertiary/10 rounded-full blur-2xl pointer-events-none"></div>
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="px-space-sm py-0.5 rounded bg-primary-container font-label-sm text-label-sm text-on-primary-container font-bold">DDR5 ULTRA FREQUÊNCIA</span>
+<span class="font-code-inline text-code-inline text-primary">7200 MT/s • Até 192 GB</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">DDR5 7200MHz Dual-Channel com XMP 3.0 / EXPO</h4>
+<p class="font-body-md text-body-md text-text-muted mb-space-md">
+                  Módulos síncronos com subcanais independentes de 32-bits por pente, chip On-Die ECC para autocorreção quântica de erros, dissipadores de alumínio aeroespacial e regulação de voltagem PMIC onboard de 1.1V.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-space-xs bg-surface-base p-space-sm rounded-lg font-code-inline text-code-inline">
+<div><span class="text-text-muted block">SUB-CANAIS:</span> <span class="text-tertiary">2x 32-bit por módulo</span></div>
+<div><span class="text-text-muted block">CONTROLE TENSÃO:</span> <span class="text-text-primary">PMIC Dedicado 1.1V - 1.4V</span></div>
+<div><span class="text-text-muted block">SEGURANÇA:</span> <span class="text-status-success">On-Die ECC Ativo</span></div>
+<div><span class="text-text-muted block">LARGURA DE BANDA:</span> <span class="text-primary font-bold">96.000 MB/s</span></div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-panel rounded-xl p-space-lg shadow-xl relative overflow-hidden transition-all duration-300">
+<div class="flex flex-wrap items-center justify-between gap-space-sm mb-space-md pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-2xl">hard_drive</span>
+</span>
+<div>
+<span class="font-label-sm text-label-sm text-text-muted">[SUB-SYS: 03] ARMAZENAMENTO PERSISTENTE</span>
+<h3 class="font-headline-md text-headline-md text-text-primary">Unidade de Armazenamento</h3>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-space-sm py-1 bg-surface-container-low rounded font-code-inline text-code-inline text-status-success">IOPS: 1.500.000+</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<div class="comp-col-vintage bg-surface-container-lowest rounded-xl p-space-md flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="px-space-sm py-0.5 rounded bg-surface-variant font-label-sm text-label-sm text-on-surface-variant font-bold">IBM 305 RAMAC (1956)</span>
+<span class="font-code-inline text-code-inline text-text-muted">5 Megabytes • 1.000 Quilogramas</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">Armário Magnético de 50 Discos</h4>
+<p class="font-body-md text-body-md text-text-muted mb-space-md">
+                  Cinquenta pratos magnéticos de 24 polegadas empilhados horizontalmente que necessitavam de um compressor de ar industrial dedicado para manter as cabeças mecânicas flutuando sobre o óxido férrico.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-space-xs bg-surface-base p-space-sm rounded-lg font-code-inline text-code-inline">
+<div><span class="text-text-muted block">TAXA TRANSF.:</span> <span class="text-status-warning">8.8 KB/s</span></div>
+<div><span class="text-text-muted block">TEMPO ACESSO:</span> <span class="text-text-primary">600 milissegundos</span></div>
+<div><span class="text-text-muted block">TRANSPORTE:</span> <span class="text-text-primary">Avião cargueiro / Guindaste</span></div>
+<div><span class="text-text-muted block">DURABILIDADE:</span> <span class="text-text-primary">Alta sensibilidade a choque</span></div>
+</div>
+</div>
+<div class="comp-col-modern bg-surface-container rounded-xl p-space-md flex flex-col justify-between relative overflow-hidden">
+<div class="absolute -right-8 -bottom-8 w-40 h-40 bg-primary-container/10 rounded-full blur-2xl pointer-events-none"></div>
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="px-space-sm py-0.5 rounded bg-primary-container font-label-sm text-label-sm text-on-primary-container font-bold">NVME PCIE GEN 5</span>
+<span class="font-code-inline text-code-inline text-primary">14.500 MB/s • Form Factor M.2 2280</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">SSD M.2 NVMe PCIe 5.0 x4 (3D TLC NAND 232 Camadas)</h4>
+<p class="font-body-md text-body-md text-text-muted mb-space-md">
+                  Uma lâmina minúscula de 8 centímetros pesando 8 gramas com 4 Terabytes, comunicação direta com as lanes PCIe do processador via protocolo NVMe 2.0 e dissipador térmico maciço com heatpipes integrados.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-space-xs bg-surface-base p-space-sm rounded-lg font-code-inline text-code-inline">
+<div><span class="text-text-muted block">VEL. LEITURA:</span> <span class="text-primary font-bold">14.500 MB/s</span></div>
+<div><span class="text-text-muted block">VEL. ESCRITA:</span> <span class="text-tertiary">12.000 MB/s</span></div>
+<div><span class="text-text-muted block">PESO FÍSICO:</span> <span class="text-text-primary">8 gramas (M.2)</span></div>
+<div><span class="text-text-muted block">ENDURANCE:</span> <span class="text-status-success">3.000 TBW (Terabytes Written)</span></div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-panel rounded-xl p-space-lg shadow-xl relative overflow-hidden transition-all duration-300">
+<div class="flex flex-wrap items-center justify-between gap-space-sm mb-space-md pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-2xl">videogame_asset</span>
+</span>
+<div>
+<span class="font-label-sm text-label-sm text-text-muted">[SUB-SYS: 04] PROCESSAMENTO GRÁFICO</span>
+<h3 class="font-headline-md text-headline-md text-text-primary">Placa de Vídeo (GPU)</h3>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-space-sm py-1 bg-surface-container-low rounded font-code-inline text-code-inline text-primary">TENSOR CORES 4ª GERAÇÃO</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<div class="comp-col-vintage bg-surface-container-lowest rounded-xl p-space-md flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="px-space-sm py-0.5 rounded bg-surface-variant font-label-sm text-label-sm text-on-surface-variant font-bold">IBM CGA / MDA (1981)</span>
+<span class="font-code-inline text-code-inline text-text-muted">16 KB VRAM • 4 Cores simultâneas</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">Adaptadores de Vídeo Caracteres / Matriz</h4>
+<p class="font-body-md text-body-md text-text-muted mb-space-md">
+                  Capaz de renderizar 80 colunas por 25 linhas de texto puro ou uma paleta fixa de 4 cores saturadas (ciano, magenta, branco e preto) em resolução de 320x200 pixels conectada a monitores CRT com tubo de raios catódicos.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-space-xs bg-surface-base p-space-sm rounded-lg font-code-inline text-code-inline">
+<div><span class="text-text-muted block">RESOLUÇÃO:</span> <span class="text-status-warning">320 x 200 (4 cores)</span></div>
+<div><span class="text-text-muted block">CÁLCULO 3D:</span> <span class="text-text-primary">Inexistente em hardware</span></div>
+<div><span class="text-text-muted block">INTERFACE:</span> <span class="text-text-primary">Slot ISA 8-bit</span></div>
+<div><span class="text-text-muted block">CONSUMO:</span> <span class="text-text-primary">~15 Watts</span></div>
+</div>
+</div>
+<div class="comp-col-modern bg-surface-container rounded-xl p-space-md flex flex-col justify-between relative overflow-hidden">
+<div class="absolute -right-8 -bottom-8 w-40 h-40 bg-primary-container/10 rounded-full blur-2xl pointer-events-none"></div>
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="px-space-sm py-0.5 rounded bg-primary-container font-label-sm text-label-sm text-on-primary-container font-bold">RAY TRACING &amp; DLSS 3.5</span>
+<span class="font-code-inline text-code-inline text-primary">24 GB GDDR6X • 16.384 CUDA Cores</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">GeForce RTX 4090 / Radeon RX 7900 XTX</h4>
+<p class="font-body-md text-body-md text-text-muted mb-space-md">
+                  Acelerador vetorial maciço com núcleos dedicados de Traçado de Raios em tempo real e motores neurais de geração de quadros óticos por IA, permitindo resoluções nativas de 8K com fidelidade fotorealista.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-space-xs bg-surface-base p-space-sm rounded-lg font-code-inline text-code-inline">
+<div><span class="text-text-muted block">RAY TRACING:</span> <span class="text-primary font-bold">Hardware RT Cores 3ª Gen</span></div>
+<div><span class="text-text-muted block">LARGURA MEMÓRIA:</span> <span class="text-tertiary">384-bit @ 1.008 GB/s</span></div>
+<div><span class="text-text-muted block">CONEXÃO:</span> <span class="text-text-primary">PCIe 4.0/5.0 x16</span></div>
+<div><span class="text-text-muted block">ENERGIA:</span> <span class="text-text-primary">Conector 12V-2x6 (450W TDP)</span></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="w-full py-space-xl bg-surface-container-lowest relative">
+<div class="max-w-7xl mx-auto px-gutter flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-xl">play_circle</span>
+<span class="font-label-sm text-label-sm text-primary tracking-widest uppercase">Laboratório Audiovisual Sintético</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-text-primary">Masterclass de Arquitetura</h2>
+<p class="font-body-md text-body-md text-text-muted">Estudo imersivo da topologia dos barramentos e da física dos semicondutores em alta resolução.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg bg-surface-panel p-space-md rounded-xl shadow-2xl">
+<div class="lg:col-span-8 flex flex-col gap-space-sm">
+<div class="relative w-full aspect-video bg-surface-base rounded-lg overflow-hidden group flex items-center justify-center">
+<img class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-75 transition-opacity duration-500" data-alt="Futuristic cybernetic computer motherboard hardware with glowing orange copper heatpipes, high-tech CPU socket illuminated, microscopic silicon circuit board traces with soft neon blue and plasma orange lighting, ultra-detailed 8k render with depth of field." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFc-HBGpJjQirlrrnIDeM9Q_IyXJid8ylvYHDntZox_-CGHIyTlgSCXweJc7B1qpRXrL6LciSdNrfnX57vmaJT7pwP08QmIBCiz5zIhcHBHdDadn5QvYRbATkf-V46jdbwqIYDOad82GJnvT7KdpB8lDoVGbitXOVii2ah-NoPXdMRA0Ku1BfC3Ke7QPGk6uEWJ7w8NgpEGmS1NzTuxc6KQ5VJHn5CQyLQ9ZzOGHs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-base via-surface-base/30 to-transparent"></div>
+<button class="relative z-20 w-20 h-20 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shadow-[0_0_30px_rgba(255,107,0,0.6)] hover:scale-105 transition-all" id="videoPlayBtn" onclick="toggleVideoPlayback()">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+<div class="absolute top-4 left-4 z-20 flex items-center gap-space-xs">
+<span class="px-space-sm py-1 bg-surface-glass backdrop-blur-md rounded font-label-sm text-label-sm text-primary font-bold">4K 60FPS</span>
+<span class="px-space-sm py-1 bg-surface-glass backdrop-blur-md rounded font-label-sm text-label-sm text-text-primary">SYNTH ACADEMY ORIGINAL</span>
+</div>
+<div class="absolute bottom-4 left-4 right-4 z-20 flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="font-code-inline text-code-inline text-text-primary bg-surface-base/80 px-2 py-1 rounded">03:42 / 15:00</span>
+<span class="font-label-sm text-label-sm text-status-success font-bold flex items-center gap-1" id="videoStatusBadge">
+<span class="w-2 h-2 rounded-full bg-status-success animate-pulse"></span> TRANSMITINDO CAPÍTULO 2
+                </span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-text-muted hover:text-text-primary cursor-pointer text-xl">closed_caption</span>
+<span class="material-symbols-outlined text-text-muted hover:text-text-primary cursor-pointer text-xl">settings</span>
+<span class="material-symbols-outlined text-text-muted hover:text-text-primary cursor-pointer text-xl">fullscreen</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-1 pt-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-text-primary">
+              Hardware Essencial em 15 minutos: Arquitetura &amp; Funcionamento Interno
+            </h3>
+<p class="font-body-sm text-body-sm text-text-muted">
+              Uma dissecção cirúrgica de como elétrons trafegam pelo socket LGA1700 / AM5, a sincronização de pulsos pelo cristal oscilador de quartzo e o handshake PCI Express com o chipset sul.
+            </p>
+</div>
+</div>
+<div class="lg:col-span-4 flex flex-col justify-between bg-surface-container-lowest p-space-md rounded-lg">
+<div>
+<div class="flex items-center justify-between pb-space-sm mb-space-sm">
+<span class="font-label-md text-label-md text-text-primary uppercase tracking-wider">Índice Cronológico</span>
+<span class="font-code-inline text-code-inline text-primary">5 CAPÍTULOS</span>
+</div>
+<div class="flex flex-col gap-space-xs font-body-sm text-body-sm">
+<div class="p-space-xs rounded bg-surface-container flex items-center justify-between cursor-pointer hover:bg-surface-bright transition-colors" onclick="seekChapter('00:00')">
+<div class="flex items-center gap-space-sm">
+<span class="font-code-inline text-code-inline text-primary">00:00</span>
+<span class="text-text-primary">1. O Silício e o Gate FinFET</span>
+</div>
+<span class="material-symbols-outlined text-sm text-text-muted">play_arrow</span>
+</div>
+<div class="p-space-xs rounded bg-primary-container/15 flex items-center justify-between cursor-pointer" onclick="seekChapter('03:42')">
+<div class="flex items-center gap-space-sm">
+<span class="font-code-inline text-code-inline text-primary font-bold">03:42</span>
+<span class="text-primary font-medium">2. O Ciclo de Busca e Instrução (CPU)</span>
+</div>
+<span class="material-symbols-outlined text-sm text-primary">volume_up</span>
+</div>
+<div class="p-space-xs rounded bg-surface-container flex items-center justify-between cursor-pointer hover:bg-surface-bright transition-colors" onclick="seekChapter('07:15')">
+<div class="flex items-center gap-space-sm">
+<span class="font-code-inline text-code-inline text-text-muted">07:15</span>
+<span class="text-on-surface">3. Latência CAS &amp; Dual-Channel RAM</span>
+</div>
+<span class="material-symbols-outlined text-sm text-text-muted">play_arrow</span>
+</div>
+<div class="p-space-xs rounded bg-surface-container flex items-center justify-between cursor-pointer hover:bg-surface-bright transition-colors" onclick="seekChapter('10:48')">
+<div class="flex items-center gap-space-sm">
+<span class="font-code-inline text-code-inline text-text-muted">10:48</span>
+<span class="text-on-surface">4. O Papel do VRM e Fases de Alimentação</span>
+</div>
+<span class="material-symbols-outlined text-sm text-text-muted">play_arrow</span>
+</div>
+<div class="p-space-xs rounded bg-surface-container flex items-center justify-between cursor-pointer hover:bg-surface-bright transition-colors" onclick="seekChapter('13:30')">
+<div class="flex items-center gap-space-sm">
+<span class="font-code-inline text-code-inline text-text-muted">13:30</span>
+<span class="text-on-surface">5. Barramentos PCIe 5.0 e DirectStorage</span>
+</div>
+<span class="material-symbols-outlined text-sm text-text-muted">play_arrow</span>
+</div>
+</div>
+</div>
+<div class="mt-space-md p-space-sm rounded bg-surface-container-high flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-primary uppercase">Nota do Instrutor</span>
+<p class="font-body-sm text-body-sm text-text-muted">
+              Preste atenção especial ao minuto 08:30 sobre o cálculo de voltagem VDD/VDDQ para evitar instabilidade ao ativar o perfil EXPO em placas-mãe AM5.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="w-full py-space-xl bg-surface-base">
+<div class="max-w-7xl mx-auto px-gutter flex flex-col gap-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div>
+<div class="flex items-center gap-space-xs mb-1">
+<span class="material-symbols-outlined text-primary text-xl">build_circle</span>
+<span class="font-label-sm text-label-sm text-primary tracking-widest uppercase">Protocolo de Laboratório Físico</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-text-primary">
+            Guia Definitivo: Como Montar Seu PC Passo a Passo
+          </h2>
+<p class="font-body-md text-body-md text-text-muted">
+            Siga a sequência industrial certificada. Marque os passos à medida que executa na bancada real.
+          </p>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-panel p-space-sm rounded-xl">
+<span class="material-symbols-outlined text-status-warning">electric_bolt</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-text-muted">PULSEIRA ANTIESTÁTICA (ESD)</span>
+<span class="font-code-inline text-code-inline text-text-primary">ATERRAMENTO CONECTADO</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg">
+<div class="step-card bg-surface-panel rounded-xl p-space-md shadow-xl flex flex-col justify-between relative transition-all duration-300" id="stepCard1">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-headline-sm text-headline-sm text-primary-container font-bold">01</span>
+<span class="px-space-sm py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-text-muted">FORA DO GABINETE</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">Bancada &amp; CPU no Socket</h3>
+<p class="font-body-sm text-body-sm text-text-muted mb-space-md">
+              Apoie a placa-mãe sobre sua caixa original de papelão (nunca sobre o saco antiestático condutivo). Levante a alavanca de retenção. Alinhe o <strong>triângulo dourado</strong> da CPU com o chanfro do socket. Baixe sem aplicar força vertical e trave a presilha.
+            </p>
+<div class="p-space-xs rounded bg-surface-container-lowest font-code-inline text-code-inline text-status-warning flex items-center gap-2 mb-space-md">
+<span class="material-symbols-outlined text-sm">warning</span>
+<span>Zero força: se não encaixar suavemente, o alinhamento está incorreto.</span>
+</div>
+</div>
+<button class="w-full py-2 px-space-md rounded bg-surface-container hover:bg-surface-bright font-label-md text-label-md text-text-primary transition-colors flex items-center justify-center gap-2" id="btnStep1" onclick="toggleStep(1)">
+<span class="material-symbols-outlined text-base">check_box_outline_blank</span>
+<span>Marcar como Concluído</span>
+</button>
+</div>
+<div class="step-card bg-surface-panel rounded-xl p-space-md shadow-xl flex flex-col justify-between relative transition-all duration-300" id="stepCard2">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-headline-sm text-headline-sm text-primary-container font-bold">02</span>
+<span class="px-space-sm py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-text-muted">SLOTS A2 &amp; B2</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">Memória RAM Dual-Channel</h3>
+<p class="font-body-sm text-body-sm text-text-muted mb-space-md">
+              Para 2 módulos em uma placa de 4 slots, utilize obrigatoriamente os slots 2 e 4 (contando a partir do processador). Abra as travas plásticas superiores, alinhe o chanfro da barra e pressione firmemente nas duas extremidades até escutar o <strong>clique duplo</strong> audível.
+            </p>
+<div class="p-space-xs rounded bg-surface-container-lowest font-code-inline text-code-inline text-tertiary flex items-center gap-2 mb-space-md">
+<span class="material-symbols-outlined text-sm">info</span>
+<span>Permite duplicar a largura de barramento de 64-bit para 128-bit.</span>
+</div>
+</div>
+<button class="w-full py-2 px-space-md rounded bg-surface-container hover:bg-surface-bright font-label-md text-label-md text-text-primary transition-colors flex items-center justify-center gap-2" id="btnStep2" onclick="toggleStep(2)">
+<span class="material-symbols-outlined text-base">check_box_outline_blank</span>
+<span>Marcar como Concluído</span>
+</button>
+</div>
+<div class="step-card bg-surface-panel rounded-xl p-space-md shadow-xl flex flex-col justify-between relative transition-all duration-300" id="stepCard3">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-headline-sm text-headline-sm text-primary-container font-bold">03</span>
+<span class="px-space-sm py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-text-muted">SLOT PRIMÁRIO CPU</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">SSD M.2 &amp; Thermal Pad</h3>
+<p class="font-body-sm text-body-sm text-text-muted mb-space-md">
+              Remova o dissipador metálico do slot M.2 superior (conectado diretamente às pistas da CPU). Insira o SSD a um ângulo de 30 graus. Pressione até o parafuso/trava rápida. <strong>Atenção crítica:</strong> remova a película plástica protetora do thermal pad antes de recolocar o dissipador.
+            </p>
+<div class="p-space-xs rounded bg-surface-container-lowest font-code-inline text-code-inline text-status-warning flex items-center gap-2 mb-space-md">
+<span class="material-symbols-outlined text-sm">error</span>
+<span>Deixar o plástico do thermal pad causa thermal throttling severo!</span>
+</div>
+</div>
+<button class="w-full py-2 px-space-md rounded bg-surface-container hover:bg-surface-bright font-label-md text-label-md text-text-primary transition-colors flex items-center justify-center gap-2" id="btnStep3" onclick="toggleStep(3)">
+<span class="material-symbols-outlined text-base">check_box_outline_blank</span>
+<span>Marcar como Concluído</span>
+</button>
+</div>
+<div class="step-card bg-surface-panel rounded-xl p-space-md shadow-xl flex flex-col justify-between relative transition-all duration-300" id="stepCard4">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-headline-sm text-headline-sm text-primary-container font-bold">04</span>
+<span class="px-space-sm py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-text-muted">DISSIPAÇÃO TÉRMICA</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">Cooler &amp; Pasta Térmica</h3>
+<p class="font-body-sm text-body-sm text-text-muted mb-space-md">
+              Aplique uma quantidade equivalente a uma ervilha (ou padrão em X moderado) de pasta térmica no centro do IHS da CPU. Monte o bloco do air cooler ou a bomba do water cooler apertando os parafusos em padrão de <strong>cruz diagonal</strong> alternada para nivelar a pressão térmica.
+            </p>
+<div class="p-space-xs rounded bg-surface-container-lowest font-code-inline text-code-inline text-primary flex items-center gap-2 mb-space-md">
+<span class="material-symbols-outlined text-sm">info</span>
+<span>Conecte o conector PWM no header 'CPU_FAN' da placa-mãe.</span>
+</div>
+</div>
+<button class="w-full py-2 px-space-md rounded bg-surface-container hover:bg-surface-bright font-label-md text-label-md text-text-primary transition-colors flex items-center justify-center gap-2" id="btnStep4" onclick="toggleStep(4)">
+<span class="material-symbols-outlined text-base">check_box_outline_blank</span>
+<span>Marcar como Concluído</span>
+</button>
+</div>
+<div class="step-card bg-surface-panel rounded-xl p-space-md shadow-xl flex flex-col justify-between relative transition-all duration-300" id="stepCard5">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-headline-sm text-headline-sm text-primary-container font-bold">05</span>
+<span class="px-space-sm py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-text-muted">CHASSI &amp; ENERGIA</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">Gabinete, Espaçadores &amp; Fonte</h3>
+<p class="font-body-sm text-body-sm text-text-muted mb-space-md">
+              Instale a fonte ATX com a ventoinha voltada para o filtro de ar do assoalho. Verifique se os espaçadores dourados (standoffs) correspondem exatamente à furação ATX/mATX da sua placa. Insira a placa-mãe, fixe os parafusos sem forçar excessivamente e conecte o cabo 24 pinos e 8 pinos CPU EPS.
+            </p>
+<div class="p-space-xs rounded bg-surface-container-lowest font-code-inline text-code-inline text-status-warning flex items-center gap-2 mb-space-md">
+<span class="material-symbols-outlined text-sm">warning</span>
+<span>Espaçador sobrando atrás da placa causa curto-circuito fatal!</span>
+</div>
+</div>
+<button class="w-full py-2 px-space-md rounded bg-surface-container hover:bg-surface-bright font-label-md text-label-md text-text-primary transition-colors flex items-center justify-center gap-2" id="btnStep5" onclick="toggleStep(5)">
+<span class="material-symbols-outlined text-base">check_box_outline_blank</span>
+<span>Marcar como Concluído</span>
+</button>
+</div>
+<div class="step-card bg-surface-panel rounded-xl p-space-md shadow-xl flex flex-col justify-between relative transition-all duration-300" id="stepCard6">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-headline-sm text-headline-sm text-primary-container font-bold">06</span>
+<span class="px-space-sm py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-text-muted">GPU &amp; CONEXÕES FINAIS</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">Placa de Vídeo &amp; Cabos Finais</h3>
+<p class="font-body-sm text-body-sm text-text-muted mb-space-md">
+              Remova os espelhos PCIe traseiros. Abra a trava do slot PCIe x16 superior. Encaixe a GPU até travar. Parafuse ao chassi. Conecte o cabo de alimentação 12V-2x6 ou 8 pinos até o encaixe absoluto sem folgas. Conecte o painel frontal (Power SW, Reset, USB 3.2, Áudio HD).
+            </p>
+<div class="p-space-xs rounded bg-surface-container-lowest font-code-inline text-code-inline text-primary flex items-center gap-2 mb-space-md">
+<span class="material-symbols-outlined text-sm">verified</span>
+<span>Ligue na tomada, acione a chave da fonte e aperte o botão POWER!</span>
+</div>
+</div>
+<button class="w-full py-2 px-space-md rounded bg-surface-container hover:bg-surface-bright font-label-md text-label-md text-text-primary transition-colors flex items-center justify-center gap-2" id="btnStep6" onclick="toggleStep(6)">
+<span class="material-symbols-outlined text-base">check_box_outline_blank</span>
+<span>Marcar como Concluído</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<section class="w-full py-space-xl bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-gutter flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-xl">fact_check</span>
+<span class="font-label-sm text-label-sm text-primary tracking-widest uppercase">Validação de Integridade</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-text-primary">
+          Checklist Crítico Pré-Boot (Smoke Test)
+        </h2>
+<p class="font-body-md text-body-md text-text-muted">
+          Nunca ligue seu computador antes de validar estes 5 pontos de tolerância zero com a chave de alimentação desligada.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="flex items-start gap-space-md bg-surface-panel p-space-md rounded-xl">
+<span class="material-symbols-outlined text-status-success text-2xl mt-0.5">check_circle</span>
+<div class="flex flex-col gap-1">
+<h4 class="font-headline-sm text-headline-sm text-text-primary">Alimentação Auxiliar da CPU (EPS 12V 8-pin)</h4>
+<p class="font-body-sm text-body-sm text-text-muted">
+              Confirme se você não conectou erroneamente um cabo PCIe de placa de vídeo no header de 8 pinos do processador no topo esquerdo da placa-mãe. A pinagem elétrica é invertida e causa curto instantâneo.
+            </p>
+</div>
+</div>
+<div class="flex items-start gap-space-md bg-surface-panel p-space-md rounded-xl">
+<span class="material-symbols-outlined text-status-success text-2xl mt-0.5">check_circle</span>
+<div class="flex flex-col gap-1">
+<h4 class="font-headline-sm text-headline-sm text-text-primary">Cabo HDMI / DisplayPort na GPU (Não na Placa-Mãe)</h4>
+<p class="font-body-sm text-body-sm text-text-muted">
+              O erro mais comum de novos montadores: conectar o cabo de vídeo na saída traseira da placa-mãe ao invés das portas da placa de vídeo dedicada, resultando em tela preta caso o processador não tenha GPU integrada.
+            </p>
+</div>
+</div>
+<div class="flex items-start gap-space-md bg-surface-panel p-space-md rounded-xl">
+<span class="material-symbols-outlined text-status-success text-2xl mt-0.5">check_circle</span>
+<div class="flex flex-col gap-1">
+<h4 class="font-headline-sm text-headline-sm text-text-primary">Encaixe Pleno do Conector 12V-2x6 / 12VHPWR</h4>
+<p class="font-body-sm text-body-sm text-text-muted">
+              O cabo moderno das GPUs série RTX 40 deve ser empurrado até que não haja nenhuma fresta milimétrica visível entre o conector macho e fêmea, prevenindo sobreaquecimento por resistência de contato.
+            </p>
+</div>
+</div>
+<div class="flex items-start gap-space-md bg-surface-panel p-space-md rounded-xl">
+<span class="material-symbols-outlined text-status-success text-2xl mt-0.5">check_circle</span>
+<div class="flex flex-col gap-1">
+<h4 class="font-headline-sm text-headline-sm text-text-primary">Película Plástica do Bloco do Cooler Removida</h4>
+<p class="font-body-sm text-body-sm text-text-muted">
+              Verifique se a base de cobre espelhado do seu cooler teve o adesivo plástico transparente destacado antes de receber a pasta térmica e encostar no processador.
+            </p>
+</div>
+</div>
+</div>
+<div class="p-space-lg rounded-xl bg-gradient-to-r from-surface-panel via-surface-container to-surface-panel flex flex-col md:flex-row items-center justify-between gap-space-md shadow-xl">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-primary-container text-on-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">terminal</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary">Primeiro Boot: Acesso à BIOS/UEFI</h3>
+<p class="font-body-sm text-body-sm text-text-muted">Pressione a tecla <strong>DEL</strong> ou <strong>F2</strong> repetidamente logo após ligar para configurar a data, carregar o perfil XMP/EXPO e selecionar o pendrive de instalação do SO.</p>
+</div>
+</div>
+<a class="whitespace-nowrap px-space-lg py-2.5 rounded-lg bg-primary-container hover:bg-secondary-container text-on-primary-container font-headline-sm text-headline-sm text-center shadow-lg transition-all" data-path="software" href="#">
+          Próximo: Módulo Software →
+        </a>
+</div>
+</div>
+</section>
+</div>
+<script>
+  let completedSteps = new Set();
+
+  function toggleStep(stepNum) {
+    const card = document.getElementById(`stepCard${stepNum}`);
+    const btn = document.getElementById(`btnStep${stepNum}`);
+    
+    if (completedSteps.has(stepNum)) {
+      completedSteps.delete(stepNum);
+      card.classList.remove('bg-surface-container-high');
+      card.classList.add('bg-surface-panel');
+      btn.innerHTML = `<span class="material-symbols-outlined text-base">check_box_outline_blank</span><span>Marcar como Concluído</span>`;
+      btn.className = "w-full py-2 px-space-md rounded bg-surface-container hover:bg-surface-bright font-label-md text-label-md text-text-primary transition-colors flex items-center justify-center gap-2";
+    } else {
+      completedSteps.add(stepNum);
+      card.classList.remove('bg-surface-panel');
+      card.classList.add('bg-surface-container-high');
+      btn.innerHTML = `<span class="material-symbols-outlined text-base text-status-success">check_box</span><span class="text-status-success font-bold">Passo Concluído</span>`;
+      btn.className = "w-full py-2 px-space-md rounded bg-surface-base font-label-md text-label-md text-status-success transition-colors flex items-center justify-center gap-2";
+    }
+    
+    updateProgress();
+  }
+
+  function updateProgress() {
+    const total = 6;
+    const count = completedSteps.size;
+    const pct = Math.round((count / total) * 100);
+    
+    const bar = document.getElementById('overallProgressBar');
+    const txt = document.getElementById('overallProgressText');
+    if (bar && txt) {
+      bar.style.width = pct + '%';
+      txt.textContent = `${count} / ${total} CONCLUÍDOS (${pct}%)`;
+    }
+  }
+
+  function setComparisonMode(mode) {
+    const bothBtn = document.getElementById('viewToggleBoth');
+    const vintageBtn = document.getElementById('viewToggleVintage');
+    const modernBtn = document.getElementById('viewToggleModern');
+
+    [bothBtn, vintageBtn, modernBtn].forEach(b => {
+      b.className = "px-space-md py-1.5 rounded-lg font-label-md text-label-md transition-all text-text-muted hover:text-text-primary";
+    });
+
+    const activeClass = "px-space-md py-1.5 rounded-lg font-label-md text-label-md transition-all bg-primary-container text-on-primary-container font-bold";
+
+    const vCols = document.querySelectorAll('.comp-col-vintage');
+    const mCols = document.querySelectorAll('.comp-col-modern');
+
+    if (mode === 'both') {
+      bothBtn.className = activeClass;
+      vCols.forEach(el => el.classList.remove('hidden'));
+      mCols.forEach(el => el.classList.remove('hidden'));
+    } else if (mode === 'vintage') {
+      vintageBtn.className = activeClass;
+      vCols.forEach(el => el.classList.remove('hidden'));
+      mCols.forEach(el => el.classList.add('hidden'));
+    } else if (mode === 'modern') {
+      modernBtn.className = activeClass;
+      vCols.forEach(el => el.classList.add('hidden'));
+      mCols.forEach(el => el.classList.remove('hidden'));
+    }
+  }
+
+  let isPlaying = false;
+  function toggleVideoPlayback() {
+    isPlaying = !isPlaying;
+    const playBtn = document.getElementById('videoPlayBtn');
+    const badge = document.getElementById('videoStatusBadge');
+    
+    if (isPlaying) {
+      playBtn.innerHTML = `<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">pause</span>`;
+      badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-status-success animate-ping"></span> REPRODUZINDO MASTERCLASS (4K)`;
+    } else {
+      playBtn.innerHTML = `<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>`;
+      badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-status-warning"></span> PAUSADO NO PONTO`;
+    }
+  }
+
+  function seekChapter(timestamp) {
+    const badge = document.getElementById('videoStatusBadge');
+    if (badge) {
+      badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span> REPRODUZINDO EM ${timestamp}`;
+    }
+    const playBtn = document.getElementById('videoPlayBtn');
+    playBtn.innerHTML = `<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">pause</span>`;
+    isPlaying = true;
+  }
+</script></main><footer class="w-full bg-surface-container-lowest pt-space-xl pb-space-lg"><div class="max-w-7xl mx-auto px-gutter"><div class="grid grid-cols-1 md:grid-cols-4 gap-space-xl mb-space-xl"><div class="flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm"><img alt="SynthCore Tech Academy Logo" class="h-6 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1WnYpWjs7QD6GlEi0dw9PPpkiae_hlOzmEAKXtq9ifZlOGsPjm1BUaZBYUQgxZ_p6kC4EgDa6iMTx9Im4BLkvfwdWO9BJeZDGHD5SGgkReWr2GVs3yUBiHjqXmpXuOSaq78HC1VUOxDINUUBIKD-Z24o1RF6wYwr4LYw0PrWZ6Ww35OhrtLTtCA0qa3yJLqq7wUbEmsFABHBagHBLR2UbXCw680PORKivSHZky_5-Q_"/><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-text-primary">SynthCore</span></div><p class="font-body-sm text-body-sm text-text-muted">Hub educacional cibernético dedicado à história, arquitetura de hardware e engenharia de software computacional interativo.</p><div class="flex items-center gap-space-sm mt-space-xs"><span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded bg-surface-container font-label-sm text-label-sm text-status-success"><span class="w-2 h-2 rounded-full bg-status-success animate-pulse"></span> CORE CLOUD ACTIVE</span></div></div><div class="flex flex-col gap-space-xs"><h4 class="font-label-lg text-label-lg uppercase tracking-wider text-text-primary mb-space-xs">Exploração</h4><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="historia" href="#">Linha do Tempo Tecnológica</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="hardware" href="#">Simulador de Montagem PC</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="hardware" href="#">Laboratório de Circuitos</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="software" href="#">Emulador Windows / Linux / macOS</a></div><div class="flex flex-col gap-space-xs"><h4 class="font-label-lg text-label-lg uppercase tracking-wider text-text-primary mb-space-xs">Academia</h4><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="sobre" href="#">Missão Educacional</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="sobre" href="#">Comunidade de Desenvolvedores</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="perfil" href="#">Mascote Interativo (Preguiça Synth)</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="perfil" href="#">Certificações e Badges</a></div><div class="flex flex-col gap-space-sm"><h4 class="font-label-lg text-label-lg uppercase tracking-wider text-text-primary mb-space-xs">Telemetria de Sistema</h4><div class="p-space-sm bg-surface-container rounded-lg flex flex-col gap-space-xs"><div class="flex justify-between items-center text-label-sm font-label-sm"><span class="text-text-muted">LATÊNCIA TERMINAL</span><span class="text-tertiary">12ms (SP-01)</span></div><div class="flex justify-between items-center text-label-sm font-label-sm"><span class="text-text-muted">VERSÃO DA PLATAFORMA</span><span class="text-primary">v4.18.2-CYBER</span></div><div class="flex justify-between items-center text-label-sm font-label-sm"><span class="text-text-muted">ESTADO DOS NODES</span><span class="text-status-success">99.98% OPERACIONAL</span></div></div></div></div><div class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md text-text-muted font-body-sm text-body-sm"><p>© 2025 SynthCore Academy. Plataforma de Ensino Computacional Avançado. Todos os direitos reservados.</p><div class="flex items-center gap-space-lg"><span class="font-label-sm text-label-sm text-text-muted">TELEMETRIA EM TEMPO REAL</span><span class="font-label-sm text-label-sm text-tertiary font-bold">SYNTH-PROTOCOL V3</span></div></div></div></footer></body></html>

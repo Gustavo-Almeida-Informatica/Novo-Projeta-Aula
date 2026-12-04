@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-secondary-fixed":"#2f1500","surface-base":"#0A0C10","surface":"#111318","surface-container-lowest":"#0c0e12","status-error":"#EF4444","on-secondary-container":"#613100","on-background":"#e2e2e8","on-tertiary-container":"#00373b","text-primary":"#F4F6FB","tertiary":"#00dbe9","status-success":"#10B981","tertiary-fixed":"#7df4ff","border-glow":"#FF6B00","outline-variant":"#5a4136","surface-bright":"#37393e","secondary-container":"#ff8a00","tertiary-container":"#00a9b4","outline":"#a98a7d","surface-variant":"#333539","on-error-container":"#ffdad6","secondary-fixed":"#ffdcc4","error-container":"#93000a","surface-dim":"#111318","on-surface":"#e2e2e8","tertiary-fixed-dim":"#00dbe9","surface-container":"#1e2024","primary-fixed-dim":"#ffb693","on-tertiary":"#00363a","on-primary":"#561f00","on-secondary-fixed-variant":"#6f3900","on-tertiary-fixed-variant":"#004f54","on-surface-variant":"#e2bfb0","on-tertiary-fixed":"#002022","surface-tint":"#ffb693","error":"#ffb4ab","text-muted":"#8A94A6","primary-container":"#ff6b00","surface-container-low":"#1a1c20","primary":"#ffb693","surface-container-highest":"#333539","primary-fixed":"#ffdbcc","cyber-cyan":"#00F0FF","on-error":"#690005","surface-panel":"#12151D","secondary":"#ffb77f","surface-container-high":"#282a2e","inverse-surface":"#e2e2e8","status-warning":"#F59E0B","inverse-primary":"#a04100","on-primary-container":"#572000","on-secondary":"#4e2600","on-primary-fixed-variant":"#7a3000","secondary-fixed-dim":"#ffb77f","background":"#111318","surface-glass":"rgba(18, 21, 29, 0.72)","on-primary-fixed":"#351000","inverse-on-surface":"#2f3035","border-glass":"rgba(255, 107, 0, 0.18)"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"gutter-mobile":"1rem","space-xs":"0.25rem","space-lg":"1.5rem","space-md":"1rem","gutter":"1.5rem","space-xl":"2.5rem","margin-mobile":"1.25rem","margin":"3rem","space-sm":"0.5rem"},fontFamily:{"headline-lg":["Space Grotesk"],"headline-xl-mobile":["Space Grotesk"],"code-inline":["Space Grotesk"],"body-lg":["Inter"],"body-md":["Inter"],"headline-xl":["Space Grotesk"],"headline-sm":["Space Grotesk"],"headline-md":["Space Grotesk"],"label-sm":["Space Grotesk"],"headline-lg-mobile":["Space Grotesk"],"body-sm":["Inter"],"label-lg":["Space Grotesk"],"label-md":["Space Grotesk"]},fontSize:{"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-xl-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"code-inline":["13px",{"lineHeight":"18px","letterSpacing":"0.02em","fontWeight":"500"}],"body-lg":["18px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"400"}],"body-md":["15px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}],"headline-xl":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"700"}],"headline-sm":["22px",{"lineHeight":"30px","letterSpacing":"0em","fontWeight":"600"}],"headline-md":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.12em","fontWeight":"700"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-sm":["13px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.06em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.08em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface-base font-body-md text-on-surface min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-glass backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="max-w-7xl mx-auto px-gutter h-20 flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><a class="flex items-center gap-space-sm group" data-path="historia" href="#"><img alt="SynthCore Tech Academy Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1WnYpWjs7QD6GlEi0dw9PPpkiae_hlOzmEAKXtq9ifZlOGsPjm1BUaZBYUQgxZ_p6kC4EgDa6iMTx9Im4BLkvfwdWO9BJeZDGHD5SGgkReWr2GVs3yUBiHjqXmpXuOSaq78HC1VUOxDINUUBIKD-Z24o1RF6wYwr4LYw0PrWZ6Ww35OhrtLTtCA0qa3yJLqq7wUbEmsFABHBagHBLR2UbXCw680PORKivSHZky_5-Q_"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-text-primary group-hover:text-primary transition-colors">SynthCore</span><span class="font-label-sm text-label-sm uppercase tracking-widest text-text-muted">Academy Terminal</span></div></a><div class="hidden xl:flex items-center bg-surface-container-low rounded-lg px-space-sm py-space-xs"><span class="font-label-sm text-label-sm text-text-muted mr-space-xs">ARCH</span><span class="font-label-sm text-label-sm text-tertiary font-bold tracking-wider">WEB / DESKTOP / MOBILE</span></div></div><nav class="hidden lg:flex items-center gap-space-xs bg-surface-container-lowest/80 p-1.5 rounded-xl" data-active-classes="bg-primary-container text-on-primary-container font-headline-sm rounded-lg"><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-path="historia" href="#">História</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-path="hardware" href="#">Hardware</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-path="software" href="#">Software</a><a aria-current="page" class="px-space-md py-space-xs transition-all bg-primary-container text-on-primary-container font-headline-sm rounded-lg" data-path="sobre" href="#">Sobre</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-path="perfil" href="#">Perfil</a></nav><div class="flex items-center gap-space-md"><div class="relative hidden sm:flex items-center"><span class="material-symbols-outlined absolute left-space-sm text-text-muted text-lg pointer-events-none">search</span><input class="w-48 xl:w-64 bg-surface-container-low text-text-primary placeholder:text-text-muted font-body-sm text-body-sm rounded-lg pl-9 pr-space-sm py-1.5 focus:outline-none focus:bg-surface-container transition-all" placeholder="Buscar módulos, specs, SO..." type="text"/></div><a class="flex items-center gap-space-sm pl-space-xs hover:opacity-90 transition-opacity" data-path="perfil" href="#"><div class="relative"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary-container/60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQmXbVQocZodnFpmv7pCThi9siVRVjMHS03LLwPFTksnOJVEbhwgbeKd4QTIjeXTVO7bJ82KN97JP-zOyqtJEzy2Cz8MmngEOpi0gvicZG_Knmxz7wCA0S0y2IWKVft6Lh0t3c3TAaV316_zAs98Hkg2oc_CJemcWyafX48m37__vIblvnryyOlPFKNBAKSsTURej268voQo0mYK4oQlsRVUVA0WJ6ph6EpR8Cosc"/><span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-status-success rounded-full ring-2 ring-surface-base"></span></div><div class="hidden md:flex flex-col text-left"><span class="font-label-md text-label-md text-text-primary leading-none">Operador</span><span class="font-label-sm text-label-sm text-primary leading-none mt-1">Nível 04</span></div></a></div></div></header><main class="w-full pt-20 bg-surface-base min-h-screen"><div class="flex flex-col w-full">
+<div class="relative w-full overflow-hidden bg-surface-base pb-space-xl">
+<div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[720px] h-[340px] bg-primary-container/10 rounded-full blur-[140px] pointer-events-none"></div>
+<div class="absolute top-64 -right-24 w-80 h-80 bg-tertiary/5 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-gutter relative z-10 pt-space-lg">
+<div class="flex flex-wrap items-center justify-between gap-space-sm pb-space-md">
+<div class="flex items-center gap-space-xs bg-surface-container-low px-space-sm py-1 rounded">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-label-sm text-label-sm uppercase text-text-muted">CORE_MANIFEST // ACADEMY_OVERVIEW</span>
+</div>
+<div class="flex items-center gap-space-md text-text-muted font-label-sm text-label-sm">
+<span>PROTOCOLO: <strong class="text-tertiary font-normal">OPEN_LEARN_V4</strong></span>
+<span>LATÊNCIA: <strong class="text-status-success font-normal">8ms GLOBAL</strong></span>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center pt-space-md">
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<div class="inline-flex items-center gap-space-xs bg-surface-container px-space-sm py-1 rounded w-max">
+<span class="material-symbols-outlined text-primary text-base">terminal</span>
+<span class="font-label-md text-label-md uppercase tracking-wider text-primary">Plataforma de Engenharia Computacional Aberta</span>
+</div>
+<h2 class="font-headline-xl text-headline-xl text-text-primary tracking-tight">
+            Democratizando a Engenharia de Hardware e Software.
+          </h2>
+<p class="font-body-lg text-body-lg text-text-muted max-w-2xl">
+            A SynthCore Tech Academy foi concebida para desmistificar o que acontece no silício. Desde portas lógicas elementares e arquitetura de Von Neumann até pipelines de renderização e sistemas operacionais modernos, transformamos abstrações complexas em simulações táteis e interativas.
+          </p>
+<div class="flex flex-wrap items-center gap-space-md pt-space-sm">
+<a class="inline-flex items-center gap-space-xs bg-primary-container text-on-primary-container font-label-lg text-label-lg px-space-lg py-3 rounded shadow-lg transition-transform hover:-translate-y-0.5" href="#central-educativa">
+<span>EXPLORAR LABORATÓRIOS</span>
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-space-xs bg-surface-container-high text-text-primary hover:text-primary font-label-lg text-label-lg px-space-lg py-3 rounded transition-colors" href="#comunidade-tech">
+<span class="material-symbols-outlined text-base">groups</span>
+<span>COMUNIDADE SYNTH</span>
+</a>
+</div>
+<div class="grid grid-cols-3 gap-space-md pt-space-md">
+<div class="bg-surface-container-low p-space-sm rounded">
+<div class="font-label-sm text-label-sm text-text-muted uppercase">Multiplataforma</div>
+<div class="font-headline-sm text-headline-sm text-tertiary">Web &amp; Desktop</div>
+<div class="font-body-sm text-body-sm text-text-muted">Render via WASM &amp; WebGPU</div>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded">
+<div class="font-label-sm text-label-sm text-text-muted uppercase">Ecossistema</div>
+<div class="font-headline-sm text-headline-sm text-primary">100% Gratuito</div>
+<div class="font-body-sm text-body-sm text-text-muted">Aberto para a comunidade</div>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded">
+<div class="font-label-sm text-label-sm text-text-muted uppercase">Simulação Real</div>
+<div class="font-headline-sm text-headline-sm text-text-primary">Sub-Micron</div>
+<div class="font-body-sm text-body-sm text-text-muted">Telemetria de clock real</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="relative bg-surface-container-low p-space-md rounded-xl shadow-2xl">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-status-error/80"></span>
+<span class="w-3 h-3 rounded-full bg-status-warning/80"></span>
+<span class="w-3 h-3 rounded-full bg-status-success/80"></span>
+<span class="font-label-sm text-label-sm text-text-muted ml-2 font-mono">synth_core_schematic.vhd</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary bg-primary-container/20 px-2 py-0.5 rounded">REALTIME</span>
+</div>
+<div class="relative w-full h-80 rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Futuristic cybernetic computer motherboard circuit with glowing orange traces, precision microchips, bus lines, and golden contacts illuminated in a dark tech studio environment with high contrast reflections." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAip4yNXUMbleiBFRxAPMVB4_F_oA0sHuXOjmDLsTsi-jQdJjqlbS9VMykTRsw3jPu6Gr9w8M5FkY4DfJ3L7cQNrglATIMT0omi3uBUBJ7DL1Kzr7SkzQ1UqbX9m5o9NIz7cCeqJ1Q1PJl0HLhjNatfznVdfq1IdRWm-0DnD5bGUs8fEgEySEDuplVMfPcvx7UzA30YavMfV3ITGnVExmAOmpgGGkrj03Ft73B_rBU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-base via-surface-base/30 to-transparent"></div>
+<div class="absolute bottom-3 left-3 right-3 bg-surface-panel/90 backdrop-blur p-space-sm rounded">
+<div class="flex items-center justify-between font-label-sm text-label-sm mb-1">
+<span class="text-text-muted">INSPEÇÃO DE FLUXO DE DADOS</span>
+<span class="text-tertiary">BUS: 128-BIT ACTIVE</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full w-3/4 animate-pulse"></div>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between text-text-muted font-body-sm text-body-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm text-primary">memory</span> ISA: RISC-V Custom</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm text-tertiary">speed</span> Clock: Interativo</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<section class="w-full bg-surface-container-lowest py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-md">
+<div class="bg-surface-container p-space-md rounded flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase text-text-muted tracking-wider">Estudantes Ativos</span>
+<span class="font-headline-lg text-headline-lg text-primary">+45.200</span>
+<span class="font-body-sm text-body-sm text-text-muted">Conectados na rede acadêmica</span>
+</div>
+<div class="bg-surface-container p-space-md rounded flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase text-text-muted tracking-wider">Laboratórios Práticos</span>
+<span class="font-headline-lg text-headline-lg text-tertiary">128 Labs</span>
+<span class="font-body-sm text-body-sm text-text-muted">Do transistor ao compilador</span>
+</div>
+<div class="bg-surface-container p-space-md rounded flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase text-text-muted tracking-wider">Simulações de Hardware</span>
+<span class="font-headline-lg text-headline-lg text-text-primary">100% 3D</span>
+<span class="font-body-sm text-body-sm text-text-muted">Desmontagem e montagem live</span>
+</div>
+<div class="bg-surface-container p-space-md rounded flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase text-text-muted tracking-wider">Comunidade &amp; Fóruns</span>
+<span class="font-headline-lg text-headline-lg text-secondary">+8.900</span>
+<span class="font-body-sm text-body-sm text-text-muted">Dúvidas resolvidas por pares</span>
+</div>
+</div>
+</div>
+</section>
+<section class="w-full py-space-xl bg-surface-base">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="max-w-3xl mb-space-lg">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest bg-primary-container/10 px-2 py-1 rounded">Arquitetura de Ensino</span>
+<h3 class="font-headline-lg text-headline-lg text-text-primary mt-2">Missão, Visão e Filosofia Synth</h3>
+<p class="font-body-md text-body-md text-text-muted mt-2">
+          Acreditamos que ninguém deveria enxergar computadores como caixas pretas misteriosas. Nossa abordagem une experimentação tátil, engenharia reversa guiada e fundamentos matemáticos claros.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col justify-between hover:bg-surface-container transition-all">
+<div>
+<div class="w-12 h-12 rounded bg-primary-container/20 flex items-center justify-center text-primary mb-space-md">
+<span class="material-symbols-outlined text-2xl">bolt</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">Nossa Missão</h4>
+<p class="font-body-sm text-body-sm text-text-muted">
+              Tornar o conhecimento de arquitetura de computadores, compiladores e engenharia de silício acessível em língua portuguesa, substituindo diagramas estáticos por ambientes simulados em tempo real.
+            </p>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-lowest/50 p-space-xs rounded font-label-sm text-label-sm text-primary">
+            &gt; EXEC_GOAL: ZERO_BARRIERS
+          </div>
+</div>
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col justify-between hover:bg-surface-container transition-all">
+<div>
+<div class="w-12 h-12 rounded bg-tertiary/20 flex items-center justify-center text-tertiary mb-space-md">
+<span class="material-symbols-outlined text-2xl">visibility</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">Nossa Visão</h4>
+<p class="font-body-sm text-body-sm text-text-muted">
+              Ser o hub educacional definitivo para desenvolvedores e arquitetos que pretendem dominar desde o microcódigo e semicondutores até a otimização de baixo nível em plataformas móveis e cloud.
+            </p>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-lowest/50 p-space-xs rounded font-label-sm text-label-sm text-tertiary">
+            &gt; TIMELINE: EXPANSÃO CONTINUA
+          </div>
+</div>
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col justify-between hover:bg-surface-container transition-all">
+<div>
+<div class="w-12 h-12 rounded bg-secondary/20 flex items-center justify-center text-secondary mb-space-md">
+<span class="material-symbols-outlined text-2xl">layers</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-text-primary mb-space-xs">Filosofia Multiplataforma</h4>
+<p class="font-body-sm text-body-sm text-text-muted">
+              Desenvolva nos terminais web modernos ou baixe nosso software desktop e mobile para ter acesso a simuladores de circuitos offline, com aceleradores gráficos nativos via Vulkan e Metal.
+            </p>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-lowest/50 p-space-xs rounded font-label-sm text-label-sm text-secondary">
+            &gt; ENGINE: WEBGPU // RUNTIME NATIVO
+          </div>
+</div>
+</div>
+</div>
+</section>
+<section class="w-full py-space-xl bg-surface-container-lowest" id="central-educativa">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest bg-primary-container/10 px-2 py-1 rounded">Interactive Learning Core</span>
+<h3 class="font-headline-lg text-headline-lg text-text-primary mt-2">Central Educativa: Módulos Práticos</h3>
+<p class="font-body-md text-body-md text-text-muted mt-1 max-w-2xl">
+            Explore 3 eixos fundamentais que formam a espinha dorsal de qualquer computador moderno através de painéis interativos.
+          </p>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container p-1 rounded-lg">
+<button class="px-space-md py-1.5 rounded font-label-md text-label-md bg-primary-container text-on-primary-container transition-all" id="tab-btn-logic" onclick="switchModule('logic')">1. Lógica Booleana</button>
+<button class="px-space-md py-1.5 rounded font-label-md text-label-md text-text-muted hover:text-text-primary transition-all" id="tab-btn-neumann" onclick="switchModule('neumann')">2. Von Neumann</button>
+<button class="px-space-md py-1.5 rounded font-label-md text-label-md text-text-muted hover:text-text-primary transition-all" id="tab-btn-board" onclick="switchModule('board')">3. Viagem na Placa-Mãe</button>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-stretch" id="module-logic">
+<div class="lg:col-span-5 bg-surface-container p-space-lg rounded-xl flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-label-sm text-primary uppercase">Módulo 01 // Fundamentos Digitais</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-text-primary">Bits, Bytes e Lógica Booleana</h4>
+<p class="font-body-sm text-body-sm text-text-muted">
+              Toda computação eletrônica nasce da manipulação de estados elétricos binários (0 e 1, desligado ou ligado). Portas lógicas semicondutoras combinadas produzem operações aritméticas, memória estática e fluxos de decisão.
+            </p>
+<div class="bg-surface-container-low p-space-sm rounded mt-2">
+<span class="font-label-sm text-label-sm text-text-muted block mb-1">CONCEITOS CHAVE</span>
+<ul class="text-body-sm font-body-sm text-on-surface flex flex-col gap-1">
+<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm text-primary">check</span> 1 Bit = Estado binário discreto</li>
+<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm text-primary">check</span> 1 Byte = 8 Bits (256 estados possíveis)</li>
+<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm text-primary">check</span> Álgebra Booleana como base para portas físicas</li>
+</ul>
+</div>
+</div>
+<div class="pt-space-md">
+<span class="font-label-sm text-label-sm text-tertiary">ESTADO ATUAL DO SIMULADOR: PRONTO PARA TESTE</span>
+</div>
+</div>
+<div class="lg:col-span-7 bg-surface-container-low p-space-lg rounded-xl flex flex-col justify-between">
+<div class="flex items-center justify-between pb-space-md">
+<h5 class="font-headline-sm text-headline-sm text-text-primary">Bancada Interativa de Portas Lógicas</h5>
+<span class="font-label-sm text-label-sm bg-surface-container px-2 py-1 rounded text-text-muted font-mono">SIM_ENGINE: ACTIVE</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md mb-space-md">
+<div class="bg-surface-container p-space-md rounded flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-text-muted">ENTRADA A (IN_0)</span>
+<button class="px-space-md py-1 bg-surface-container-high text-text-primary rounded font-mono font-bold text-headline-sm hover:bg-primary-container hover:text-on-primary-container transition-all" id="gate-btn-a" onclick="toggleInput('a')">0</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-text-muted">ENTRADA B (IN_1)</span>
+<button class="px-space-md py-1 bg-surface-container-high text-text-primary rounded font-mono font-bold text-headline-sm hover:bg-primary-container hover:text-on-primary-container transition-all" id="gate-btn-b" onclick="toggleInput('b')">0</button>
+</div>
+</div>
+<div class="bg-surface-container p-space-md rounded flex flex-col justify-between">
+<span class="font-label-md text-label-md text-text-muted">SELECIONE A OPERAÇÃO</span>
+<div class="grid grid-cols-4 gap-1">
+<button class="gate-btn py-1 text-center font-label-md text-label-md rounded bg-primary-container text-on-primary-container font-bold" id="gate-op-AND" onclick="setGate('AND')">AND</button>
+<button class="gate-btn py-1 text-center font-label-md text-label-md rounded bg-surface-container-high text-text-muted hover:text-text-primary font-bold" id="gate-op-OR" onclick="setGate('OR')">OR</button>
+<button class="gate-btn py-1 text-center font-label-md text-label-md rounded bg-surface-container-high text-text-muted hover:text-text-primary font-bold" id="gate-op-NOT" onclick="setGate('NOT')">NOT</button>
+<button class="gate-btn py-1 text-center font-label-md text-label-md rounded bg-surface-container-high text-text-muted hover:text-text-primary font-bold" id="gate-op-XOR" onclick="setGate('XOR')">XOR</button>
+</div>
+<span class="font-body-sm text-body-sm text-text-muted" id="gate-desc">Apenas ativa (1) se ambas entradas forem 1.</span>
+</div>
+</div>
+<div class="bg-surface-container-highest/60 p-space-md rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center font-headline-sm text-headline-sm font-mono text-text-muted" id="output-indicator">
+                0
+              </div>
+<div>
+<div class="font-label-md text-label-md text-text-muted">SAÍDA RESULTANTE (OUT_Q)</div>
+<div class="font-body-sm text-body-sm text-text-muted" id="output-text">Sinal Baixo (0 Volts / Estado Lógico Falso)</div>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-text-muted font-mono">LATÊNCIA DA PORTA</span>
+<div class="font-label-md text-label-md text-tertiary font-mono">~0.4 ns</div>
+</div>
+</div>
+</div>
+</div>
+<div class="hidden grid-cols-1 lg:grid-cols-12 gap-space-lg items-stretch" id="module-neumann">
+<div class="lg:col-span-5 bg-surface-container p-space-lg rounded-xl flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary"></span>
+<span class="font-label-sm text-label-sm text-tertiary uppercase">Módulo 02 // Estrutura Fundamental</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-text-primary">Arquitetura de Von Neumann Descomplicada</h4>
+<p class="font-body-sm text-body-sm text-text-muted">
+              Proposta em 1945, é o molde que guia quase todos os processadores do seu bolso ao supercomputador. O conceito central: programas e dados compartilham o mesmo espaço de armazenamento físico na memória.
+            </p>
+<div class="space-y-2 mt-2">
+<div class="p-space-xs bg-surface-container-low rounded">
+<span class="font-label-sm text-label-sm text-primary block">UC (Unidade de Controle)</span>
+<span class="font-body-sm text-body-sm text-text-muted">O regente: busca a instrução, decodifica e orquestra a execução.</span>
+</div>
+<div class="p-space-xs bg-surface-container-low rounded">
+<span class="font-label-sm text-label-sm text-tertiary block">ULA (Unidade Lógica e Aritmética)</span>
+<span class="font-body-sm text-body-sm text-text-muted">O calculador: soma, subtrai, compara e aplica operações booleanas.</span>
+</div>
+<div class="p-space-xs bg-surface-container-low rounded">
+<span class="font-label-sm text-label-sm text-secondary block">Registradores &amp; Barramentos</span>
+<span class="font-body-sm text-body-sm text-text-muted">Células ultra rápidas dentro do chip conectadas por vias de alta velocidade.</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md">
+<span class="font-label-sm text-label-sm text-text-muted font-mono">CICLO: FETCH -&gt; DECODE -&gt; EXECUTE</span>
+</div>
+</div>
+<div class="lg:col-span-7 bg-surface-container-low p-space-lg rounded-xl flex flex-col justify-between">
+<div class="flex items-center justify-between pb-space-md">
+<h5 class="font-headline-sm text-headline-sm text-text-primary">Simulação do Ciclo de Instrução</h5>
+<span class="font-label-sm text-label-sm text-tertiary font-mono">STEP-BY-STEP</span>
+</div>
+<div class="grid grid-cols-3 gap-space-sm mb-space-md">
+<div class="bg-surface-container p-space-sm rounded transition-all" id="step-box-1">
+<span class="font-label-sm text-label-sm text-text-muted">PASSO 1</span>
+<h6 class="font-label-md text-label-md text-text-primary">Busca (Fetch)</h6>
+<p class="font-body-sm text-body-sm text-text-muted mt-1">Lê da RAM para o Registrador de Instrução.</p>
+</div>
+<div class="bg-surface-container p-space-sm rounded transition-all" id="step-box-2">
+<span class="font-label-sm text-label-sm text-text-muted">PASSO 2</span>
+<h6 class="font-label-md text-label-md text-text-primary">Decodificação</h6>
+<p class="font-body-sm text-body-sm text-text-muted mt-1">A Unidade de Controle traduz o opcode.</p>
+</div>
+<div class="bg-surface-container p-space-sm rounded transition-all" id="step-box-3">
+<span class="font-label-sm text-label-sm text-text-muted">PASSO 3</span>
+<h6 class="font-label-md text-label-md text-text-primary">Execução</h6>
+<p class="font-body-sm text-body-sm text-text-muted mt-1">A ULA processa e salva no acumulador.</p>
+</div>
+</div>
+<div class="bg-surface-container p-space-md rounded-xl flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary">memory</span>
+<span class="font-label-md text-label-md text-text-primary font-mono" id="current-instr-text">INSTRUÇÃO: LOAD R1, [0x04]</span>
+</div>
+<button class="px-space-md py-1.5 bg-primary-container text-on-primary-container rounded font-label-sm text-label-sm uppercase hover:opacity-90 transition-opacity" onclick="advanceCycle()">
+                Próximo Pulso de Clock &gt;
+              </button>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-tertiary h-full w-1/3 transition-all duration-300" id="cycle-progress"></div>
+</div>
+<div class="flex justify-between text-label-sm font-label-sm text-text-muted font-mono">
+<span id="cycle-state-tag">ESTÁGIO ATUAL: FETCH</span>
+<span>PC: 0x004A | IR: 0x8F21</span>
+</div>
+</div>
+<div class="mt-space-md p-space-sm bg-surface-container-highest/40 rounded flex items-center justify-between text-body-sm font-body-sm text-text-muted">
+<span>Quer aprofundar em gargalos de memória?</span>
+<a class="text-primary hover:underline font-label-sm text-label-sm uppercase" href="#">Ler sobre Gargalo de Von Neumann →</a>
+</div>
+</div>
+</div>
+<div class="hidden grid-cols-1 lg:grid-cols-12 gap-space-lg items-stretch" id="module-board">
+<div class="lg:col-span-5 bg-surface-container p-space-lg rounded-xl flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-secondary uppercase">Módulo 03 // Topologia Fisiológica</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-text-primary">Como a Informação Viaja na Placa-Mãe</h4>
+<p class="font-body-sm text-body-sm text-text-muted">
+              Uma placa-mãe é uma autoestrada de microescala com até 12 camadas de placas de circuito impresso (PCB). Bilhões de elétrons trafegam em trilhas de cobre afinadas a frações de milímetro com tempos rigorosamente sincronizados por cristais de quartzo.
+            </p>
+<div class="space-y-2 mt-2">
+<div class="flex items-start gap-2 text-body-sm font-body-sm text-text-muted">
+<span class="material-symbols-outlined text-primary text-base">route</span>
+<span><strong>Trilhas em zigue-zague (Serpentinas):</strong> Garante que todas as vias de dados tenham exatamente o mesmo comprimento físico, evitando dessincronização de bits.</span>
+</div>
+<div class="flex items-start gap-2 text-body-sm font-body-sm text-text-muted">
+<span class="material-symbols-outlined text-tertiary text-base">timer</span>
+<span><strong>Latência &amp; Clock:</strong> Em 4 GHz, um pulso elétrico percorre apenas ~5 cm no cobre por ciclo. Cada milímetro importa.</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md">
+<span class="font-label-sm text-label-sm text-secondary">PCI-EXPRESS GEN 5 // ATÉ 128 GB/s</span>
+</div>
+</div>
+<div class="lg:col-span-7 bg-surface-container-low p-space-lg rounded-xl flex flex-col justify-between">
+<div class="flex items-center justify-between pb-space-sm">
+<h5 class="font-headline-sm text-headline-sm text-text-primary">Mapa de Trajetória da Informação</h5>
+<span class="font-label-sm text-label-sm text-text-muted font-mono">PCB_LAYER_VIEW</span>
+</div>
+<div class="relative w-full h-64 rounded-lg overflow-hidden bg-surface-base">
+<img class="w-full h-full object-cover" data-alt="High-detail macro photograph of computer motherboard circuit traces, golden vias, chipset heat spreader and microscopic bus connections glowing with neon orange and cyan telemetry lines." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBc4ZWsyeiV6bm_JHT_T4N4pdFkqj5VTq4eF9-kM5_ivJx7ijKS8ekRCZ7JpTAfLSbJy2JZuIObE_DOSOrqJ5t3_6qJXV5rYsIDxbFEqdAjQ7XmsmaBBQkqIr_ltq2z5eMlbWB9wzkG7aiOM85z5lxf2SsgMRrPpng_O39qHOCuPJ7tCnmGG40pHKUuw-ongyfESS4V1kETmnP-CIUvtQrv4A9sJuJtTkVBctbvIao"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-panel via-surface-panel/40 to-transparent"></div>
+<div class="absolute inset-0 p-space-md flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<span class="px-2 py-1 bg-surface-base/80 backdrop-blur rounded font-label-sm text-label-sm text-primary font-mono">CPU SOCKET LGA1700</span>
+<span class="px-2 py-1 bg-surface-base/80 backdrop-blur rounded font-label-sm text-label-sm text-tertiary font-mono">SLOT DDR5 6400MHz</span>
+</div>
+<div class="bg-surface-base/90 backdrop-blur p-space-sm rounded">
+<div class="flex items-center justify-between font-label-sm text-label-sm text-text-muted mb-1">
+<span>VELOCIDADE DE PROPAGAÇÃO DO SINAL</span>
+<span class="text-secondary font-mono">~150.000 km/s (50% c)</span>
+</div>
+<div class="text-body-sm font-body-sm text-text-primary">
+                  O sinal não viaja na velocidade pura da luz no vácuo; a constante dielétrica do substrato FR4 desacelera a propagação.
+                </div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-space-sm pt-space-md">
+<div class="bg-surface-container p-space-sm rounded text-center">
+<div class="font-label-sm text-label-sm text-text-muted">CAMADAS DE COBRE</div>
+<div class="font-headline-sm text-headline-sm text-primary">8 - 12</div>
+</div>
+<div class="bg-surface-container p-space-sm rounded text-center">
+<div class="font-label-sm text-label-sm text-text-muted">IMPEDÂNCIA TÍPICA</div>
+<div class="font-headline-sm text-headline-sm text-tertiary">50 Ω</div>
+</div>
+<div class="bg-surface-container p-space-sm rounded text-center">
+<div class="font-label-sm text-label-sm text-text-muted">LATÊNCIA MEMÓRIA</div>
+<div class="font-headline-sm text-headline-sm text-secondary">~60 ns</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="w-full py-space-xl bg-surface-base">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="max-w-3xl mb-space-lg">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest bg-primary-container/10 px-2 py-1 rounded">Knowledge Base</span>
+<h3 class="font-headline-lg text-headline-lg text-text-primary mt-2">Dúvidas Frequentes da Jornada</h3>
+<p class="font-body-md text-body-md text-text-muted mt-1">
+          Respostas objetivas e realistas para quem está ingressando ou acelerando na área de tecnologia e computação.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-xl">school</span>
+<h4 class="font-headline-sm text-headline-sm text-text-primary">Preciso de faculdade para aprender computação?</h4>
+</div>
+<p class="font-body-md text-body-md text-text-muted">
+            Não é um pré-requisito estrito para construir software ou entender sistemas. Universidades oferecem base teórica sólida e networking valioso, mas grande parte da engenharia prática contemporânea pode ser dominada com consistência, prática deliberada, projetos reais e plataformas abertas como a SynthCore.
+          </p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary text-xl">devices</span>
+<h4 class="font-headline-sm text-headline-sm text-text-primary">Como escolher o melhor computador para meus objetivos?</h4>
+</div>
+<p class="font-body-md text-body-md text-text-muted">
+            Defina sua carga prioritária: para desenvolvimento web e backend leve, 16 GB de RAM e uma CPU quad-core moderna bastam. Para ciência de dados, IA local e desenvolvimento de jogos (Unreal/Unity), priorize GPUs com alta capacidade de VRAM (NVIDIA RTX com CUDA) e armazenamento NVMe ultrarrápido.
+          </p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-xl">integration_instructions</span>
+<h4 class="font-headline-sm text-headline-sm text-text-primary">Por que estudar arquitetura se vou programar em Python ou JS?</h4>
+</div>
+<p class="font-body-md text-body-md text-text-muted">
+            Entender hierarquia de memória cache (L1/L2/L3), concorrência de threads e custos de I/O separa desenvolvedores medianos de engenheiros seniores. O software de alta escala roda em hardware físico; compreender esse substrato evita vazamentos de memória e gargalos de processamento.
+          </p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-status-success text-xl">terminal</span>
+<h4 class="font-headline-sm text-headline-sm text-text-primary">Os laboratórios e simuladores funcionam no celular?</h4>
+</div>
+<p class="font-body-md text-body-md text-text-muted">
+            Sim! Toda a suíte da SynthCore é responsiva e adaptável. Em dispositivos móveis, os simuladores 3D usam WebGL otimizado com controles por toque, enquanto a versão desktop oferece suporte pleno a atalhos de teclado e compilação simultânea.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<section class="w-full py-space-xl bg-surface-container-lowest" id="comunidade-tech">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="bg-gradient-to-r from-surface-container-low to-surface-container p-space-xl rounded-2xl relative overflow-hidden">
+<div class="absolute -right-16 -top-16 w-80 h-80 bg-primary-container/20 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center relative z-10">
+<div class="lg:col-span-8 flex flex-col gap-space-sm">
+<div class="inline-flex items-center gap-2 bg-primary-container/20 text-primary px-space-sm py-1 rounded w-max font-label-sm text-label-sm uppercase">
+<span class="w-2 h-2 rounded-full bg-status-success"></span>
+              +14.000 MEMBROS ONLINE AGORA
+            </div>
+<h3 class="font-headline-lg text-headline-lg text-text-primary">
+              Conecte-se à Comunidade SynthCore no Discord &amp; Fórum
+            </h3>
+<p class="font-body-lg text-body-lg text-text-muted max-w-2xl">
+              Tire dúvidas de código, compartilhe builds de computadores, debata artigos sobre semicondutores e receba mentoria direta de engenheiros seniores do mercado.
+            </p>
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+<a class="inline-flex items-center gap-space-xs bg-primary-container text-on-primary-container font-label-lg text-label-lg px-space-lg py-3 rounded shadow-md hover:opacity-90 transition-all" href="#">
+<span class="material-symbols-outlined text-lg">chat</span>
+<span>ENTRAR NO DISCORD SYNTH</span>
+</a>
+<a class="inline-flex items-center gap-space-xs bg-surface-container-high text-text-primary font-label-lg text-label-lg px-space-lg py-3 rounded hover:bg-surface-container-highest transition-all" href="#">
+<span class="material-symbols-outlined text-lg">forum</span>
+<span>ACESSAR FÓRUM ABERTO</span>
+</a>
+</div>
+</div>
+<div class="lg:col-span-4 bg-surface-panel p-space-md rounded-xl">
+<div class="font-label-sm text-label-sm text-text-muted mb-space-sm uppercase">CANAIS DE DESTAQUE</div>
+<div class="space-y-2">
+<div class="flex items-center justify-between p-2 rounded bg-surface-container-low text-body-sm font-body-sm">
+<span class="text-text-primary flex items-center gap-2"><span class="text-primary font-mono">#</span> hardware-overclock</span>
+<span class="font-label-sm text-label-sm text-text-muted">420 ativos</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded bg-surface-container-low text-body-sm font-body-sm">
+<span class="text-text-primary flex items-center gap-2"><span class="text-tertiary font-mono">#</span> asm-e-baixo-nivel</span>
+<span class="font-label-sm text-label-sm text-text-muted">189 ativos</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded bg-surface-container-low text-body-sm font-body-sm">
+<span class="text-text-primary flex items-center gap-2"><span class="text-secondary font-mono">#</span> duvidas-estudantes</span>
+<span class="font-label-sm text-label-sm text-text-muted">830 ativos</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<script>
+    let stateInputA = 0;
+    let stateInputB = 0;
+    let currentGate = 'AND';
+
+    function toggleInput(input) {
+      if (input === 'a') {
+        stateInputA = stateInputA === 0 ? 1 : 0;
+        document.getElementById('gate-btn-a').innerText = stateInputA;
+      } else {
+        stateInputB = stateInputB === 0 ? 1 : 0;
+        document.getElementById('gate-btn-b').innerText = stateInputB;
+      }
+      evaluateGate();
+    }
+
+    function setGate(gate) {
+      currentGate = gate;
+      const buttons = document.querySelectorAll('.gate-btn');
+      buttons.forEach(btn => {
+        btn.classList.remove('bg-primary-container', 'text-on-primary-container');
+        btn.classList.add('bg-surface-container-high', 'text-text-muted');
+      });
+      const activeBtn = document.getElementById('gate-op-' + gate);
+      if (activeBtn) {
+        activeBtn.classList.remove('bg-surface-container-high', 'text-text-muted');
+        activeBtn.classList.add('bg-primary-container', 'text-on-primary-container');
+      }
+
+      const desc = document.getElementById('gate-desc');
+      if (gate === 'AND') desc.innerText = 'Ativa (1) apenas se ambas entradas forem 1.';
+      if (gate === 'OR') desc.innerText = 'Ativa (1) se pelo menos uma das entradas for 1.';
+      if (gate === 'NOT') desc.innerText = 'Inverte a Entrada A (ignora a Entrada B).';
+      if (gate === 'XOR') desc.innerText = 'Ativa (1) se as entradas forem diferentes entre si.';
+
+      evaluateGate();
+    }
+
+    function evaluateGate() {
+      let result = 0;
+      if (currentGate === 'AND') result = (stateInputA && stateInputB) ? 1 : 0;
+      if (currentGate === 'OR') result = (stateInputA || stateInputB) ? 1 : 0;
+      if (currentGate === 'NOT') result = (!stateInputA) ? 1 : 0;
+      if (currentGate === 'XOR') result = (stateInputA !== stateInputB) ? 1 : 0;
+
+      const ind = document.getElementById('output-indicator');
+      const outText = document.getElementById('output-text');
+      ind.innerText = result;
+
+      if (result === 1) {
+        ind.className = 'w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-headline-sm text-headline-sm font-mono shadow-[0_0_12px_rgba(255,107,0,0.8)]';
+        outText.innerText = 'Sinal Alto (+3.3 Volts / Estado Lógico Verdadeiro)';
+        outText.className = 'font-body-sm text-body-sm text-primary font-semibold';
+      } else {
+        ind.className = 'w-10 h-10 rounded-full bg-surface-container flex items-center justify-center font-headline-sm text-headline-sm font-mono text-text-muted';
+        outText.innerText = 'Sinal Baixo (0 Volts / Estado Lógico Falso)';
+        outText.className = 'font-body-sm text-body-sm text-text-muted';
+      }
+    }
+
+    function switchModule(mod) {
+      const mods = ['logic', 'neumann', 'board'];
+      mods.forEach(m => {
+        const el = document.getElementById('module-' + m);
+        const btn = document.getElementById('tab-btn-' + m);
+        if (m === mod) {
+          el.classList.remove('hidden');
+          el.classList.add('grid');
+          btn.className = 'px-space-md py-1.5 rounded font-label-md text-label-md bg-primary-container text-on-primary-container transition-all';
+        } else {
+          el.classList.add('hidden');
+          el.classList.remove('grid');
+          btn.className = 'px-space-md py-1.5 rounded font-label-md text-label-md text-text-muted hover:text-text-primary transition-all';
+        }
+      });
+    }
+
+    let cycleStep = 1;
+    function advanceCycle() {
+      cycleStep = (cycleStep % 3) + 1;
+      const progress = document.getElementById('cycle-progress');
+      const stateTag = document.getElementById('cycle-state-tag');
+      const instrText = document.getElementById('current-instr-text');
+
+      for (let i = 1; i <= 3; i++) {
+        const box = document.getElementById('step-box-' + i);
+        if (i === cycleStep) {
+          box.classList.add('bg-surface-container-high', 'text-primary');
+        } else {
+          box.classList.remove('bg-surface-container-high', 'text-primary');
+        }
+      }
+
+      if (cycleStep === 1) {
+        progress.style.width = '33%';
+        stateTag.innerText = 'ESTÁGIO ATUAL: FETCH (Busca de Instrução)';
+        instrText.innerText = 'INSTRUÇÃO: LOAD R1, [0x04]';
+      } else if (cycleStep === 2) {
+        progress.style.width = '66%';
+        stateTag.innerText = 'ESTÁGIO ATUAL: DECODE (Decodificando Opcode 0x8F)';
+        instrText.innerText = 'MICRO-CÓDIGO: DECODE -> REG_TARGET=R1, MEM_ADDR=0x04';
+      } else {
+        progress.style.width = '100%';
+        stateTag.innerText = 'ESTÁGIO ATUAL: EXECUTE (Dado carregado no Registrador R1)';
+        instrText.innerText = 'CONCLUÍDO: R1 = [VALOR 0x00FF] -> PRONTO PARA PRÓXIMO CICLO';
+      }
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest pt-space-xl pb-space-lg"><div class="max-w-7xl mx-auto px-gutter"><div class="grid grid-cols-1 md:grid-cols-4 gap-space-xl mb-space-xl"><div class="flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm"><img alt="SynthCore Tech Academy Logo" class="h-6 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1WnYpWjs7QD6GlEi0dw9PPpkiae_hlOzmEAKXtq9ifZlOGsPjm1BUaZBYUQgxZ_p6kC4EgDa6iMTx9Im4BLkvfwdWO9BJeZDGHD5SGgkReWr2GVs3yUBiHjqXmpXuOSaq78HC1VUOxDINUUBIKD-Z24o1RF6wYwr4LYw0PrWZ6Ww35OhrtLTtCA0qa3yJLqq7wUbEmsFABHBagHBLR2UbXCw680PORKivSHZky_5-Q_"/><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-text-primary">SynthCore</span></div><p class="font-body-sm text-body-sm text-text-muted">Hub educacional cibernético dedicado à história, arquitetura de hardware e engenharia de software computacional interativo.</p><div class="flex items-center gap-space-sm mt-space-xs"><span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded bg-surface-container font-label-sm text-label-sm text-status-success"><span class="w-2 h-2 rounded-full bg-status-success animate-pulse"></span> CORE CLOUD ACTIVE</span></div></div><div class="flex flex-col gap-space-xs"><h4 class="font-label-lg text-label-lg uppercase tracking-wider text-text-primary mb-space-xs">Exploração</h4><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="historia" href="#">Linha do Tempo Tecnológica</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="hardware" href="#">Simulador de Montagem PC</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="hardware" href="#">Laboratório de Circuitos</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="software" href="#">Emulador Windows / Linux / macOS</a></div><div class="flex flex-col gap-space-xs"><h4 class="font-label-lg text-label-lg uppercase tracking-wider text-text-primary mb-space-xs">Academia</h4><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="sobre" href="#">Missão Educacional</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="sobre" href="#">Comunidade de Desenvolvedores</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="perfil" href="#">Mascote Interativo (Preguiça Synth)</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="perfil" href="#">Certificações e Badges</a></div><div class="flex flex-col gap-space-sm"><h4 class="font-label-lg text-label-lg uppercase tracking-wider text-text-primary mb-space-xs">Telemetria de Sistema</h4><div class="p-space-sm bg-surface-container rounded-lg flex flex-col gap-space-xs"><div class="flex justify-between items-center text-label-sm font-label-sm"><span class="text-text-muted">LATÊNCIA TERMINAL</span><span class="text-tertiary">12ms (SP-01)</span></div><div class="flex justify-between items-center text-label-sm font-label-sm"><span class="text-text-muted">VERSÃO DA PLATAFORMA</span><span class="text-primary">v4.18.2-CYBER</span></div><div class="flex justify-between items-center text-label-sm font-label-sm"><span class="text-text-muted">ESTADO DOS NODES</span><span class="text-status-success">99.98% OPERACIONAL</span></div></div></div></div><div class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md text-text-muted font-body-sm text-body-sm"><p>© 2025 SynthCore Academy. Plataforma de Ensino Computacional Avançado. Todos os direitos reservados.</p><div class="flex items-center gap-space-lg"><span class="font-label-sm text-label-sm text-text-muted">TELEMETRIA EM TEMPO REAL</span><span class="font-label-sm text-label-sm text-tertiary font-bold">SYNTH-PROTOCOL V3</span></div></div></div></footer></body></html>

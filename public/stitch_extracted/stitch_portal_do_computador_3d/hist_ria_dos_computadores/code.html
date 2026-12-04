@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-secondary-fixed":"#2f1500","surface-base":"#0A0C10","surface":"#111318","surface-container-lowest":"#0c0e12","status-error":"#EF4444","on-secondary-container":"#613100","on-background":"#e2e2e8","on-tertiary-container":"#00373b","text-primary":"#F4F6FB","tertiary":"#00dbe9","status-success":"#10B981","tertiary-fixed":"#7df4ff","border-glow":"#FF6B00","outline-variant":"#5a4136","surface-bright":"#37393e","secondary-container":"#ff8a00","tertiary-container":"#00a9b4","outline":"#a98a7d","surface-variant":"#333539","on-error-container":"#ffdad6","secondary-fixed":"#ffdcc4","error-container":"#93000a","surface-dim":"#111318","on-surface":"#e2e2e8","tertiary-fixed-dim":"#00dbe9","surface-container":"#1e2024","primary-fixed-dim":"#ffb693","on-tertiary":"#00363a","on-primary":"#561f00","on-secondary-fixed-variant":"#6f3900","on-tertiary-fixed-variant":"#004f54","on-surface-variant":"#e2bfb0","on-tertiary-fixed":"#002022","surface-tint":"#ffb693","error":"#ffb4ab","text-muted":"#8A94A6","primary-container":"#ff6b00","surface-container-low":"#1a1c20","primary":"#ffb693","surface-container-highest":"#333539","primary-fixed":"#ffdbcc","cyber-cyan":"#00F0FF","on-error":"#690005","surface-panel":"#12151D","secondary":"#ffb77f","surface-container-high":"#282a2e","inverse-surface":"#e2e2e8","status-warning":"#F59E0B","inverse-primary":"#a04100","on-primary-container":"#572000","on-secondary":"#4e2600","on-primary-fixed-variant":"#7a3000","secondary-fixed-dim":"#ffb77f","background":"#111318","surface-glass":"rgba(18, 21, 29, 0.72)","on-primary-fixed":"#351000","inverse-on-surface":"#2f3035","border-glass":"rgba(255, 107, 0, 0.18)"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"gutter-mobile":"1rem","space-xs":"0.25rem","space-lg":"1.5rem","space-md":"1rem","gutter":"1.5rem","space-xl":"2.5rem","margin-mobile":"1.25rem","margin":"3rem","space-sm":"0.5rem"},fontFamily:{"headline-lg":["Space Grotesk"],"headline-xl-mobile":["Space Grotesk"],"code-inline":["Space Grotesk"],"body-lg":["Inter"],"body-md":["Inter"],"headline-xl":["Space Grotesk"],"headline-sm":["Space Grotesk"],"headline-md":["Space Grotesk"],"label-sm":["Space Grotesk"],"headline-lg-mobile":["Space Grotesk"],"body-sm":["Inter"],"label-lg":["Space Grotesk"],"label-md":["Space Grotesk"]},fontSize:{"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-xl-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"code-inline":["13px",{"lineHeight":"18px","letterSpacing":"0.02em","fontWeight":"500"}],"body-lg":["18px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"400"}],"body-md":["15px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}],"headline-xl":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"700"}],"headline-sm":["22px",{"lineHeight":"30px","letterSpacing":"0em","fontWeight":"600"}],"headline-md":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.12em","fontWeight":"700"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-sm":["13px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.06em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.08em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface-base font-body-md text-on-surface min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-glass backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="max-w-7xl mx-auto px-gutter h-20 flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><a class="flex items-center gap-space-sm group" data-path="historia" href="#"><img alt="SynthCore Tech Academy Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1WnYpWjs7QD6GlEi0dw9PPpkiae_hlOzmEAKXtq9ifZlOGsPjm1BUaZBYUQgxZ_p6kC4EgDa6iMTx9Im4BLkvfwdWO9BJeZDGHD5SGgkReWr2GVs3yUBiHjqXmpXuOSaq78HC1VUOxDINUUBIKD-Z24o1RF6wYwr4LYw0PrWZ6Ww35OhrtLTtCA0qa3yJLqq7wUbEmsFABHBagHBLR2UbXCw680PORKivSHZky_5-Q_"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-text-primary group-hover:text-primary transition-colors">SynthCore</span><span class="font-label-sm text-label-sm uppercase tracking-widest text-text-muted">Academy Terminal</span></div></a><div class="hidden xl:flex items-center bg-surface-container-low rounded-lg px-space-sm py-space-xs"><span class="font-label-sm text-label-sm text-text-muted mr-space-xs">ARCH</span><span class="font-label-sm text-label-sm text-tertiary font-bold tracking-wider">WEB / DESKTOP / MOBILE</span></div></div><nav class="hidden lg:flex items-center gap-space-xs bg-surface-container-lowest/80 p-1.5 rounded-xl" data-active-classes="bg-primary-container text-on-primary-container font-headline-sm rounded-lg"><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-path="historia" href="#">História</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-path="hardware" href="#">Hardware</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-path="software" href="#">Software</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-path="sobre" href="#">Sobre</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-path="perfil" href="#">Perfil</a></nav><div class="flex items-center gap-space-md"><div class="relative hidden sm:flex items-center"><span class="material-symbols-outlined absolute left-space-sm text-text-muted text-lg pointer-events-none">search</span><input class="w-48 xl:w-64 bg-surface-container-low text-text-primary placeholder:text-text-muted font-body-sm text-body-sm rounded-lg pl-9 pr-space-sm py-1.5 focus:outline-none focus:bg-surface-container transition-all" placeholder="Buscar módulos, specs, SO..." type="text"/></div><a class="flex items-center gap-space-sm pl-space-xs hover:opacity-90 transition-opacity" data-path="perfil" href="#"><div class="relative"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary-container/60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQmXbVQocZodnFpmv7pCThi9siVRVjMHS03LLwPFTksnOJVEbhwgbeKd4QTIjeXTVO7bJ82KN97JP-zOyqtJEzy2Cz8MmngEOpi0gvicZG_Knmxz7wCA0S0y2IWKVft6Lh0t3c3TAaV316_zAs98Hkg2oc_CJemcWyafX48m37__vIblvnryyOlPFKNBAKSsTURej268voQo0mYK4oQlsRVUVA0WJ6ph6EpR8Cosc"/><span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-status-success rounded-full ring-2 ring-surface-base"></span></div><div class="hidden md:flex flex-col text-left"><span class="font-label-md text-label-md text-text-primary leading-none">Operador</span><span class="font-label-sm text-label-sm text-primary leading-none mt-1">Nível 04</span></div></a></div></div></header><main class="w-full pt-20 bg-surface-base min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Ambient Glow Scrim -->
+<div class="relative w-full overflow-hidden">
+<div class="absolute -top-40 left-1/2 -translate-x-1/2 w-[850px] h-[380px] bg-primary-container/15 rounded-full blur-[140px] pointer-events-none"></div>
+<div class="absolute top-20 right-[-100px] w-[400px] h-[400px] bg-tertiary/10 rounded-full blur-[120px] pointer-events-none"></div>
+<!-- HERO SECTION -->
+<div class="max-w-7xl mx-auto px-gutter pt-space-lg pb-space-xl">
+<!-- Breadcrumb & Telemetry Header Bar -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm mb-space-md">
+<div class="flex items-center gap-space-xs bg-surface-container-low px-space-md py-1 rounded-full shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-ping"></span>
+<span class="font-label-sm text-label-sm text-text-muted tracking-widest uppercase">ARQUIVO CRONOLÓGICO</span>
+<span class="text-text-muted font-label-sm text-label-sm">/</span>
+<span class="font-label-sm text-label-sm text-primary tracking-wider uppercase font-bold">MÓDULO HIST-01</span>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-space-xs bg-surface-container-low px-space-sm py-1 rounded">
+<span class="font-label-sm text-label-sm text-text-muted">DELTATIME:</span>
+<span class="font-label-sm text-label-sm text-tertiary">1943 → 2030+</span>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container-low px-space-sm py-1 rounded">
+<span class="font-label-sm text-label-sm text-text-muted">STATUS:</span>
+<span class="font-label-sm text-label-sm text-status-success">INDEXADO</span>
+</div>
+</div>
+</div>
+<!-- Main Title Block & Subtitle -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-end mb-space-xl">
+<div class="lg:col-span-8 flex flex-col gap-space-xs">
+<div class="inline-flex items-center gap-space-xs mb-1">
+<span class="px-space-sm py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-secondary tracking-widest uppercase">REGISTRO DE HARDWARE &amp; ALGORITMOS</span>
+<span class="px-space-sm py-0.5 rounded bg-primary-container/20 text-primary font-label-sm text-label-sm tracking-widest uppercase font-semibold">6 ERAS DISPONÍVEIS</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-text-primary tracking-tight">
+            A Jornada da Computação: <br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary-container">Do Ábaco à Supremacia Quântica</span>
+</h1>
+<p class="font-body-lg text-body-lg text-text-muted max-w-3xl mt-space-xs">
+            Navegue pelos 80 anos que transformaram salas repletas de válvulas incandescentes em qubits supercondutores e redes neurais de silício. Descubra os pontos de inflexão que reinventaram a civilização humana.
+          </p>
+</div>
+<!-- Quick Jump Navigation Pillbox -->
+<div class="lg:col-span-4 flex flex-col gap-space-sm justify-end">
+<div class="p-space-md rounded-xl bg-surface-container shadow-md flex flex-col gap-space-xs">
+<div class="flex justify-between items-center">
+<span class="font-label-md text-label-md text-text-primary uppercase tracking-wider">Saltar para Marco</span>
+<span class="material-symbols-outlined text-primary-container text-sm">filter_vintage</span>
+</div>
+<div class="grid grid-cols-3 gap-1.5 pt-1">
+<a class="px-2 py-1.5 rounded bg-surface-container-high hover:bg-primary-container hover:text-on-primary-container text-center font-label-sm text-label-sm transition-all text-on-surface-variant" href="#era-1">1940s</a>
+<a class="px-2 py-1.5 rounded bg-surface-container-high hover:bg-primary-container hover:text-on-primary-container text-center font-label-sm text-label-sm transition-all text-on-surface-variant" href="#era-2">1960s</a>
+<a class="px-2 py-1.5 rounded bg-surface-container-high hover:bg-primary-container hover:text-on-primary-container text-center font-label-sm text-label-sm transition-all text-on-surface-variant" href="#era-3">1970s</a>
+<a class="px-2 py-1.5 rounded bg-surface-container-high hover:bg-primary-container hover:text-on-primary-container text-center font-label-sm text-label-sm transition-all text-on-surface-variant" href="#era-4">1990s</a>
+<a class="px-2 py-1.5 rounded bg-surface-container-high hover:bg-primary-container hover:text-on-primary-container text-center font-label-sm text-label-sm transition-all text-on-surface-variant" href="#era-5">2010s</a>
+<a class="px-2 py-1.5 rounded bg-surface-container-high hover:bg-tertiary-container hover:text-on-tertiary-container text-center font-label-sm text-label-sm transition-all text-on-surface-variant text-tertiary" href="#era-6">QUÂNTICA</a>
+</div>
+</div>
+</div>
+</div>
+<!-- INTERACTIVE 3D CONCEPT VIDEO PLAYER HERO MODULE -->
+<div class="relative w-full rounded-2xl overflow-hidden bg-surface-container-lowest shadow-2xl p-1 mb-space-xl">
+<div class="relative rounded-xl overflow-hidden bg-surface-container-low min-h-[380px] lg:min-h-[460px] flex flex-col justify-between">
+<!-- Canvas Particles Simulation Background -->
+<canvas class="absolute inset-0 w-full h-full opacity-60 z-0 pointer-events-none" id="quantumParticlesCanvas"></canvas>
+<!-- Image Backdrop for Conceptual Player -->
+<div class="absolute inset-0 bg-cover bg-center mix-blend-luminosity opacity-25" data-alt="Futuristic glowing quantum supercomputer cryostat core with glowing holographic orange and cyan HUD rings, cybernetic high-tech laboratory environment in deep dark carbon tones, cinematic volumetric lighting, volumetric particles." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBNuPl6-uvsXlMG1IN4Ycaa-wuqM9q3skttjCraYfqp84hE9cs0Z00zLoSnXtFBrnyNyBIXb1PvVep8cS-RSCTrY7iuUKObBNFAnor0xn9HKxAwl6mGZ4ZNvWGxs97DCJT5laRRvTU4l8g7JJ6UXoyRHQVt6nXIPjkYH530c4YoZVJDSvlCC11XvrWA0S-PSgX1Y1Zbtnj1r1tvRIUfjDFWqOBZQr6N_IH4HUWSizY')"></div>
+<!-- Video Ambient Glass Scrim -->
+<div class="absolute inset-0 bg-gradient-to-t from-surface-base via-surface-base/60 to-transparent z-10"></div>
+<!-- Top Video HUD Elements -->
+<div class="relative z-20 p-space-md flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded bg-surface-base/80 backdrop-blur-md font-label-sm text-label-sm text-primary">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span> SIMULAÇÃO INTERATIVA 3D
+              </span>
+<span class="hidden sm:inline-block font-label-sm text-label-sm text-text-muted bg-surface-container-lowest/80 px-space-sm py-1 rounded">
+                RES: 4K VOXEL • 60 FPS
+              </span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1 rounded bg-surface-base/80 hover:bg-surface-container text-text-muted hover:text-text-primary text-label-sm font-label-sm flex items-center gap-1 transition-all" id="toggleWireframeBtn">
+<span class="material-symbols-outlined text-xs">grid_view</span> MODO WIREFRAME
+              </button>
+<button class="px-space-sm py-1 rounded bg-surface-base/80 hover:bg-surface-container text-text-muted hover:text-text-primary text-label-sm font-label-sm flex items-center gap-1 transition-all" id="audioSyncBtn">
+<span class="material-symbols-outlined text-xs">volume_up</span> VOZ NARRATIVA
+              </button>
+</div>
+</div>
+<!-- Center Interactive Play Overlay -->
+<div class="relative z-20 flex flex-col items-center justify-center my-auto text-center px-space-md">
+<button class="group relative flex items-center justify-center w-20 h-20 rounded-full bg-primary-container/20 hover:bg-primary-container/30 transition-all hover:scale-105 active:scale-95 shadow-xl" id="playExplorationBtn">
+<div class="w-14 h-14 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shadow-[0_0_24px_rgba(255,107,0,0.6)] group-hover:shadow-[0_0_36px_rgba(255,107,0,0.9)] transition-all">
+<span class="material-symbols-outlined text-3xl font-bold ml-0.5" id="playIconText">play_arrow</span>
+</div>
+</button>
+<div class="mt-space-md">
+<span class="font-headline-sm text-headline-sm text-text-primary">Micro-Doc: De Alan Turing aos Qubits de Silício</span>
+<p class="font-body-sm text-body-sm text-text-muted mt-1">Clique para iniciar o render 3D em tempo real e timeline explicativa guiada (Duração: 07:42)</p>
+</div>
+</div>
+<!-- Bottom Telemetry & Audio Control Strip -->
+<div class="relative z-20 p-space-md bg-surface-container-lowest/80 backdrop-blur-md flex flex-col gap-space-xs">
+<div class="w-full flex items-center gap-space-sm">
+<span class="font-code-inline text-code-inline text-primary" id="videoCurrentTime">02:14</span>
+<div class="relative flex-1 h-2 bg-surface-container-high rounded-full overflow-hidden cursor-pointer" id="videoTimelineTrack">
+<div class="h-full bg-gradient-to-r from-primary to-primary-container rounded-full" id="videoProgressBar" style="width: 29.3%"></div>
+</div>
+<span class="font-code-inline text-code-inline text-text-muted">07:42</span>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-1">
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm text-text-muted">
+<span class="material-symbols-outlined text-sm text-primary">memory</span>
+<span>NODE: CRYOGENIC CHAMBER 04</span>
+</div>
+<div class="hidden md:flex items-center gap-1.5 font-label-sm text-label-sm text-text-muted">
+<span class="material-symbols-outlined text-sm text-tertiary">thermostat</span>
+<span>TEMPERATURA: 15 mK (-273.13 °C)</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-text-muted uppercase">CAPÍTULO:</span>
+<span class="font-label-sm text-label-sm text-text-primary font-bold" id="currentChapterName">ERA 03 - MICROPROCESSADORES</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- COMPARATIVE POWER METRIC MATRIX (1946 vs 2026) -->
+<div class="w-full bg-surface-container-lowest py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm mb-space-lg">
+<div>
+<span class="font-label-sm text-label-sm text-primary tracking-widest uppercase">SALTO EXPONENCIAL DA LEI DE MOORE</span>
+<h2 class="font-headline-lg text-headline-lg text-text-primary mt-1">Comparativo de Densidade &amp; Potência</h2>
+</div>
+<p class="font-body-sm text-body-sm text-text-muted max-w-md">
+          Em menos de um século, reduzimos o volume computacional em 1.000.000.000x enquanto aumentamos as operações por segundo em trilhões de vezes.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Metric Card 1: FLOPS -->
+<div class="p-space-lg rounded-xl bg-surface-container shadow-md flex flex-col justify-between hover:bg-surface-container-high transition-colors">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-sm text-label-sm text-text-muted tracking-wider">OPERAÇÕES POR SEGUNDO</span>
+<span class="material-symbols-outlined text-primary text-lg">speed</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<div>
+<span class="font-label-sm text-label-sm text-text-muted">1946 (ENIAC)</span>
+<div class="font-headline-sm text-headline-sm text-text-primary">5.000 OPS</div>
+<span class="font-body-sm text-body-sm text-text-muted">Adições simples / segundo</span>
+</div>
+<div class="w-full h-1 bg-surface-container-lowest rounded my-space-xs">
+<div class="h-full bg-primary rounded" style="width: 100%"></div>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-primary font-bold">2026 (SUPERCOMPUTADOR / GPU)</span>
+<div class="font-headline-sm text-headline-sm text-primary">2.4 EXAFLOPS</div>
+<span class="font-body-sm text-body-sm text-text-muted">2.400.000.000.000.000.000 ops</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm bg-surface-container-lowest/50 p-space-sm rounded">
+<span class="font-label-sm text-label-sm text-status-success font-bold">+480.000.000.000.000x de avanço</span>
+</div>
+</div>
+<!-- Metric Card 2: Contagem de Transistores / Interruptores -->
+<div class="p-space-lg rounded-xl bg-surface-container shadow-md flex flex-col justify-between hover:bg-surface-container-high transition-colors">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-sm text-label-sm text-text-muted tracking-wider">ELEMENTOS LÓGICOS</span>
+<span class="material-symbols-outlined text-secondary text-lg">view_in_ar</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<div>
+<span class="font-label-sm text-label-sm text-text-muted">1946 (VÁLVULAS TERMIÔNICAS)</span>
+<div class="font-headline-sm text-headline-sm text-text-primary">17.468 tubos</div>
+<span class="font-body-sm text-body-sm text-text-muted">Aquecidas por filamento incandescente</span>
+</div>
+<div class="w-full h-1 bg-surface-container-lowest rounded my-space-xs">
+<div class="h-full bg-secondary rounded" style="width: 100%"></div>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-secondary font-bold">2026 (CHIP COMERCIAL 2nm)</span>
+<div class="font-headline-sm text-headline-sm text-secondary">208 BILHÕES</div>
+<span class="font-body-sm text-body-sm text-text-muted">Numa área menor que uma moeda</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm bg-surface-container-lowest/50 p-space-sm rounded">
+<span class="font-label-sm text-label-sm text-secondary font-bold">Densidade: 12.000.000x por cm²</span>
+</div>
+</div>
+<!-- Metric Card 3: Peso e Ocupação Física -->
+<div class="p-space-lg rounded-xl bg-surface-container shadow-md flex flex-col justify-between hover:bg-surface-container-high transition-colors">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-sm text-label-sm text-text-muted tracking-wider">MASSA &amp; VOLUME</span>
+<span class="material-symbols-outlined text-tertiary text-lg">straighten</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<div>
+<span class="font-label-sm text-label-sm text-text-muted">1946 (SALA DE OPERAÇÃO)</span>
+<div class="font-headline-sm text-headline-sm text-text-primary">30 TONELADAS</div>
+<span class="font-body-sm text-body-sm text-text-muted">Área de 167 metros quadrados</span>
+</div>
+<div class="w-full h-1 bg-surface-container-lowest rounded my-space-xs">
+<div class="h-full bg-tertiary rounded" style="width: 100%"></div>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-tertiary font-bold">2026 (SMARTPHONE / WEARABLE)</span>
+<div class="font-headline-sm text-headline-sm text-tertiary">0,03 GRAMAS</div>
+<span class="font-body-sm text-body-sm text-text-muted">Massa isolada do microdie de silício</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm bg-surface-container-lowest/50 p-space-sm rounded">
+<span class="font-label-sm text-label-sm text-tertiary font-bold">Redução de peso: 1.000.000.000x</span>
+</div>
+</div>
+<!-- Metric Card 4: Consumo Energético -->
+<div class="p-space-lg rounded-xl bg-surface-container shadow-md flex flex-col justify-between hover:bg-surface-container-high transition-colors">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-sm text-label-sm text-text-muted tracking-wider">CONSUMO ELÉTRICO</span>
+<span class="material-symbols-outlined text-status-warning text-lg">bolt</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<div>
+<span class="font-label-sm text-label-sm text-text-muted">1946 (DEMANDA ENIAC)</span>
+<div class="font-headline-sm text-headline-sm text-text-primary">150.000 WATTS</div>
+<span class="font-body-sm text-body-sm text-text-muted">Apagava luzes da Filadélfia ao ligar</span>
+</div>
+<div class="w-full h-1 bg-surface-container-lowest rounded my-space-xs">
+<div class="h-full bg-status-warning rounded" style="width: 100%"></div>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-status-warning font-bold">2026 (NPU NEUROMÓRFICA)</span>
+<div class="font-headline-sm text-headline-sm text-status-warning">0,005 WATTS</div>
+<span class="font-body-sm text-body-sm text-text-muted">Em inferência por pico de pulso</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm bg-surface-container-lowest/50 p-space-sm rounded">
+<span class="font-label-sm text-label-sm text-status-warning font-bold">Eficiência: 30.000.000x maior</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- THE TIMELINE SECTION: 6 MAJOR ERAS -->
+<div class="max-w-7xl mx-auto px-gutter py-space-xl">
+<div class="flex flex-col items-center text-center max-w-2xl mx-auto mb-space-xl">
+<span class="px-space-sm py-1 rounded bg-surface-container font-label-sm text-label-sm text-primary tracking-widest uppercase">CRONOLOGIA EVOLUTIVA</span>
+<h2 class="font-headline-lg text-headline-lg text-text-primary mt-space-xs">As 6 Grandes Eras da Computação</h2>
+<p class="font-body-md text-body-md text-text-muted mt-space-xs">
+        Clique nos módulos de cada era para examinar diagramas técnicos, linguagens pioneiras e o impacto civilizatório que pavimentou o caminho até hoje.
+      </p>
+</div>
+<!-- Timeline Container with Spine -->
+<div class="relative flex flex-col gap-space-xl">
+<!-- Vertical Central Line (Hidden on small, visible on lg) -->
+<div class="hidden lg:block absolute left-1/2 top-4 bottom-4 w-0.5 bg-gradient-to-b from-primary-container via-secondary to-tertiary -translate-x-1/2 opacity-30 pointer-events-none"></div>
+<!-- ERA 1: 1940s - 1950s: Válvulas e Primórdios -->
+<div class="relative grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center" id="era-1">
+<!-- Marker for Desktop -->
+<div class="hidden lg:flex absolute left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-surface-container-lowest border-2 border-primary-container items-center justify-center z-10 shadow-lg">
+<span class="font-label-sm text-label-sm text-primary font-bold">01</span>
+</div>
+<div class="lg:col-span-6 lg:pr-space-lg flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="px-space-sm py-0.5 rounded bg-primary-container/20 text-primary font-label-sm text-label-sm uppercase font-bold">ERA 01 • 1943 - 1958</span>
+<span class="font-label-sm text-label-sm text-text-muted">OS GIGANTES TERMIÔNICOS</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-text-primary">Era das Válvulas: ENIAC, Colossus e UNIVAC</h3>
+<p class="font-body-md text-body-md text-text-muted">
+            Antes do silício, o cálculo eletrônico dependia de válvulas termiônicas de vácuo suscetíveis a queimas constantes por calor. Mulheres matemáticas (as "computadoras" originais do ENIAC) programavam ligando cabos em painéis telefônicos gigantescos e perfurando cartões de papel de 80 colunas.
+          </p>
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs">
+<div class="p-space-sm rounded bg-surface-container">
+<span class="font-label-sm text-label-sm text-text-muted uppercase">MEMÓRIA PRIMITIVA</span>
+<p class="font-body-sm text-body-sm text-text-primary font-bold">Linhas de retardo de mercúrio &amp; Válvulas Williams</p>
+</div>
+<div class="p-space-sm rounded bg-surface-container">
+<span class="font-label-sm text-label-sm text-text-muted uppercase">ENTRADA / SAÍDA</span>
+<p class="font-body-sm text-body-sm text-text-primary font-bold">Cartões Perfurados IBM 80 Colunas</p>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs mt-space-xs">
+<span class="px-space-sm py-1 rounded bg-surface-container-low font-code-inline text-code-inline text-text-muted">ENIAC (1945)</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-low font-code-inline text-code-inline text-text-muted">UNIVAC I (1951)</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-low font-code-inline text-code-inline text-text-muted">Arquitetura de Von Neumann</span>
+</div>
+</div>
+<div class="lg:col-span-6 lg:pl-space-lg">
+<div class="relative rounded-xl overflow-hidden bg-surface-container shadow-xl">
+<div class="h-64 sm:h-72 w-full bg-cover bg-center" data-alt="Black and white historical high contrast photograph of the massive ENIAC computing room with female engineers plugging cables into giant telephone switchboard panels, glowing vacuum tubes, retro mechanical dials, scientific atmosphere 1940s." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCVy4c2-V4vZAE5WRKXmGc5TnegNqyoY8_9STVNRo-xBjFxPNaxDARw2EIv6MxwiJWx48FWMBgPd9GfXF-i-4X-LH8zBB-zdiKea2Cc27BeD6ZY8yiiyzcH5y4U6MQsuS9wzbkspSeoDDLaVUKX60-wi-j9YHTjLrFUsjbXvn_PnyrAj5yav0ZVrM8u81cpic0_bKH7Q-gC1JNC3J0haf5kWBfeT5VrszKOt2cGnTU')"></div>
+<div class="p-space-md bg-surface-container-high flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold">ARQUIVO FOTOGRÁFICO #HIST-45</span>
+<p class="font-body-sm text-body-sm text-text-primary">Sala do ENIAC na Universidade da Pensilvânia</p>
+</div>
+<span class="material-symbols-outlined text-text-muted">open_in_new</span>
+</div>
+</div>
+</div>
+</div>
+<!-- ERA 2: 1960s - 1970s: Transistores e Circuitos Integrados -->
+<div class="relative grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center" id="era-2">
+<!-- Marker for Desktop -->
+<div class="hidden lg:flex absolute left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-surface-container-lowest border-2 border-secondary items-center justify-center z-10 shadow-lg">
+<span class="font-label-sm text-label-sm text-secondary font-bold">02</span>
+</div>
+<div class="lg:col-span-6 lg:order-2 lg:pl-space-lg flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="px-space-sm py-0.5 rounded bg-secondary/20 text-secondary font-label-sm text-label-sm uppercase font-bold">ERA 02 • 1959 - 1974</span>
+<span class="font-label-sm text-label-sm text-text-muted">A REVOLUÇÃO DO ESTADO SÓLIDO</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-text-primary">Transistores, Mainframes IBM e o Intel 4004</h3>
+<p class="font-body-md text-body-md text-text-muted">
+            A invenção do transistor no Bell Labs substituiu as frágeis válvulas por semicondutores de germânio e silício. Robert Noyce e Jack Kilby fundaram o Circuito Integrado monolítico. Em 1971, a Intel reuniu todas as unidades de uma CPU em um único chip microscópico: nascia o microprocessador Intel 4004 de 4 bits.
+          </p>
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs">
+<div class="p-space-sm rounded bg-surface-container">
+<span class="font-label-sm text-label-sm text-text-muted uppercase">INTEL 4004 (1971)</span>
+<p class="font-body-sm text-body-sm text-text-primary font-bold">2.300 transistores @ 740 kHz</p>
+</div>
+<div class="p-space-sm rounded bg-surface-container">
+<span class="font-label-sm text-label-sm text-text-muted uppercase">MAINFRAME ÍCONE</span>
+<p class="font-body-sm text-body-sm text-text-primary font-bold">IBM System/360 com SO unificado</p>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs mt-space-xs">
+<span class="px-space-sm py-1 rounded bg-surface-container-low font-code-inline text-code-inline text-text-muted">FORTRAN &amp; COBOL</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-low font-code-inline text-code-inline text-text-muted">Lei de Moore Formulada</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-low font-code-inline text-code-inline text-text-muted">Memória de Núcleo Magnético</span>
+</div>
+</div>
+<div class="lg:col-span-6 lg:order-1 lg:pr-space-lg">
+<div class="relative rounded-xl overflow-hidden bg-surface-container shadow-xl">
+<div class="h-64 sm:h-72 w-full bg-cover bg-center" data-alt="Macro artistic view of an early vintage gold-plated ceramic Intel 4004 microprocessor silicon die and IBM System 360 magnetic tape reels in the background, warm amber and dark carbon aesthetic with technical callouts." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAt6bkJqA8lfO8_jjidHD6F1NYihOZSSIXtLW6va_Dw3HopcIns_kxqZriSN67V8RC1A7vETuOADZuhZZUFBVSCESXnQGjAmyWqZYFTYGe4Ps09FA2EMkpUJM1IVCm17moAQr1PG_1jBrTdFtK6Zpnrzr6Ajb3oTeCHbDiEkqBvY2BWyf-jo9ilR3afxbqju1Sr4-9hJn90o27soJgYKls0tiMZjM7ohZ2vwgY2tcE')"></div>
+<div class="p-space-md bg-surface-container-high flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold">ESPECIFICAÇÃO DE CHIP 1971</span>
+<p class="font-body-sm text-body-sm text-text-primary">Microarquitetura MCS-4 e primeiro microprocessador comercial</p>
+</div>
+<span class="material-symbols-outlined text-text-muted">memory</span>
+</div>
+</div>
+</div>
+</div>
+<!-- ERA 3: 1975 - 1989: Computador Pessoal -->
+<div class="relative grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center" id="era-3">
+<!-- Marker for Desktop -->
+<div class="hidden lg:flex absolute left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-surface-container-lowest border-2 border-primary-container items-center justify-center z-10 shadow-lg">
+<span class="font-label-sm text-label-sm text-primary font-bold">03</span>
+</div>
+<div class="lg:col-span-6 lg:pr-space-lg flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="px-space-sm py-0.5 rounded bg-primary-container/20 text-primary font-label-sm text-label-sm uppercase font-bold">ERA 03 • 1975 - 1989</span>
+<span class="font-label-sm text-label-sm text-text-muted">COMPUTAÇÃO PESSOAL &amp; SILICON VALLEY</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-text-primary">A Era do Computador Pessoal: Altair, Apple II &amp; IBM PC</h3>
+<p class="font-body-md text-body-md text-text-muted">
+            A informática deixou as salas esterilizadas das corporações para pousar na mesa de estudantes e famílias. O Homebrew Computer Club impulsionou Steve Wozniak e Steve Jobs a lançarem o Apple I e II. Em 1981, a IBM padronizou a arquitetura aberta com o PC 5150 rodando MS-DOS da novata Microsoft.
+          </p>
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs">
+<div class="p-space-sm rounded bg-surface-container">
+<span class="font-label-sm text-label-sm text-text-muted uppercase">MICROPROCESSADORES CHAVE</span>
+<p class="font-body-sm text-body-sm text-text-primary font-bold">MOS 6502, Zilog Z80, Intel 8086/8088</p>
+</div>
+<div class="p-space-sm rounded bg-surface-container">
+<span class="font-label-sm text-label-sm text-text-muted uppercase">ARMAZENAMENTO POPULAR</span>
+<p class="font-body-sm text-body-sm text-text-primary font-bold">Disquetes Floppy 5¼" &amp; 3½"</p>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs mt-space-xs">
+<span class="px-space-sm py-1 rounded bg-surface-container-low font-code-inline text-code-inline text-text-muted">Altair 8800 (1975)</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-low font-code-inline text-code-inline text-text-muted">Apple II (1977)</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-low font-code-inline text-code-inline text-text-muted">IBM PC 5150 (1981)</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-low font-code-inline text-code-inline text-text-muted">Macintosh GUI (1984)</span>
+</div>
+</div>
+<div class="lg:col-span-6 lg:pl-space-lg">
+<div class="relative rounded-xl overflow-hidden bg-surface-container shadow-xl">
+<div class="h-64 sm:h-72 w-full bg-cover bg-center" data-alt="Classic beige retro desktop personal computers from the late 1970s and 1980s, CRT monitors with green phosphor text and early pixel art interfaces, mechanical keyboards, warm nostalgic cyberpunk lighting in deep black and orange glow." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCwUMmQ6SH__SI8V8_lU8o1tMi1Ih6CqBreKFIEQ1UUZeYWEio66D_goLxmmdpcunO6dUzud_TlVOupV6cukK4XuNlKW4_fYYMyl3VFPDDcIP0khI_w2TlegrsLEZKUbp3MXkSfwrKzV3S_4nmxhfdl0ZTjJUI34puq-BIBB-5XOJiUSFcXIGHnVFWv_XkQVkIFLwsqWxSonm8f2XJWOcdb3Tu-gWI7XSVK_tUpSx0')"></div>
+<div class="p-space-md bg-surface-container-high flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold">DESKTOPS DA REVOLUÇÃO</span>
+<p class="font-body-sm text-body-sm text-text-primary">Transição do terminal texto puro para a primeira GUI com mouse</p>
+</div>
+<span class="material-symbols-outlined text-text-muted">desktop_windows</span>
+</div>
+</div>
+</div>
+</div>
+<!-- ERA 4: 1990s - 2000s: Web, Multimídia e SOs Modernos -->
+<div class="relative grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center" id="era-4">
+<!-- Marker for Desktop -->
+<div class="hidden lg:flex absolute left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-surface-container-lowest border-2 border-secondary items-center justify-center z-10 shadow-lg">
+<span class="font-label-sm text-label-sm text-secondary font-bold">04</span>
+</div>
+<div class="lg:col-span-6 lg:order-2 lg:pl-space-lg flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="px-space-sm py-0.5 rounded bg-secondary/20 text-secondary font-label-sm text-label-sm uppercase font-bold">ERA 04 • 1990 - 2009</span>
+<span class="font-label-sm text-label-sm text-text-muted">A GRANDE REDE &amp; A GUERRA DOS GIGAHERTZ</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-text-primary">A Explosão da Internet, GPUs 3D e Multiprocessamento</h3>
+<p class="font-body-md text-body-md text-text-muted">
+            Tim Berners-Lee inventa a World Wide Web no CERN. Os processadores ultrapassam a barreira do 1 GHz com a batalha ferrenha entre Intel Pentium e AMD Athlon. A Nvidia lança a GeForce 256 cunhando o termo GPU, e a computação 64-bits com múltiplos núcleos substitui a busca cega por clock bruto.
+          </p>
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs">
+<div class="p-space-sm rounded bg-surface-container">
+<span class="font-label-sm text-label-sm text-text-muted uppercase">PARADIGMA GRÁFICO</span>
+<p class="font-body-sm text-body-sm text-text-primary font-bold">Rasterização 3D por Hardware (OpenGL/DirectX)</p>
+</div>
+<div class="p-space-sm rounded bg-surface-container">
+<span class="font-label-sm text-label-sm text-text-muted uppercase">CONECTIVIDADE</span>
+<p class="font-body-sm text-body-sm text-text-primary font-bold">Fibra óptica, TCP/IP e Redes Wi-Fi 802.11</p>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs mt-space-xs">
+<span class="px-space-sm py-1 rounded bg-surface-container-low font-code-inline text-code-inline text-text-muted">Windows 95 &amp; Linux 1.0</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-low font-code-inline text-code-inline text-text-muted">Nvidia GeForce 256 (1999)</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-low font-code-inline text-code-inline text-text-muted">Multi-Core Dual &amp; Quad Cores</span>
+</div>
+</div>
+<div class="lg:col-span-6 lg:order-1 lg:pr-space-lg">
+<div class="relative rounded-xl overflow-hidden bg-surface-container shadow-xl">
+<div class="h-64 sm:h-72 w-full bg-cover bg-center" data-alt="Server racks with blinking fiber optic LEDs, dark glass internet routing center, vintage early web graphics blended with modern silicon PCB boards in cyber orange and neon blue lights." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBkH6S-M6TU22m2fYbW1VEvHJ_QBP50mllK6uH7KkQbwT0EDOT7OYZNyfoUh_ONKQruYX40oCKWqwKPnupZOVQDDVMvTSGvifydFqf0YUCyH1u7L6WKBoJEMfCgNb0WkREXeLh8mZAMjc1-Ou0D4Jrkm1Fd3MdJ0z8c0uAojcro6wQfu2vlJHSsnXZLu9rw8ntbhrPCkBA9fw3KmD2435L89myc9uewSPYZhWrNP4E')"></div>
+<div class="p-space-md bg-surface-container-high flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold">SALTO DE INFRAESTRUTURA</span>
+<p class="font-body-sm text-body-sm text-text-primary">A ascensão dos datacenters globais e arquitetura x86-64</p>
+</div>
+<span class="material-symbols-outlined text-text-muted">hub</span>
+</div>
+</div>
+</div>
+</div>
+<!-- ERA 5: 2010s - 2025: Smartphones, SoCs e IA Acelerada -->
+<div class="relative grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center" id="era-5">
+<!-- Marker for Desktop -->
+<div class="hidden lg:flex absolute left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-surface-container-lowest border-2 border-primary-container items-center justify-center z-10 shadow-lg">
+<span class="font-label-sm text-label-sm text-primary font-bold">05</span>
+</div>
+<div class="lg:col-span-6 lg:pr-space-lg flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="px-space-sm py-0.5 rounded bg-primary-container/20 text-primary font-label-sm text-label-sm uppercase font-bold">ERA 05 • 2010 - 2025</span>
+<span class="font-label-sm text-label-sm text-text-muted">MOBILIDADE TOTAL &amp; HIPER-ACELERAÇÃO IA</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-text-primary">Era ARM, Apple Silicon e Clusters de IA Massivos</h3>
+<p class="font-body-md text-body-md text-text-muted">
+            A computação migrou para o bolso de 6 bilhões de pessoas. A arquitetura ARM dominou a eficiência térmica em smartphones, culminando no choque de mercado dos processadores M-Series da Apple unificando memória, GPU e NPU em nós de 3nm. Ao mesmo tempo, clusters gigantescos com milhares de Tensor Cores alimentam modelos fundacionais de Inteligência Artificial.
+          </p>
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs">
+<div class="p-space-sm rounded bg-surface-container">
+<span class="font-label-sm text-label-sm text-text-muted uppercase">LITOGRAFIA EXTREMA</span>
+<p class="font-body-sm text-body-sm text-text-primary font-bold">EUV (Ultravioleta Extremo) de 3nm e 2nm</p>
+</div>
+<div class="p-space-sm rounded bg-surface-container">
+<span class="font-label-sm text-label-sm text-text-muted uppercase">ACELERAÇÃO MATRICIAL</span>
+<p class="font-body-sm text-body-sm text-text-primary font-bold">FP8/FP16 Tensor Cores &amp; NPUs integradas</p>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs mt-space-xs">
+<span class="px-space-sm py-1 rounded bg-surface-container-low font-code-inline text-code-inline text-text-muted">SoC Heterogêneo</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-low font-code-inline text-code-inline text-text-muted">HBM3e Memory Stacking</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-low font-code-inline text-code-inline text-text-muted">Nvidia Hopper / Blackwell</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-low font-code-inline text-code-inline text-text-muted">Apple Silicon M-Series</span>
+</div>
+</div>
+<div class="lg:col-span-6 lg:pl-space-lg">
+<div class="relative rounded-xl overflow-hidden bg-surface-container shadow-xl">
+<div class="h-64 sm:h-72 w-full bg-cover bg-center" data-alt="Futuristic ultra close-up macro view of modern 3nm semiconductor silicon wafer with iridescent optical reflections, interconnected neural processing units, copper micro-traces glowing with deep cyber orange telemetry." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA_t8Drk6P73-vn4l7Hoaf36U-XSS5JN2vkXWjXiokj9_gz5WY5uhmrTHaGF501Kfzmu1JWEppASNhc85i6Vz9YE4RWYjAVbQEmRpPDY2SMSzte-noxzb64lR3ivSYseZ1HYBkqjD5vEc4pPN_2kjk5QaeB9mdkgRMsubJ70kIb5YqJPdEa9kFWFTg1rPljZ6Cufd7zw5IzVLp9tE4cHa2ud_FYunN2evBmDr_N2uY')"></div>
+<div class="p-space-md bg-surface-container-high flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold">SO INTEGRADO MULTI-DIE</span>
+<p class="font-body-sm text-body-sm text-text-primary">Empilhamento vertical 3D (3D V-Cache &amp; Chiplets CoWoS)</p>
+</div>
+<span class="material-symbols-outlined text-text-muted">developer_board</span>
+</div>
+</div>
+</div>
+</div>
+<!-- ERA 6: 2026+ Quântica e Neuromórfica (FUTURO) -->
+<div class="relative grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center" id="era-6">
+<!-- Marker for Desktop -->
+<div class="hidden lg:flex absolute left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-surface-container-lowest border-2 border-tertiary items-center justify-center z-10 shadow-lg">
+<span class="font-label-sm text-label-sm text-tertiary font-bold">06</span>
+</div>
+<div class="lg:col-span-6 lg:order-2 lg:pl-space-lg flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="px-space-sm py-0.5 rounded bg-tertiary/20 text-tertiary font-label-sm text-label-sm uppercase font-bold">ERA 06 • PRESENTE &amp; HORIZONTE</span>
+<span class="font-label-sm text-label-sm text-text-muted">SUPREMACIA QUÂNTICA &amp; NEUROMÓRFICA</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-text-primary">O Futuro: Qubits Supercondutores, Fótons e Bio-Silício</h3>
+<p class="font-body-md text-body-md text-text-muted">
+            Quando os transistores atingem o limite atômico, o tunelamento quântico impede o silício clássico de continuar. A nova fronteira utiliza superposição e emaranhamento quântico em criostatos a fração de milikelvins acima do zero absoluto. Paralelamente, chips neuromórficos imitam sinapses biológicas disparando impulsos elétricos com consumo desprezível.
+          </p>
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs">
+<div class="p-space-sm rounded bg-surface-container">
+<span class="font-label-sm text-label-sm text-text-muted uppercase">QPU SUPERCONDUTORA</span>
+<p class="font-body-sm text-body-sm text-text-primary font-bold">Junções Josephson &amp; Qubits Topológicos</p>
+</div>
+<div class="p-space-sm rounded bg-surface-container">
+<span class="font-label-sm text-label-sm text-text-muted uppercase">CAPACIDADE PROSPECTIVA</span>
+<p class="font-body-sm text-body-sm text-text-primary font-bold">Simulação molecular &amp; Criptografia pós-quântica</p>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs mt-space-xs">
+<span class="px-space-sm py-1 rounded bg-surface-container-low font-code-inline text-code-inline text-tertiary">IBM Quantum Condor (1.121 Qubits)</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-low font-code-inline text-code-inline text-tertiary">Processadores Fotônicos</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-low font-code-inline text-code-inline text-tertiary">Armazenamento em DNA Sintético</span>
+</div>
+</div>
+<div class="lg:col-span-6 lg:order-1 lg:pr-space-lg">
+<div class="relative rounded-xl overflow-hidden bg-surface-container shadow-xl">
+<div class="h-64 sm:h-72 w-full bg-cover bg-center" data-alt="Chandelier-shaped quantum computer dilution refrigerator made of polished gold and brass coaxial wiring tubes, glowing with laser cyan and plasma orange accents, high tech physics research cleanroom." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDIJ0tjiavIWMUpAuQ-y5rpY047PIm6nUjIpFxTCPcbNfe2ZRRO7nrdUARcBttE47uwFCpwMFuzGtTUBp5j4OsF-5fwpfcgnJHKFVCMHghk2832S4BaRZAGosp0oYvgfIyR7NjaohQ132s2HLMpyFwUq9xBs53ynatE2czLLLNhMLJ0m-rX_jUTsI4L5WZByOCieiEwmd9B2YFA_uPDfQBuiWfDAHIBAKIcOFxraFc')"></div>
+<div class="p-space-md bg-surface-container-high flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-tertiary uppercase font-bold">CANDELABRO CRIOGÊNICO</span>
+<p class="font-body-sm text-body-sm text-text-primary">Interior de um refrigerador de diluição de hélio-3 / hélio-4</p>
+</div>
+<span class="material-symbols-outlined text-tertiary">ac_unit</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- INTERACTIVE DISCOVERY LAB: ARQUITETURAS EM PARALELO -->
+<div class="w-full bg-surface-container-lowest/60 py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="p-space-xl rounded-2xl bg-surface-container shadow-xl">
+<div class="flex flex-col lg:flex-row justify-between lg:items-center gap-space-md mb-space-lg">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">LABORATÓRIO COMPARATIVO</span>
+<h3 class="font-headline-md text-headline-md text-text-primary mt-1">Como o Paradigma de Cálculo Mudou?</h3>
+<p class="font-body-sm text-body-sm text-text-muted mt-1">Selecione uma arquitetura para inspecionar o fluxo de dados em hardware.</p>
+</div>
+<!-- Selector Tabs -->
+<div class="inline-flex p-1 bg-surface-container-lowest rounded-xl gap-1">
+<button class="arch-tab px-space-md py-space-xs rounded-lg font-label-md text-label-md bg-primary-container text-on-primary-container transition-all" data-arch="von-neumann">Von Neumann (1945)</button>
+<button class="arch-tab px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-arch="gpu-parallel">GPU / SIMD (1999+)</button>
+<button class="arch-tab px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-arch="quantum-gate">Portas Quânticas (2020+)</button>
+</div>
+</div>
+<!-- Arch Details Container -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center bg-surface-container-low p-space-lg rounded-xl" id="archContentBox">
+<div class="lg:col-span-7 flex flex-col gap-space-sm">
+<div class="inline-flex items-center gap-space-xs">
+<span class="px-space-sm py-0.5 rounded bg-primary-container/20 text-primary font-label-sm text-label-sm uppercase font-bold" id="archTag">SEQUENCIAL CLÁSSICO</span>
+<span class="font-label-sm text-label-sm text-text-muted" id="archBottleneck">GARGALO: BARRAMENTO CPU-MEMÓRIA</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-text-primary" id="archTitle">Arquitetura Tradicional de Von Neumann</h4>
+<p class="font-body-md text-body-md text-text-muted" id="archDesc">
+              Base de 99% dos computadores comuns atuais. Uma Unidade de Controle busca dados e instruções da mesma memória compartilhada através de um barramento comum, executando operações passo a passo na Unidade Lógica e Aritmética (ULA). O limite físico é a taxa de transferência do barramento (o famoso 'Von Neumann Bottleneck').
+            </p>
+<div class="grid grid-cols-3 gap-space-sm pt-space-xs">
+<div class="p-space-sm rounded bg-surface-container">
+<span class="font-label-sm text-label-sm text-text-muted">LATÊNCIA TÍPICA</span>
+<p class="font-headline-sm text-headline-sm text-primary" id="archLatency">~1.2 ns</p>
+</div>
+<div class="p-space-sm rounded bg-surface-container">
+<span class="font-label-sm text-label-sm text-text-muted">ESTILO DE EXECUÇÃO</span>
+<p class="font-headline-sm text-headline-sm text-text-primary" id="archExec">SISD / Serial</p>
+</div>
+<div class="p-space-sm rounded bg-surface-container">
+<span class="font-label-sm text-label-sm text-text-muted">TOLERÂNCIA A ERRO</span>
+<p class="font-headline-sm text-headline-sm text-status-success" id="archError">Determinística</p>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 flex flex-col gap-space-xs bg-surface-container p-space-md rounded-lg">
+<span class="font-label-sm text-label-sm text-text-muted uppercase">MAPA DE REGISTRADORES &amp; FLUXO DE DADOS</span>
+<!-- Visual schematic mock with micro-bars -->
+<div class="flex flex-col gap-2 pt-2">
+<div class="p-2 rounded bg-surface-container-high flex justify-between items-center text-xs">
+<span class="font-code-inline text-code-inline text-primary">REGISTER: PC (Program Counter)</span>
+<span class="font-code-inline text-code-inline text-text-muted">0x0040A12</span>
+</div>
+<div class="p-2 rounded bg-surface-container-high flex justify-between items-center text-xs">
+<span class="font-code-inline text-code-inline text-primary">ALU: Arithmetic Logic Unit</span>
+<span class="font-code-inline text-code-inline text-status-success">READY (OP_ADD)</span>
+</div>
+<div class="p-2 rounded bg-surface-container-high flex justify-between items-center text-xs">
+<span class="font-code-inline text-code-inline text-primary">L1 CACHE HIT RATE</span>
+<span class="font-code-inline text-code-inline text-secondary">98.4%</span>
+</div>
+<div class="p-2 rounded bg-surface-container-high flex justify-between items-center text-xs">
+<span class="font-code-inline text-code-inline text-primary">BUS UTILIZATION</span>
+<span class="font-code-inline text-code-inline text-tertiary">74.2 GB/s</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- CALL TO ACTION / CONTINUIDADE DO CURSO -->
+<div class="max-w-7xl mx-auto px-gutter py-space-xl">
+<div class="relative rounded-2xl bg-gradient-to-r from-surface-container to-surface-container-high p-space-xl shadow-xl overflow-hidden flex flex-col md:flex-row items-center justify-between gap-space-lg">
+<div class="flex flex-col gap-space-xs z-10 max-w-xl">
+<span class="font-label-sm text-label-sm text-primary tracking-widest uppercase">PRÓXIMO PASSO DO CURRÍCULO</span>
+<h3 class="font-headline-md text-headline-md text-text-primary">Domine o Hardware que Construiu Essa História</h3>
+<p class="font-body-md text-body-md text-text-muted">
+          Agora que você conhece a linha do tempo, entre na bancada virtual para montar e diagnosticar componentes físicos no Simulador de Hardware SynthCore.
+        </p>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm z-10">
+<a class="px-space-xl py-space-md rounded-xl bg-primary-container text-on-primary-container font-headline-sm text-headline-sm uppercase tracking-wider font-bold hover:shadow-[0_0_24px_rgba(255,107,0,0.6)] transition-all" data-path="hardware" href="#">
+          Iniciar Simulador de Montagem →
+        </a>
+</div>
+<div class="absolute -right-10 -bottom-10 w-64 h-64 bg-primary-container/10 rounded-full blur-3xl pointer-events-none"></div>
+</div>
+</div>
+</div>
+<!-- CLIENT INTERACTIONS SCRIPT -->
+<script>
+  // 1. Quantum Canvas Particle Simulation
+  (function initQuantumSimulation() {
+    const canvas = document.getElementById('quantumParticlesCanvas');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    let width = canvas.width = canvas.offsetWidth;
+    let height = canvas.height = canvas.offsetHeight;
+
+    window.addEventListener('resize', () => {
+      if (!canvas) return;
+      width = canvas.width = canvas.offsetWidth;
+      height = canvas.height = canvas.offsetHeight;
+    });
+
+    const particles = [];
+    const count = 45;
+
+    for (let i = 0; i < count; i++) {
+      particles.push({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        vx: (Math.random() - 0.5) * 0.8,
+        vy: (Math.random() - 0.5) * 0.8,
+        radius: Math.random() * 2 + 1,
+        color: Math.random() > 0.4 ? '#FF6B00' : '#00F0FF',
+        alpha: Math.random() * 0.7 + 0.3
+      });
+    }
+
+    function render() {
+      ctx.clearRect(0, 0, width, height);
+
+      // Draw interconnect web
+      for (let i = 0; i < particles.length; i++) {
+        for (let j = i + 1; j < particles.length; j++) {
+          const dx = particles[i].x - particles[j].x;
+          const dy = particles[i].y - particles[j].y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+
+          if (dist < 110) {
+            ctx.beginPath();
+            ctx.strokeStyle = `rgba(255, 107, 0, ${0.15 * (1 - dist / 110)})`;
+            ctx.lineWidth = 0.8;
+            ctx.moveTo(particles[i].x, particles[i].y);
+            ctx.lineTo(particles[j].x, particles[j].y);
+            ctx.stroke();
+          }
+        }
+      }
+
+      // Draw particle nodes
+      particles.forEach(p => {
+        p.x += p.vx;
+        p.y += p.vy;
+
+        if (p.x < 0) p.x = width;
+        if (p.x > width) p.x = 0;
+        if (p.y < 0) p.y = height;
+        if (p.y > height) p.y = 0;
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+        ctx.fillStyle = p.color;
+        ctx.shadowBlur = 8;
+        ctx.shadowColor = p.color;
+        ctx.fill();
+        ctx.shadowBlur = 0;
+      });
+
+      requestAnimationFrame(render);
+    }
+    render();
+  })();
+
+  // 2. Interactive Video Player Emulation
+  (function initPlayerControls() {
+    const playBtn = document.getElementById('playExplorationBtn');
+    const playIcon = document.getElementById('playIconText');
+    const progressBar = document.getElementById('videoProgressBar');
+    const timeDisplay = document.getElementById('videoCurrentTime');
+    const wireframeBtn = document.getElementById('toggleWireframeBtn');
+    const audioSyncBtn = document.getElementById('audioSyncBtn');
+    const track = document.getElementById('videoTimelineTrack');
+
+    let isPlaying = false;
+    let timer = null;
+    let seconds = 134; // 02:14
+
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60).toString().padStart(2, '0');
+      const s = (sec % 60).toString().padStart(2, '0');
+      return `${m}:${s}`;
+    }
+
+    if (playBtn) {
+      playBtn.addEventListener('click', () => {
+        isPlaying = !isPlaying;
+        if (isPlaying) {
+          playIcon.innerText = 'pause';
+          timer = setInterval(() => {
+            seconds++;
+            if (seconds >= 462) seconds = 0; // loop back before 7:42
+            const percentage = (seconds / 462) * 100;
+            progressBar.style.width = percentage + '%';
+            timeDisplay.innerText = formatTime(seconds);
+          }, 1000);
+        } else {
+          playIcon.innerText = 'play_arrow';
+          clearInterval(timer);
+        }
+      });
+    }
+
+    if (track) {
+      track.addEventListener('click', (e) => {
+        const rect = track.getBoundingClientRect();
+        const pos = (e.clientX - rect.left) / rect.width;
+        seconds = Math.floor(pos * 462);
+        progressBar.style.width = (pos * 100) + '%';
+        timeDisplay.innerText = formatTime(seconds);
+      });
+    }
+
+    if (wireframeBtn) {
+      wireframeBtn.addEventListener('click', () => {
+        wireframeBtn.classList.toggle('text-primary');
+        wireframeBtn.classList.toggle('bg-primary-container/20');
+      });
+    }
+
+    if (audioSyncBtn) {
+      audioSyncBtn.addEventListener('click', () => {
+        audioSyncBtn.classList.toggle('text-tertiary');
+        audioSyncBtn.classList.toggle('bg-tertiary/20');
+      });
+    }
+  })();
+
+  // 3. Tab Switcher for Architecture Exploration Lab
+  (function initArchitectureTabs() {
+    const tabs = document.querySelectorAll('.arch-tab');
+    const tag = document.getElementById('archTag');
+    const bottleneck = document.getElementById('archBottleneck');
+    const title = document.getElementById('archTitle');
+    const desc = document.getElementById('archDesc');
+    const latency = document.getElementById('archLatency');
+    const exec = document.getElementById('archExec');
+    const error = document.getElementById('archError');
+
+    const data = {
+      'von-neumann': {
+        tag: 'SEQUENCIAL CLÁSSICO',
+        bottleneck: 'GARGALO: BARRAMENTO CPU-MEMÓRIA',
+        title: 'Arquitetura Tradicional de Von Neumann (1945)',
+        desc: 'Base de 99% dos computadores comuns atuais. Uma Unidade de Controle busca dados e instruções da mesma memória compartilhada através de um barramento comum, executando operações passo a passo na ULA. O limite físico é a taxa de transferência desse barramento.',
+        latency: '~1.2 ns',
+        exec: 'SISD / Serial',
+        error: 'Determinística'
+      },
+      'gpu-parallel': {
+        tag: 'MASSIVAMENTE PARALELO',
+        bottleneck: 'GARGALO: LARGURA DE BANDA VRAM & LATÊNCIA PCIE',
+        title: 'Arquitetura SIMD / GPU & Tensores (1999+)',
+        desc: 'Projetada para calcular milhares de dados simultaneamente com a mesma instrução (Single Instruction, Multiple Data). Ao invés de poucos núcleos hiper-rápidos, utiliza milhares de núcleos menores com foco em produtos vetoriais e multiplicação de matrizes de alta intensidade.',
+        latency: '~8.4 ns',
+        exec: 'SIMD / Tensor',
+        error: 'Ponto Flutuante'
+      },
+      'quantum-gate': {
+        tag: 'PROBABILÍSTICO COERENTE',
+        bottleneck: 'GARGALO: DECOERÊNCIA TÉRMICA & TAXA DE ERRO DE PORTA',
+        title: 'Computação por Portas Quânticas (2020+)',
+        desc: 'Opera utilizando o espaço de Hilbert com vetores de estado qubit. Portas quânticas unitárias como Hadamard e CNOT aplicam transformações que exploram interferência destrutiva para cancelar respostas erradas e interferência construtiva para amplificar a resposta correta instantaneamente.',
+        latency: '~15.0 μs',
+        exec: 'Superposição',
+        error: 'Probabilística'
+      }
+    };
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => {
+          t.className = 'arch-tab px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all';
+        });
+        tab.className = 'arch-tab px-space-md py-space-xs rounded-lg font-label-md text-label-md bg-primary-container text-on-primary-container transition-all';
+
+        const archKey = tab.getAttribute('data-arch');
+        const item = data[archKey];
+        if (!item) return;
+
+        tag.innerText = item.tag;
+        bottleneck.innerText = item.bottleneck;
+        title.innerText = item.title;
+        desc.innerText = item.desc;
+        latency.innerText = item.latency;
+        exec.innerText = item.exec;
+        error.innerText = item.error;
+      });
+    });
+  })();
+</script></main><footer class="w-full bg-surface-container-lowest pt-space-xl pb-space-lg"><div class="max-w-7xl mx-auto px-gutter"><div class="grid grid-cols-1 md:grid-cols-4 gap-space-xl mb-space-xl"><div class="flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm"><img alt="SynthCore Tech Academy Logo" class="h-6 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1WnYpWjs7QD6GlEi0dw9PPpkiae_hlOzmEAKXtq9ifZlOGsPjm1BUaZBYUQgxZ_p6kC4EgDa6iMTx9Im4BLkvfwdWO9BJeZDGHD5SGgkReWr2GVs3yUBiHjqXmpXuOSaq78HC1VUOxDINUUBIKD-Z24o1RF6wYwr4LYw0PrWZ6Ww35OhrtLTtCA0qa3yJLqq7wUbEmsFABHBagHBLR2UbXCw680PORKivSHZky_5-Q_"/><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-text-primary">SynthCore</span></div><p class="font-body-sm text-body-sm text-text-muted">Hub educacional cibernético dedicado à história, arquitetura de hardware e engenharia de software computacional interativo.</p><div class="flex items-center gap-space-sm mt-space-xs"><span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded bg-surface-container font-label-sm text-label-sm text-status-success"><span class="w-2 h-2 rounded-full bg-status-success animate-pulse"></span> CORE CLOUD ACTIVE</span></div></div><div class="flex flex-col gap-space-xs"><h4 class="font-label-lg text-label-lg uppercase tracking-wider text-text-primary mb-space-xs">Exploração</h4><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="historia" href="#">Linha do Tempo Tecnológica</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="hardware" href="#">Simulador de Montagem PC</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="hardware" href="#">Laboratório de Circuitos</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="software" href="#">Emulador Windows / Linux / macOS</a></div><div class="flex flex-col gap-space-xs"><h4 class="font-label-lg text-label-lg uppercase tracking-wider text-text-primary mb-space-xs">Academia</h4><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="sobre" href="#">Missão Educacional</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="sobre" href="#">Comunidade de Desenvolvedores</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="perfil" href="#">Mascote Interativo (Preguiça Synth)</a><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors" data-path="perfil" href="#">Certificações e Badges</a></div><div class="flex flex-col gap-space-sm"><h4 class="font-label-lg text-label-lg uppercase tracking-wider text-text-primary mb-space-xs">Telemetria de Sistema</h4><div class="p-space-sm bg-surface-container rounded-lg flex flex-col gap-space-xs"><div class="flex justify-between items-center text-label-sm font-label-sm"><span class="text-text-muted">LATÊNCIA TERMINAL</span><span class="text-tertiary">12ms (SP-01)</span></div><div class="flex justify-between items-center text-label-sm font-label-sm"><span class="text-text-muted">VERSÃO DA PLATAFORMA</span><span class="text-primary">v4.18.2-CYBER</span></div><div class="flex justify-between items-center text-label-sm font-label-sm"><span class="text-text-muted">ESTADO DOS NODES</span><span class="text-status-success">99.98% OPERACIONAL</span></div></div></div></div><div class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md text-text-muted font-body-sm text-body-sm"><p>© 2025 SynthCore Academy. Plataforma de Ensino Computacional Avançado. Todos os direitos reservados.</p><div class="flex items-center gap-space-lg"><span class="font-label-sm text-label-sm text-text-muted">TELEMETRIA EM TEMPO REAL</span><span class="font-label-sm text-label-sm text-tertiary font-bold">SYNTH-PROTOCOL V3</span></div></div></div></footer></body></html>

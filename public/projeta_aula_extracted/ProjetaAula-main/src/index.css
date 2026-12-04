@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 0 0% 93%;
+
+    --card: 0 0% 7%;
+    --card-foreground: 0 0% 93%;
+
+    --popover: 0 0% 9%;
+    --popover-foreground: 0 0% 93%;
+
+    --primary: 28 100% 55%;
+    --primary-foreground: 0 0% 2%;
+
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 93%;
+
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 50%;
+
+    --accent: 28 80% 45%;
+    --accent-foreground: 0 0% 93%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 0 0% 14%;
+    --input: 0 0% 14%;
+    --ring: 28 100% 55%;
+
+    --radius: 0.75rem;
+
+    --warm-orange: 28 100% 55%;
+    --warm-amber: 38 100% 50%;
+    --warm-gold: 45 100% 60%;
+    --glass-bg: 0 0% 8%;
+    --glass-border: 0 0% 16%;
+
+    --sidebar-background: 0 0% 5%;
+    --sidebar-foreground: 0 0% 93%;
+    --sidebar-primary: 28 100% 55%;
+    --sidebar-primary-foreground: 0 0% 2%;
+    --sidebar-accent: 0 0% 10%;
+    --sidebar-accent-foreground: 0 0% 93%;
+    --sidebar-border: 0 0% 14%;
+    --sidebar-ring: 28 100% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-glass/40 backdrop-blur-xl border border-glass-border/60 rounded-xl;
+  }
+
+  .glass-strong {
+    @apply bg-glass/70 backdrop-blur-2xl border border-glass-border/80 rounded-xl;
+  }
+
+  .warm-glow {
+    box-shadow: 0 0 30px hsl(var(--warm-orange) / 0.15), 0 0 80px hsl(var(--warm-orange) / 0.05);
+  }
+
+  .warm-glow-sm {
+    box-shadow: 0 0 15px hsl(var(--warm-orange) / 0.1);
+  }
+
+  .gradient-warm {
+    background: linear-gradient(135deg, hsl(var(--warm-orange)), hsl(var(--warm-amber)));
+  }
+
+  .gradient-warm-text {
+    background: linear-gradient(135deg, hsl(var(--warm-orange)), hsl(var(--warm-amber)));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .gradient-warm-subtle {
+    background: linear-gradient(135deg, hsl(var(--warm-orange) / 0.1), hsl(var(--warm-amber) / 0.05));
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Highlight effect when navigating from global search */
+  .search-highlight {
+    animation: search-pulse 2.2s ease-out;
+    border-color: hsl(var(--primary)) !important;
+    box-shadow: 0 0 0 2px hsl(var(--primary) / 0.45), 0 0 28px hsl(var(--primary) / 0.35);
+  }
+  @keyframes search-pulse {
+    0%   { box-shadow: 0 0 0 0 hsl(var(--primary) / 0.0); }
+    20%  { box-shadow: 0 0 0 4px hsl(var(--primary) / 0.55), 0 0 32px hsl(var(--primary) / 0.5); }
+    100% { box-shadow: 0 0 0 0 hsl(var(--primary) / 0); }
+  }
+}
