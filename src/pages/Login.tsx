@@ -44,6 +44,7 @@ export default function Login() {
   const [fullName, setFullName] = useState("");
   const [showPw, setShowPw] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+  const [authError, setAuthError] = useState<string | null>(null);
   const [googleLoading, setGoogleLoading] = useState(false);
   const [googleError, setGoogleError] = useState<string | null>(null);
 
@@ -73,9 +74,34 @@ export default function Login() {
     }
   }, [searchParams]);
 
-  const validatePassword = (pw: string): string | null => {
+  const validatePassword = (pw: string, checkStrength = false): string | null => {
     if (pw.length < 6) return "A senha precisa de pelo menos 6 caracteres.";
     if (pw.length > 72) return "A senha pode ter no máximo 72 caracteres.";
+    if (checkStrength) {
+      const normalized = pw.trim().toLowerCase();
+      const commonWeak = new Set([
+        "123456",
+        "1234567",
+        "12345678",
+        "123456789",
+        "1234567890",
+        "654321",
+        "000000",
+        "111111",
+        "222222",
+        "123123",
+        "abcdef",
+        "qwerty",
+        "qwerty123",
+        "password",
+        "senha123",
+        "admin123",
+        "projeta123",
+      ]);
+      if (commonWeak.has(normalized) || /^(.)\1+$/.test(normalized)) {
+        return "Essa senha é muito comum ou fácil de adivinhar. Escolha uma combinação menos óbvia (ex.: misture palavras, letras e números).";
+      }
+    }
     return null;
   };
 
@@ -90,9 +116,11 @@ export default function Login() {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    setAuthError(null);
 
     const emailError = validateEmail(email);
     if (emailError) {
+      setAuthError(emailError);
       toast.error(emailError);
       return;
     }
@@ -112,8 +140,9 @@ export default function Login() {
       }
     }
 
-    const pwError = validatePassword(password);
+    const pwError = validatePassword(password, isRegisterMode);
     if (pwError) {
+      setAuthError(pwError);
       toast.error(pwError);
       return;
     }
@@ -133,12 +162,10 @@ export default function Login() {
         if (error) throw error;
 
         if (data.user) {
-          const { error: profileError } = await supabase
+          await supabase
             .from("profiles")
             .update({ full_name: trimmedName })
             .eq("id", data.user.id);
-
-          if (profileError) console.error("Profile update error:", profileError);
         }
 
         if (!data.session) {
@@ -147,23 +174,22 @@ export default function Login() {
         }
 
         toast.success("Conta criada! Entrando no site...");
-        navigate("/", { replace: true });
+        navigate(nextPath, { replace: true });
       } else {
         toast.info("Entrando na sua conta...");
         const { error } = await supabase.auth.signInWithPassword({ email: trimmedEmail, password });
         if (error) throw error;
         toast.success("Login realizado! Entrando no site...");
-        navigate("/", { replace: true });
+        navigate(nextPath, { replace: true });
       }
     } catch (err: any) {
-      console.error("Auth error:", err);
       const code = err?.code;
       const msg = typeof err?.message === "string" ? err.message : "";
 
       let friendly: string;
-      if (code === "weak_password" || /weak|pwned|known to be/i.test(msg)) {
+      if (code === "weak_password" || /weak|pwned|known to be|easy to guess/i.test(msg)) {
         friendly =
-          "Essa senha é muito fraca. Use pelo menos 6 caracteres e escolha uma senha diferente.";
+          "Essa senha já apareceu em listas comuns ou é fácil de adivinhar. Escolha uma senha mais única (ex.: combine uma palavra com números ou símbolos).";
       } else if (code === "user_already_exists" || /already registered|already exists/i.test(msg)) {
         setMode("login");
         friendly = "Este e-mail já está cadastrado. Mudei para Entrar: informe a senha dessa conta.";
@@ -183,6 +209,7 @@ export default function Login() {
             ? "Não foi possível criar a conta. Verifique os dados e tente novamente."
             : "E-mail ou senha inválidos.";
       }
+      setAuthError(friendly);
       toast.error(friendly);
     } finally {
       setSubmitting(false);
@@ -397,8 +424,17 @@ export default function Login() {
           </div>
           {isRegisterMode && (
             <p className="text-[11px] text-muted-foreground -mt-1 px-1">
-              Senha simples permitida: use pelo menos 6 caracteres. Pode ser só letras ou só números.
+              Use pelo menos 6 caracteres e evite senhas muito comuns (como 123456 ou sequências simples).
             </p>
+          )}
+          {authError && (
+            <div
+              role="alert"
+              className="rounded-lg border border-destructive/40 bg-destructive/10 px-3 py-2 flex items-start gap-2 text-left"
+            >
+              <AlertCircle className="w-4 h-4 text-destructive mt-0.5 shrink-0" />
+              <p className="text-xs leading-relaxed text-foreground/90">{authError}</p>
+            </div>
           )}
           <button
             type="submit"
